@@ -40,5 +40,39 @@
     </footer>
 
     <script src="{{ get_url(path='js/theme.js') }}"></script>
+    <script type="module">
+        (function () {
+            const blocks = document.querySelectorAll('pre code[data-lang="mermaid"]');
+            if (blocks.length === 0) return;
+
+            blocks.forEach(function (code) {
+                const pre = code.parentElement;
+                const diagram = document.createElement('pre');
+                diagram.className = 'mermaid';
+                diagram.textContent = code.textContent;
+                pre.replaceWith(diagram);
+            });
+
+            import('https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs')
+                .then(function (m) {
+                    m.default.initialize({
+                        startOnLoad: true,
+                        theme: document.documentElement.classList.contains('dark') ? 'dark' : 'default'
+                    });
+                })
+                .catch(function () {
+                    // Fallback for older browsers
+                    const script = document.createElement('script');
+                    script.src = 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js';
+                    script.onload = function () {
+                        window.mermaid.initialize({
+                            startOnLoad: true,
+                            theme: document.documentElement.classList.contains('dark') ? 'dark' : 'default'
+                        });
+                    };
+                    document.head.appendChild(script);
+                });
+        })();
+    </script>
 </body>
 </html>

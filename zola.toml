@@ -1,13 +1,15 @@
 # The URL the site will be built for
 base_url = "https://rmarquis.github.io/distrogenesis"
 
+# Site metadata
+title = "Distrogenesis"
+description = "Lineages, methodologies, and release cycles of foundational Linux distributions"
+
 # Whether to automatically compile all Sass files in the sass directory
 compile_sass = true
 
 # Whether to build a search index to be used later on by a JavaScript library
 build_search_index = false
-
-theme = "daisy"
 
 [markdown]
 
@@ -15,7 +17,5 @@ theme = "daisy"
 theme = "catppuccin-mocha"
 
 [extra]
-enable_theme_switching = true
-daisyui_theme_light = "light"
-daisyui_theme_dark = "dark"
+author = "Distrogenesis"
 
