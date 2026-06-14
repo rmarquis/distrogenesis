@@ -12,75 +12,111 @@ For a visual map of Linux distribution relationships and timelines, see the exce
 ## What Makes a Foundational Distribution?
 
 <div class="alert">
-  A <strong>Foundational Distribution</strong> satisfies <em>all four</em> core criteria. The Exception Clause and Honorable Mentions describe additional ways a project may be included.
+  A distribution is included if it meets the four core criteria, or if it qualifies as a major hard fork with independent infrastructure and massive downstream influence.
 </div>
 
 | Criterion | Description |
 |-----------|-------------|
-| **Independent Origin** | The distribution was created from scratch, or evolved into a fully independent project with its own package manager, build system, and release engineering. It is no longer a derivative dependent on a parent distro. |
-| **Unique Ecosystem** | It built distinct, integrated system-management tools—especially a recognizable package manager and build system—and cultivated a clear community identity around them. |
-| **Systemic Influence** | It significantly shaped the wider Linux ecosystem through technology, philosophy, or development models that others adopted. |
-| **Sustainable Governance** | It is maintained as a complete, general-purpose operating system by a community, company, or foundation with demonstrated long-term viability—typically a decade or more of active development and survival through major transitions. |
-| **Exception Clause** | A derivative that grew so influential it created its own independent ecosystem, demonstrating systemic influence and sustainable governance comparable to foundational distributions. |
-| **Honorable Mentions** | Projects that are not traditional general-purpose distributions but made exceptional contributions to the Linux ecosystem through specialization, education, or paradigm innovation. |
+| **Independent Origin** | Created from scratch, or evolved into a fully independent project with its own package manager, build system, and release engineering. It is no longer a derivative dependent on a parent distro. |
+| **Unique Ecosystem** | Built distinct, integrated system-management tools—especially a recognizable package manager and build system—and cultivated a clear community identity around them. |
+| **Systemic Influence** | Significantly shaped the wider Linux ecosystem through technology, philosophy, or development models that others adopted. A large, active downstream tree is strong evidence of influence. |
+| **Sustainable Governance** | Maintained as a complete, general-purpose operating system by a viable community, company, or foundation for a decade or more of active development. |
+| **Major Hard Fork Exception** | A derivative that established its own independent infrastructure, governance, and downstream empire. It must demonstrate systemic influence and sustainable governance comparable to independent foundations. |
+| **Honorable Mention** | A project that is not a traditional general-purpose distribution but made exceptional contributions through specialization, education, or paradigm innovation. |
 
-## Foundational Distributions
+### Notes on the Framework
 
-These distributions satisfy all four core criteria.
+- **Independent foundations** are not required to be dependency-free from upstream Linux sources; they are required to be independent from another *distribution's* packaging, release engineering, and governance.
+- **Major hard forks** such as Ubuntu are deliberately included because excluding them would make the map feel wrong to anyone using Linux. They are labeled clearly as derivative in origin but independent in practice.
+- **Enterprise branches** like RHEL and SUSE Linux Enterprise are the commercial, stabilized products of their community upstreams (Fedora and openSUSE). They are listed separately because they have distinct governance, support models, and market roles.
+
+## Distributions
 
 <div class="distro-grid">
   <a class="distro-card" href="slackware/">
     <div class="distro-logo"><img src="logos/slackware.svg" alt="Slackware logo"></div>
-    <div><div class="distro-name">Slackware</div><div class="distro-tag">Unix-like simplicity and stability</div></div>
+    <div class="distro-name">Slackware</div>
+    <div class="distro-tag">Oldest living; SUSE's origin</div>
+    <span class="distro-category">Independent Foundation</span>
   </a>
   <a class="distro-card" href="debian/">
     <div class="distro-logo"><img src="logos/debian.svg" alt="Debian logo"></div>
-    <div><div class="distro-name">Debian</div><div class="distro-tag">Community-driven .deb and APT</div></div>
+    <div class="distro-name">Debian</div>
+    <div class="distro-tag">Community-driven .deb and APT</div>
+    <span class="distro-category">Independent Foundation</span>
   </a>
   <a class="distro-card" href="fedora/">
     <div class="distro-logo"><img src="logos/fedora.svg" alt="Fedora logo"></div>
-    <div><div class="distro-name">Fedora &amp; RHEL</div><div class="distro-tag">RPM and enterprise Linux</div></div>
+    <div class="distro-name">Fedora</div>
+    <div class="distro-tag">Community upstream and innovation platform</div>
+    <span class="distro-category">Independent Foundation</span>
   </a>
   <a class="distro-card" href="arch/">
     <div class="distro-logo"><img src="logos/arch.svg" alt="Arch Linux logo"></div>
-    <div><div class="distro-name">Arch Linux</div><div class="distro-tag">Rolling-release DIY philosophy</div></div>
+    <div class="distro-name">Arch Linux</div>
+    <div class="distro-tag">Rolling-release DIY philosophy</div>
+    <span class="distro-category">Independent Foundation</span>
   </a>
   <a class="distro-card" href="opensuse/">
     <div class="distro-logo"><img src="logos/opensuse.svg" alt="openSUSE logo"></div>
-    <div><div class="distro-name">openSUSE &amp; SUSE</div><div class="distro-tag">YaST and European engineering</div></div>
+    <div class="distro-name">openSUSE</div>
+    <div class="distro-tag">Community distribution and openQA</div>
+    <span class="distro-category">Independent Foundation</span>
   </a>
   <a class="distro-card" href="gentoo/">
     <div class="distro-logo"><img src="logos/gentoo.svg" alt="Gentoo logo"></div>
-    <div><div class="distro-name">Gentoo</div><div class="distro-tag">Source-based optimization</div></div>
-  </a>
-</div>
-
-## Exception Clause
-
-A derivative that became a foundational pillar in its own right.
-
-<div class="distro-grid">
-  <a class="distro-card" href="ubuntu/">
-    <div class="distro-logo"><img src="logos/ubuntu.svg" alt="Ubuntu logo"></div>
-    <div><div class="distro-name">Ubuntu</div><div class="distro-tag">Lowered the barrier to desktop Linux</div></div>
-  </a>
-</div>
-
-## Honorable Mentions
-
-Projects that advanced the ecosystem through specialization, education, or paradigm innovation.
-
-<div class="distro-grid">
-  <a class="distro-card" href="nixos/">
-    <div class="distro-logo"><img src="logos/nixos.svg" alt="NixOS logo"></div>
-    <div><div class="distro-name">NixOS</div><div class="distro-tag">Declarative, reproducible systems</div></div>
+    <div class="distro-name">Gentoo</div>
+    <div class="distro-tag">Source-based optimization</div>
+    <span class="distro-category">Independent Foundation</span>
   </a>
   <a class="distro-card" href="alpine/">
     <div class="distro-logo"><img src="logos/alpine.svg" alt="Alpine Linux logo"></div>
-    <div><div class="distro-name">Alpine Linux</div><div class="distro-tag">Security-oriented and lightweight</div></div>
+    <div class="distro-name">Alpine Linux</div>
+    <div class="distro-tag">Security-oriented, container-native</div>
+    <span class="distro-category">Independent Foundation</span>
+  </a>
+  <a class="distro-card" href="nixos/">
+    <div class="distro-logo"><img src="logos/nixos.svg" alt="NixOS logo"></div>
+    <div class="distro-name">NixOS</div>
+    <div class="distro-tag">Declarative, reproducible systems</div>
+    <span class="distro-category">Independent Foundation</span>
+  </a>
+  <a class="distro-card" href="rhel/">
+    <div class="distro-logo"><img src="logos/redhat.svg" alt="Red Hat logo"></div>
+    <div class="distro-name">Red Hat Enterprise Linux</div>
+    <div class="distro-tag">Enterprise product of the Fedora line</div>
+    <span class="distro-category">Enterprise Branch</span>
+  </a>
+  <a class="distro-card" href="suse/">
+    <div class="distro-logo"><img src="logos/suse.svg" alt="SUSE logo"></div>
+    <div class="distro-name">SUSE Linux Enterprise</div>
+    <div class="distro-tag">Enterprise product of the openSUSE line</div>
+    <span class="distro-category">Enterprise Branch</span>
+  </a>
+  <a class="distro-card" href="ubuntu/">
+    <div class="distro-logo"><img src="logos/ubuntu.svg" alt="Ubuntu logo"></div>
+    <div class="distro-name">Ubuntu</div>
+    <div class="distro-tag">Debian origin; independent empire</div>
+    <span class="distro-category">Major Hard Fork</span>
   </a>
   <a class="distro-card" href="linux-from-scratch/">
     <div class="distro-logo"><img src="logos/linux-from-scratch.svg" alt="Linux From Scratch logo"></div>
-    <div><div class="distro-name">Linux From Scratch</div><div class="distro-tag">Build Linux from source</div></div>
+    <div class="distro-name">Linux From Scratch</div>
+    <div class="distro-tag">Build Linux from source</div>
+    <span class="distro-category">Honorable Mention</span>
   </a>
 </div>
+
+## Categories
+
+### Independent Foundations
+Distributions that meet the four core criteria: Slackware, Debian, Fedora, Arch Linux, openSUSE, Gentoo, Alpine Linux, NixOS.
+
+### Enterprise Branches
+Commercial, stabilized products derived from community upstreams: Red Hat Enterprise Linux, SUSE Linux Enterprise.
+
+### Major Hard Forks
+Derivatives that established independent infrastructure, governance, and a massive downstream tree: Ubuntu.
+
+### Honorable Mentions
+Projects that are not traditional general-purpose distributions but made exceptional contributions to the ecosystem: Linux From Scratch.
