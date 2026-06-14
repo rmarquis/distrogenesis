@@ -249,6 +249,59 @@ hr {
     margin-block: 1.5rem;
 }
 
+.distro-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+    gap: 1rem;
+    margin-block: 1.5rem;
+}
+
+.distro-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background-color: var(--card);
+    text-decoration: none;
+    color: var(--fg);
+    transition: border-color 0.2s, background-color 0.2s;
+
+    &:hover {
+        border-color: var(--accent);
+        background-color: var(--bg);
+    }
+}
+
+.distro-logo {
+    width: 3rem;
+    height: 3rem;
+    flex-shrink: 0;
+
+    img, svg {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+}
+
+.distro-name {
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.distro-tag {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 0.25rem;
+}
+
+.mermaid {
+    text-align: center;
+    margin-block: 1.5rem;
+}
+
 @media (max-width: 600px) {
     body {
         font-size: 1rem;
