@@ -3,6 +3,11 @@ title = "Fedora"
 description = "Fedora is the community-driven upstream innovation platform where new open source technologies are developed, tested, and refined."
 +++
 
+<div class="distro-header">
+  <div class="distro-header-logo"><img src="../logos/fedora.svg" alt="Fedora logo"></div>
+  <div class="distro-header-phrase">"What if this crazy idea works?"</div>
+</div>
+
 ## Overview
 
 Fedora is the community-driven upstream innovation platform at the heart of the Red Hat ecosystem. It serves as a proving ground for emerging open source technologies, integrating the latest upstream advancements into a polished, usable distribution. Every six months, Fedora releases a new version that showcases the state of the art in Linux development, from container tools and desktop environments to kernel features and programming languages.
@@ -158,18 +163,22 @@ graph LR
 
 Fedora publishes a new release approximately every six months:
 
-```mermaid
-gitGraph
-    commit id: "Rawhide"
-    branch fedora
-    checkout fedora
-    commit id: "F37"
-    commit id: "F38"
-    commit id: "F39"
-    commit id: "F40"
-    checkout main
-    commit id: "F41 Planning"
-```
+<div class="distro-model">
+  <div class="model-row">
+    <div class="model-node dev rolling">Rawhide</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">F37</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">F38</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">F39</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">F40</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">F41</div>
+  </div>
+  <p class="model-caption">The rolling Rawhide branch continuously feeds a new stable Fedora release every six months.</p>
+</div>
 
 - **Fedora**: 6-month releases with the latest technologies and a 13-month lifecycle
 - **Rawhide**: Continuous development branch feeding the next Fedora release

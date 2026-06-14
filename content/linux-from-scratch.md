@@ -3,6 +3,11 @@ title = "Linux From Scratch"
 description = "The ultimate educational journey into Linux system construction."
 +++
 
+<div class="distro-header">
+  <div class="distro-header-logo"><img src="../logos/linux-from-scratch.svg" alt="Linux From Scratch logo"></div>
+  <div class="distro-header-phrase">"True understanding comes from building it yourself."</div>
+</div>
+
 ## Overview
 
 Linux From Scratch stands as the ultimate educational journey into Linux system construction, teaching the fundamental knowledge that distribution creators use but rarely document. Created by Gerard Beekmans in 1999, LFS transforms users from consumers of distributions into architects of systems, providing deep understanding that no pre-built distribution can match.
@@ -81,27 +86,40 @@ Linux From Scratch operates a unique development model focused on educational co
 
 LFS follows a content-driven release model based on educational needs and software currency:
 
-```mermaid
-gitGraph
-    commit id: "LFS 11.0"
-    branch stable-11-0
-    checkout stable-11-0
-    commit id: "11.0 Updates"
-    commit id: "11.0 Errata"
-    checkout main
-    commit id: "LFS 11.1"
-    branch stable-11-1
-    checkout stable-11-1
-    commit id: "11.1 Updates"
-    commit id: "11.1 Final"
-    checkout main
-    commit id: "LFS 11.2"
-    branch stable-11-2
-    checkout stable-11-2
-    commit id: "11.2 Current"
-    checkout main
-    commit id: "LFS Dev"
-```
+<div class="distro-model">
+    <div class="model-row">
+        <div class="model-column">
+            <div class="model-node">LFS 11.0</div>
+            <div class="model-arrow">↓</div>
+            <div class="model-row">
+                <div class="model-node">11.0 Updates</div>
+                <div class="model-arrow">→</div>
+                <div class="model-node">11.0 Errata</div>
+            </div>
+        </div>
+        <div class="model-arrow">→</div>
+        <div class="model-column">
+            <div class="model-node">LFS 11.1</div>
+            <div class="model-arrow">↓</div>
+            <div class="model-row">
+                <div class="model-node">11.1 Updates</div>
+                <div class="model-arrow">→</div>
+                <div class="model-node">11.1 Final</div>
+            </div>
+        </div>
+        <div class="model-arrow">→</div>
+        <div class="model-column">
+            <div class="model-node">LFS 11.2</div>
+            <div class="model-arrow">↓</div>
+            <div class="model-node">11.2 Current</div>
+        </div>
+        <div class="model-arrow">→</div>
+        <div class="model-column">
+            <div class="model-node dev rolling">LFS Dev</div>
+        </div>
+    </div>
+    <p class="model-caption">Each major LFS content release branches into a stable maintenance track; the main line continues as a rolling development branch testing the next toolchain versions.</p>
+</div>
 
 - **Content Releases**: New versions when significant toolchain updates occur
 - **Educational Focus**: Releases driven by pedagogical improvements, not features

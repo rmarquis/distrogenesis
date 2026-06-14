@@ -3,6 +3,11 @@ title = "NixOS"
 description = "The first truly reproducible and declarative Linux distribution, built on pure functional programming principles."
 +++
 
+<div class="distro-header">
+  <div class="distro-header-logo"><img src="../logos/nixos.svg" alt="NixOS logo"></div>
+  <div class="distro-header-phrase">"Impurity is the root of all system administration evil."</div>
+</div>
+
 ## Overview
 
 NixOS fundamentally reimagines operating system design through pure functional programming principles, creating the first truly reproducible and declarative Linux distribution. Developed by Eelco Dolstra starting in 2003, it solved long-standing problems in system administration by making configurations mathematical functions rather than accumulated state changes.
@@ -80,28 +85,35 @@ NixOS earns recognition not as a traditional foundational distribution, but as a
 
 NixOS follows a 6-month release cycle with stable branches and continuous development:
 
-```mermaid
-gitGraph
-    commit id: "nixos-22.05"
-    branch release-22-05
-    checkout release-22-05
-    commit id: "22.05.1 Patch"
-    commit id: "22.05.5 Final"
-    checkout main
-    commit id: "nixos-22.11"
-    branch release-22-11
-    checkout release-22-11
-    commit id: "22.11.1 Patch"
-    commit id: "22.11.4 Active"
-    checkout main
-    commit id: "nixos-23.05"
-    branch release-23-05
-    checkout release-23-05
-    commit id: "23.05.1"
-    commit id: "23.05.2 Current"
-    checkout main
-    commit id: "nixos-unstable"
-```
+<div class="distro-model">
+  <div class="model-column">
+    <div class="model-row">
+      <div class="model-node">22.05</div>
+      <div class="model-arrow">→</div>
+      <div class="model-node">22.11</div>
+      <div class="model-arrow">→</div>
+      <div class="model-node">23.05</div>
+      <div class="model-arrow">→</div>
+      <div class="model-node dev rolling">nixos-unstable</div>
+    </div>
+    <div class="model-row">
+      <div class="model-node">22.05.1 Patch</div>
+      <div class="model-arrow">→</div>
+      <div class="model-node">22.05.5 Final</div>
+    </div>
+    <div class="model-row">
+      <div class="model-node">22.11.1 Patch</div>
+      <div class="model-arrow">→</div>
+      <div class="model-node">22.11.4 Active</div>
+    </div>
+    <div class="model-row">
+      <div class="model-node">23.05.1</div>
+      <div class="model-arrow">→</div>
+      <div class="model-node">23.05.2 Current</div>
+    </div>
+  </div>
+  <p class="model-caption">Six-month stable releases (May/November) branch from the main development line and receive patch updates for ~7 months; nixos-unstable rolls continuously ahead.</p>
+</div>
 
 - **Stable Releases**: 6-month cycle (May/November) with 7-month support
 - **Unstable**: Continuous integration of latest packages and features

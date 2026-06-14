@@ -3,6 +3,11 @@ title = "SUSE Linux Enterprise"
 description = "Enterprise Linux stabilized through engineering excellence, rigorous quality assurance, and long-term commercial support."
 +++
 
+<div class="distro-header">
+  <div class="distro-header-logo"><img src="../logos/suse.svg" alt="SUSE Linux Enterprise logo"></div>
+  <div class="distro-header-phrase">"Engineering excellence is non-negotiable."</div>
+</div>
+
 ## Overview
 
 SUSE Linux Enterprise (SLE) is the commercial, enterprise-stabilized product built from the same engineering foundations as openSUSE. It transforms community innovation into a production-ready platform backed by long-term support, certifications, and professional services. Where openSUSE explores the cutting edge, SUSE Linux Enterprise hardens and supports the result for mission-critical environments.
@@ -162,31 +167,32 @@ graph TB
 
 SUSE Linux Enterprise operates a multi-branch model that emphasizes long-term stability, service packs, and predictable lifecycles:
 
-```mermaid
-gitGraph
-    commit id: "Factory"
-    branch tumbleweed
-    checkout tumbleweed
-    commit id: "TW-Daily"
-    commit id: "TW-Update"
-    commit id: "TW-Snapshot"
-    commit id: "TW-Rolling"
-    checkout main
-    commit id: "15.4 Fork"
-    branch leap15-4
-    checkout leap15-4
-    commit id: "Leap 15.4"
-    commit id: "15.4 Maint"
-    branch sle15-sp4
-    checkout sle15-sp4
-    commit id: "SLE 15 SP4"
-    commit id: "Enterprise Support"
-    checkout main
-    commit id: "15.5 Fork"
-    branch leap15-5
-    checkout leap15-5
-    commit id: "Leap 15.5"
-```
+<div class="distro-model">
+    <div class="model-row">
+        <div class="model-node dev">Factory</div>
+        <div class="model-arrow">→</div>
+        <div class="model-node dev rolling">Tumbleweed</div>
+    </div>
+    <div class="model-row" style="margin-top: 1rem;">
+        <div class="model-node">Leap 15.4</div>
+        <div class="model-arrow">→</div>
+        <div class="model-node">Leap 15.4 Maint</div>
+    </div>
+    <div class="model-row" style="margin-top: 0.5rem;">
+        <div class="model-node">Leap 15.5</div>
+        <div class="model-arrow">→</div>
+        <div class="model-node">...</div>
+    </div>
+    <div class="model-row" style="margin-top: 0.5rem;">
+        <div class="model-node lts">SLE 15 SP4</div>
+        <div class="model-arrow">→</div>
+        <div class="model-node lts">Enterprise Support</div>
+    </div>
+    <div class="model-row" style="margin-top: 0.5rem;">
+        <div class="model-node">SLE Micro</div>
+    </div>
+    <p class="model-caption">Factory and Tumbleweed feed continuous innovation; Leap point releases (~8 months) validate enterprise-bound code, which SLE hardens into service packs with 10+ year support. SLE Micro is an immutable, container-focused variant.</p>
+</div>
 
 - **Factory**: Continuous development integration testing all submissions upstream
 - **Tumbleweed**: Rolling release with daily snapshots after automated testing; feeds innovation back to SUSE

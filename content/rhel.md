@@ -3,6 +3,11 @@ title = "Red Hat Enterprise Linux (RHEL)"
 description = "Red Hat Enterprise Linux (RHEL) is the commercial, stabilized enterprise Linux platform designed for mission-critical workloads, long-term support, and certified ecosystems."
 +++
 
+<div class="distro-header">
+  <div class="distro-header-logo"><img src="../logos/redhat.svg" alt="Red Hat Enterprise Linux logo"></div>
+  <div class="distro-header-phrase">"Innovation means nothing if it can't ship."</div>
+</div>
+
 ## Overview
 
 Red Hat Enterprise Linux (RHEL) is the commercial, stabilized enterprise product derived from the broader Red Hat ecosystem. It is engineered for organizations that require a certified, supported, and predictable operating system for mission-critical workloads. RHEL combines the innovation of the upstream community with rigorous quality assurance, partner certification, and a decade-long support lifecycle.
@@ -175,28 +180,32 @@ graph LR
 
 The RHEL ecosystem operates a sophisticated dual-track release model where community innovation feeds enterprise stability:
 
-```mermaid
-gitGraph
-    commit id: "Rawhide"
-    branch fedora
-    checkout fedora
-    commit id: "F37"
-    commit id: "F38"
-    branch centos-stream
-    checkout centos-stream
-    commit id: "Stream 9 Preview"
-    commit id: "Stream Updates"
-    branch rhel9
-    checkout rhel9
-    commit id: "RHEL 9.0"
-    commit id: "RHEL 9.x"
-    checkout fedora
-    commit id: "F39"
-    commit id: "F40"
-    branch rhel10-dev
-    checkout rhel10-dev
-    commit id: "RHEL 10 Dev"
-```
+<div class="distro-model">
+  <div class="model-row">
+    <div class="model-node dev rolling">Rawhide</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Fedora 37</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Fedora 38</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Fedora 39</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Fedora 40</div>
+  </div>
+  <div class="model-row">
+    <div class="model-node dev rolling">CentOS Stream 9 Preview</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node dev rolling">CentOS Stream Updates</div>
+  </div>
+  <div class="model-row">
+    <div class="model-node lts">RHEL 9.0</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node lts">RHEL 9.x</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node dev rolling">RHEL 10 Dev</div>
+  </div>
+  <p class="model-caption">Dual-track model: Fedora releases every 6 months; CentOS Stream continuously previews the next RHEL minor release; RHEL major versions arrive every ~3 years with 10+ years of support.</p>
+</div>
 
 - **Fedora**: 6-month releases with latest technologies and 13-month lifecycle
 - **Rawhide**: Continuous development branch feeding next Fedora release
