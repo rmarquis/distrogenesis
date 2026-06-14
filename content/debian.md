@@ -3,6 +3,11 @@ title = "Debian"
 description = "The gold standard of community-driven Linux development, built on democratic governance and free software principles since 1993."
 +++
 
+<div class="distro-header">
+  <div class="distro-header-logo"><img src="../logos/debian.svg" alt="Debian logo"></div>
+  <div class="distro-header-phrase">"Democracy requires transparency, and transparency requires trust."</div>
+</div>
+
 ## Overview
 
 Debian represents the gold standard of community-driven Linux development, transforming how the world thinks about collaborative software distribution. Founded by Ian Murdock in 1993 on democratic principles and unwavering commitment to free software, it created the modern package management paradigm that influences virtually every Linux distribution today.
@@ -179,27 +184,18 @@ Debian's quality assurance process is legendary for thoroughness:
 
 Debian follows a three-branch model with "ready when ready" releases that prioritize stability over schedule:
 
-```mermaid
-gitGraph
-    commit id: "Unstable (Sid)"
-    commit id: "Package Upload"
-    branch testing
-    checkout testing
-    commit id: "Auto-Migration"
-    commit id: "10-Day QA"
-    branch stable
-    checkout stable
-    commit id: "Debian 12 Release"
-    commit id: "12.1 Point"
-    branch oldstable
-    checkout oldstable
-    commit id: "11.x Final"
-    checkout testing
-    commit id: "Next Migration"
-    commit id: "Freeze Gate"
-    checkout stable
-    commit id: "12.2 Point"
-```
+<div class="distro-model">
+  <div class="model-row">
+    <div class="model-node dev rolling">Unstable (Sid)</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Testing</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Stable</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Oldstable</div>
+  </div>
+  <p class="model-caption">Three-branch flow. Packages migrate from the rolling Unstable branch into Testing after 2-10 days, then into Stable once release criteria are met (~2-3 year cycle).</p>
+</div>
 
 - **Stable**: Current production release with security updates only
 - **Testing**: Next release candidate, packages migrate from Unstable after 2-10 days

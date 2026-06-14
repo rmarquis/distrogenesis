@@ -3,6 +3,11 @@ title = "Ubuntu"
 description = "The Linux distribution that made Linux genuinely accessible to mainstream users while building an independent ecosystem rivaling its parent."
 +++
 
+<div class="distro-header">
+  <div class="distro-header-logo"><img src="../logos/ubuntu.svg" alt="Ubuntu logo"></div>
+  <div class="distro-header-phrase">"Technology should serve everyone, not just the experts."</div>
+</div>
+
 ## Overview
 
 Ubuntu achieved what many thought impossible: making Linux genuinely accessible to mainstream users while building an independent ecosystem rivaling its parent distribution. Created by Mark Shuttleworth and Canonical in 2004, it transformed Linux from a hobbyist curiosity into a viable alternative to Windows and macOS, fundamentally changing the desktop computing landscape.
@@ -200,34 +205,30 @@ graph TB
 
 Ubuntu follows a predictable time-based release model with regular releases every 6 months and Long Term Support (LTS) releases every 2 years that receive extended support:
 
-```mermaid
-gitGraph
-    commit id: "20.04 LTS"
-    branch "20.04-support"
-    checkout "20.04-support"
-    commit id: "20.04.1 HWE"
-    commit id: "20.04.5 Final"
-    checkout main
-    commit id: "20.10"
-    commit id: "21.04"
-    commit id: "21.10"
-    commit id: "22.04 LTS"
-    branch "22.04-support"
-    checkout "22.04-support"
-    commit id: "22.04.1 HWE"
-    commit id: "22.04.5 Final"
-    checkout main
-    commit id: "22.10"
-    commit id: "23.04"
-    commit id: "23.10"
-    commit id: "24.04 LTS"
-    branch "24.04-support"
-    checkout "24.04-support"
-    commit id: "24.04.1 HWE"
-    commit id: "24.04.5 Active"
-    checkout main
-    commit id: "24.10"
-```
+<div class="distro-model">
+  <div class="model-row">
+    <div class="model-node lts">20.04 LTS</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">20.10</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">21.04</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">21.10</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node lts">22.04 LTS</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">22.10</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">23.04</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">23.10</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node lts">24.04 LTS</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">24.10</div>
+  </div>
+  <p class="model-caption">New releases every six months; LTS releases (highlighted) ship every two years and receive extended support with hardware enablement (HWE) updates.</p>
+</div>
 
 - **Regular Releases**: 6-month lifecycle with 9 months of support
 - **LTS Releases**: 5-10 year support lifecycle for enterprise stability

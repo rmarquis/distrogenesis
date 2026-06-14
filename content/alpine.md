@@ -3,6 +3,11 @@ title = "Alpine Linux"
 description = "A minimalist, security-first Linux distribution that became the de facto standard for container base images."
 +++
 
+<div class="distro-header">
+  <div class="distro-header-logo"><img src="../logos/alpine.svg" alt="Alpine Linux logo"></div>
+  <div class="distro-header-phrase">"Less surface area, fewer problems."</div>
+</div>
+
 ## Overview
 
 Alpine Linux pioneered the minimalist security-first approach that became essential for the container revolution, proving that smaller, simpler systems can be more secure and efficient. Born in 2005 with radical design decisions like musl libc and BusyBox, it anticipated the need for ultra-lightweight, security-hardened base systems that now power millions of containers worldwide.
@@ -105,26 +110,39 @@ graph TD
 
 Alpine follows a regular 6-month release cycle with security-focused point releases and stable branches:
 
-```mermaid
-gitGraph
-    commit id: "3.16.0"
-    branch v3-16-stable
-    checkout v3-16-stable
-    commit id: "3.16.1 Security"
-    commit id: "3.16.9 Final"
-    checkout main
-    commit id: "3.17.0"
-    branch v3-17-stable
-    checkout v3-17-stable
-    commit id: "3.17.1 Security"
-    commit id: "3.17.7 Active"
-    checkout main
-    commit id: "3.18.0"
-    branch v3-18-stable
-    checkout v3-18-stable
-    commit id: "3.18.1"
-    commit id: "3.18.4 Current"
-```
+<div class="distro-model">
+  <div class="model-row">
+    <div class="model-node dev rolling">Edge</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">3.16.0</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">3.17.0</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">3.18.0</div>
+  </div>
+  <div class="model-row">
+    <div class="model-node">v3.16 stable</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">3.16.1 Security</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">3.16.9 Final</div>
+  </div>
+  <div class="model-row">
+    <div class="model-node">v3.17 stable</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">3.17.1 Security</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">3.17.7 Active</div>
+  </div>
+  <div class="model-row">
+    <div class="model-node">v3.18 stable</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">3.18.1</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">3.18.4 Current</div>
+  </div>
+  <p class="model-caption">Main releases every 6 months branch into stable tracks that receive security updates for ~2 years.</p>
+</div>
 
 - **Stable Releases**: 6-month cycle with 2 years of security support
 - **Edge**: Rolling development branch for latest packages

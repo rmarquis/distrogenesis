@@ -3,6 +3,11 @@ title = "Arch Linux"
 description = "A lightweight, rolling-release Linux distribution that empowers users through simplicity, control, and cutting-edge software."
 +++
 
+<div class="distro-header">
+  <div class="distro-header-logo"><img src="../logos/arch.svg" alt="Arch Linux logo"></div>
+  <div class="distro-header-phrase">"Understand everything or understand nothing."</div>
+</div>
+
 ## Overview
 
 Arch Linux revolutionized desktop Linux through its pure rolling-release philosophy and radical user empowerment approach. Created by Judd Vinet in 2002, it transformed how users interact with their operating systems by demanding deep understanding while rewarding them with unparalleled control, performance, and cutting-edge software access.
@@ -171,24 +176,30 @@ graph LR
 
 Arch Linux follows a pure rolling release model where packages flow continuously from upstream with minimal delay, creating a constantly evolving system:
 
-```mermaid
-gitGraph
-    commit id: "Today"
-    commit id: "Daily Update"
-    commit id: "Package Updates"
-    commit id: "Kernel 6.10"
-    commit id: "Daily Update"
-    commit id: "GNOME 46"
-    commit id: "Daily Update"
-    commit id: "Package Updates"
-    commit id: "Kernel 6.11"
-    commit id: "Daily Update"
-    commit id: "Monthly ISO"
-    commit id: "Daily Update"
-    commit id: "Package Updates"
-    commit id: "Kernel 6.12"
-    commit id: "Daily Update"
-```
+<div class="distro-model">
+  <div class="model-row">
+    <div class="model-node dev rolling">...</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Today</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Daily Update</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Package Updates</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Kernel 6.10</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">GNOME 46</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Kernel 6.11</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Monthly ISO</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Kernel 6.12</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node dev rolling">...</div>
+  </div>
+  <p class="model-caption">Arch Linux follows a pure rolling release: updates flow continuously without versioned releases.</p>
+</div>
 
 - **No Version Numbers**: System defined by installation date, not version releases
 - **Continuous Updates**: New packages available within 24-48 hours of upstream release

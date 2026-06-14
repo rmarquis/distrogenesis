@@ -3,6 +3,11 @@ title = "Slackware"
 description = "The oldest continuously maintained Linux distribution, embodying pure Unix philosophy through radical simplicity and unwavering stability."
 +++
 
+<div class="distro-header">
+  <div class="distro-header-logo"><img src="../logos/slackware.svg" alt="Slackware logo"></div>
+  <div class="distro-header-phrase">"If it works, don't fix it; if it's broken, understand why before changing it."</div>
+</div>
+
 ## Overview
 
 Slackware stands as the oldest continuously maintained Linux distribution, embodying pure Unix philosophy through radical simplicity and unwavering stability. Founded by Patrick Volkerding in 1993, it deliberately eschews modern conveniences like automatic dependency resolution in favor of teaching users deep system understanding.
@@ -80,20 +85,32 @@ Slackware follows a uniquely centralized development model that contrasts sharpl
 
 Slackware follows an irregular "when ready" release model with Patrick Volkerding's personal quality control:
 
-```mermaid
-gitGraph
-    commit id: "Slackware 14.0"
-    commit id: "14.1 Dev"
-    commit id: "Long Testing"
-    commit id: "Slackware 14.1"
-    commit id: "14.2 Dev"
-    commit id: "Extended Dev"
-    commit id: "Slackware 14.2"
-    commit id: "15.0 Dev"
-    commit id: "Major Testing"
-    commit id: "Slackware 15.0"
-    commit id: "Current Dev"
-```
+<div class="distro-model">
+    <div class="model-row">
+        <div class="model-node">Slackware 14.0</div>
+        <div class="model-arrow">→</div>
+        <div class="model-node dev">14.1 Dev</div>
+        <div class="model-arrow">→</div>
+        <div class="model-node dev">Long Testing</div>
+        <div class="model-arrow">→</div>
+        <div class="model-node">Slackware 14.1</div>
+        <div class="model-arrow">→</div>
+        <div class="model-node dev">14.2 Dev</div>
+        <div class="model-arrow">→</div>
+        <div class="model-node dev">Extended Dev</div>
+        <div class="model-arrow">→</div>
+        <div class="model-node">Slackware 14.2</div>
+        <div class="model-arrow">→</div>
+        <div class="model-node dev">15.0 Dev</div>
+        <div class="model-arrow">→</div>
+        <div class="model-node dev">Major Testing</div>
+        <div class="model-arrow">→</div>
+        <div class="model-node">Slackware 15.0</div>
+        <div class="model-arrow">→</div>
+        <div class="model-node dev rolling">Current Dev</div>
+    </div>
+    <p class="model-caption">Irregular “when ready” cycle: stable releases alternate with long development/testing periods.</p>
+</div>
 
 - **No Fixed Schedule**: Releases happen "when they're ready" (typically 2-6 years)
 - **Single Maintainer**: Patrick Volkerding personally approves all changes

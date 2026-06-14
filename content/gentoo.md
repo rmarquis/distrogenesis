@@ -3,6 +3,11 @@ title = "Gentoo Linux"
 description = "A source-based rolling distribution built on Portage, emphasizing complete user control, performance optimization, and hands-on system understanding."
 +++
 
+<div class="distro-header">
+  <div class="distro-header-logo"><img src="../logos/gentoo.svg" alt="Gentoo Linux logo"></div>
+  <div class="distro-header-phrase">"Build it yourself to truly understand it."</div>
+</div>
+
 ## Overview
 
 Gentoo Linux represents the ultimate expression of user control and system optimization, proving that source-based compilation can create superior computing experiences. Founded by Daniel Robbins in 2002, it pioneered the concept that users should compile everything from source to achieve maximum performance, customization, and understanding of their systems.
@@ -177,21 +182,20 @@ graph LR
 
 Gentoo follows a pure rolling release model focused on source compilation and continuous optimization:
 
-```mermaid
-gitGraph
-    commit id: "Portage Sync"
-    commit id: "Package Update"
-    commit id: "GCC Upgrade"
-    commit id: "Emerge World"
-    commit id: "Profile Update"
-    commit id: "Kernel 6.10"
-    commit id: "Daily Updates"
-    commit id: "USE Flag Changes"
-    commit id: "Toolchain Update"
-    commit id: "Profile Migration"
-    commit id: "Continuous Build"
-    commit id: "Portage Sync"
-```
+<div class="distro-model">
+  <div class="model-row">
+    <div class="model-node dev rolling">Upstream Sources</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node dev rolling">Ebuild Development</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Testing (~arch)</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node rolling">Stable Portage Tree</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">User System Compile</div>
+  </div>
+  <p class="model-caption">Pure rolling release: the Portage tree is continuously updated and synced to user systems. Stage3 tarballs are periodic installation snapshots, not releases.</p>
+</div>
 
 - **No Releases**: System state is defined by Portage tree sync date and compilation flags.
 - **Stage3 Tarballs**: Periodic minimal installation snapshots (not releases).

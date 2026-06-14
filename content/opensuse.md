@@ -3,6 +3,11 @@ title = "openSUSE"
 description = "The community Linux distribution built around openQA, rolling Tumbleweed releases, and the stable Leap series."
 +++
 
+<div class="distro-header">
+  <div class="distro-header-logo"><img src="../logos/opensuse.svg" alt="openSUSE logo"></div>
+  <div class="distro-header-phrase">"Good tools should feel natural."</div>
+</div>
+
 ## Overview
 
 openSUSE is the community-driven Linux distribution that serves as the proving ground for SUSE's broader ecosystem. It combines the rolling-release agility of Tumbleweed with the predictable cadence of Leap, all validated by openQA's pioneering automated testing. Born from Slackware roots but evolving into something entirely unique, openSUSE made YaST — the most ambitious system administration suite ever developed for Linux — widely available to everyday users.
@@ -158,27 +163,28 @@ graph TB
 
 openSUSE operates a sophisticated multi-branch model serving both rolling-release enthusiasts and those who prefer regular point releases:
 
-```mermaid
-gitGraph
-    commit id: "Factory"
-    branch tumbleweed
-    checkout tumbleweed
-    commit id: "TW-Daily"
-    commit id: "TW-Update"
-    commit id: "TW-Snapshot"
-    commit id: "TW-Rolling"
-    checkout main
-    commit id: "15.4 Fork"
-    branch leap15-4
-    checkout leap15-4
-    commit id: "Leap 15.4"
-    commit id: "15.4 Maint"
-    checkout main
-    commit id: "15.5 Fork"
-    branch leap15-5
-    checkout leap15-5
-    commit id: "Leap 15.5"
-```
+<div class="distro-model">
+  <div class="model-row">
+    <div class="model-node dev">Factory</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node dev rolling">Tumbleweed</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node dev rolling">TW-Daily</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node dev rolling">TW-Snapshot</div>
+  </div>
+  <div class="model-row" style="margin-top: 0.75rem;">
+    <div class="model-node">Leap 15.4</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Leap 15.5</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">...</div>
+  </div>
+  <div class="model-row" style="margin-top: 0.75rem;">
+    <div class="model-node">MicroOS</div>
+  </div>
+  <p class="model-caption">Factory feeds the rolling Tumbleweed snapshots and the periodic Leap point releases; MicroOS provides an immutable, container-focused variant.</p>
+</div>
 
 - **Factory**: Continuous development integration testing all submissions
 - **Tumbleweed**: Rolling release with daily snapshots after automated testing
