@@ -7,10 +7,15 @@ compile_sass = true
 # Whether to build a search index to be used later on by a JavaScript library
 build_search_index = false
 
+theme = "daisy"
+
 [markdown]
 
 [markdown.highlighting]
 theme = "catppuccin-mocha"
 
 [extra]
-# Put all your custom variables here
+enable_theme_switching = true
+daisyui_theme_light = "light"
+daisyui_theme_dark = "dark"
+
