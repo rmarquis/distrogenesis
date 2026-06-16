@@ -8,33 +8,45 @@ description = "Fedora is the community-driven upstream innovation platform where
   <div class="distro-header-phrase">"What if this crazy idea works?"</div>
 </div>
 
-## Overview
+## <i data-lucide="eye" class="section-icon"></i> Overview
 
-Fedora is the community-driven upstream innovation platform at the heart of the Red Hat ecosystem. It serves as a proving ground for emerging open source technologies, integrating the latest upstream advancements into a polished, usable distribution. Every six months, Fedora releases a new version that showcases the state of the art in Linux development, from container tools and desktop environments to kernel features and programming languages.
+Fedora is the community-driven upstream innovation platform at the heart of the Red Hat ecosystem. It integrates the latest stable upstream work into a polished, usable distribution, serving as a proving ground for emerging open source technologies.
 
-### Key Founding Principles
+### <i data-lucide="target" class="section-icon"></i> Key Founding Principles
 
-- **Upstream First**: Fedora works directly with upstream projects rather than carrying large downstream patches
-- **Rapid Innovation**: Six-month release cycle ensures users and developers get the latest technology quickly
-- **Freedom and Open Source**: Only free and open source software in the default repositories
-- **Community Governance**: Decisions are made by the Fedora community through elected bodies and open processes
-- **Emerging Technology Incubator**: New stacks are adopted early so they can mature through real-world use
+<ul class="feature-list">
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Upstream First:</strong> Fedora works directly with upstream projects rather than carrying large downstream patches.</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Rapid Innovation:</strong> A six-month release cycle delivers the latest technology to users and developers quickly.</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Freedom and Open Source:</strong> Default repositories contain only free and open source software.</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Community Governance:</strong> Decisions are made by elected bodies through transparent, open processes.</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Emerging Technology Incubator:</strong> New stacks are adopted early so they mature through real-world use.</li>
+</ul>
 
-### Primary Target Audience
+### <i data-lucide="users" class="section-icon"></i> Primary Target Audience
 
-- **Open Source Developers**: Those building applications on the latest languages, libraries, and tools
-- **Enthusiasts and Early Adopters**: Users who want to experience new Linux features first
-- **Students and Educators**: A freely available platform for learning modern computing
-- **Upstream Contributors**: People who want to improve Linux software where it lands first
-- **System Administrators**: Professionals who want a preview of technologies heading to enterprise platforms
+<ul class="feature-list">
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Open Source Developers:</strong> Those building on the latest languages, libraries, and tools.</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Enthusiasts and Early Adopters:</strong> Users who want to experience new Linux features first.</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Students and Educators:</strong> A freely available platform for learning modern computing.</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Upstream Contributors:</strong> People who want to improve Linux software where it lands first.</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>System Administrators:</strong> Professionals who want a preview of technologies heading to enterprise platforms.</li>
+</ul>
 
-### Development Philosophy
+### <i data-lucide="quote" class="section-icon"></i> Development Philosophy
 
-Fedora's evolution follows **upstream-driven innovation**: each release integrates the latest stable upstream work while maintaining a usable, coherent system. The project values transparency, meritocracy, and "release early, release often" iteration. Technologies that prove themselves in Fedora often become the foundation for enterprise Linux products and downstream distributions.
+Fedora evolves through upstream-driven innovation: each release weaves the latest stable upstream work into a coherent system. The project values transparency, meritocracy, and "release early, release often" iteration. Technologies that prove themselves in Fedora often become the foundation for enterprise Linux products and downstream distributions.
 
-## Personality
+<div class="highlight-box"><i data-lucide="quote" class="inline-icon"></i> <strong>Philosophy:</strong> "What if this crazy idea works?"</div>
 
-### Alex Rivera (Fedora)
+## <i data-lucide="user" class="section-icon"></i> Personality
+
+<div class="character-card">
+  <div class="character-portrait">
+    <img src="../pics/fedora.png" alt="Alex Rivera">
+  </div>
+  <div class="character-description">
+
+### <i data-lucide="user" class="section-icon"></i> Alex Rivera (Fedora)
 
 **Alex Rivera** has a heart-shaped face with light olive skin that seems to glow with the reflected light of monitors, smooth with a faint natural flush high on the cheekbones. Their medium-length wavy brown hair is thick and slightly tousled, individual waves catching the light to create a halo effect, pushed back from their forehead with a simple matte black hair clip. Their warm brown eyes are wide and bright, perpetually alight with the spark of a new idea, framed by dark lashes and slightly asymmetrical eyebrows—one arches higher than the other when they're excited, which is often. Their nose is narrow with a slight bump, their mouth full and quick to break into a grin that shows a small gap between their front teeth. They have a lean, wiry build, all energy and angles, with long fingers that drum constantly on surfaces. Their posture is forward-leaning, as if perpetually about to spring toward a whiteboard to capture a thought. A faint constellation of faded acne scars across their jaw gives their face character and dimension.
 
@@ -46,150 +58,123 @@ Alex moves with kinetic enthusiasm, constantly in motion—bouncing on the balls
 
 **Philosophy:** "What if this crazy idea works?"
 
+  </div>
+</div>
+
 #### Image Generation Prompt: Alex Rivera
 
-```
-A 25-year-old Latinx person with light olive skin and faint natural flush on high cheekbones, thick medium-length wavy brown hair slightly tousled with individual waves catching light, pushed back with a simple matte black hair clip, warm brown eyes wide and bright with idea-spark framed by dark lashes and slightly asymmetrical expressive eyebrows, narrow nose with slight bump, full mouth with a small gap between front teeth showing in a quick grin, lean wiry build with long fingers, faded acne scars across jaw, wearing a deep Fedora blue (#294172) technical mid-weight cotton-poly blend hoodie with smooth outer face and soft brushed interior, asymmetric matte gunmetal zipper angling from left shoulder to right hip, oversized structured hood brim, heather grey merino wool base layer visible at collar with fine ribbed texture, dark indigo raw selvedge denim jeans cuffed twice revealing charcoal wool socks with subtle geometric diamond patterns, charcoal knit running shoes with bright white soles and single electric blue accent line, simple black silicone smartwatch band with blank dark display showing abstract geometric data visualizations, standing in a trendy studio loft with polished concrete floors and natural tan woven jute rug, entire wall covered in whiteboards with overlapping architectural diagrams flowcharts and abstract schematic drawings in blue green and black marker shapes and connecting lines, matte black steel and reclaimed wood standing desk with ultrawide monitor, 3D-printed prototype drone frame in white PLA, breadboard with snaking wires, Raspberry Pi cluster in transparent acrylic case with blinking LEDs, cool blue-white LED ceiling strips mixed with warm adjustable architect's lamp, large industrial windows showing twilight campus scene outside with indigo sky, cartoonish but realistic digital illustration style, professional character design, clean lines, soft shading, Fedora blue (#294172) and white and electric blue color palette with charcoal and warm wood accents, high-contrast innovative lighting, kinetic creative energy mood
-```
-
-## History and Context
-
-### The Founding Story (1993-2003)
-
-Red Hat was founded by Bob Young and Marc Ewing in 1993, with Ewing's "Red Hat Linux" (named after his Cornell lacrosse cap) becoming the foundation. Red Hat Linux pioneered practical, commercially friendly packaging and introduced the RPM package manager, which made Linux software management reliable. By the early 2000s, Red Hat Linux had grown into a dual-use product: a community distribution and the basis for an enterprise offering. In 2003, the Fedora Project was created as a community-driven upstream project, separating community innovation from the enterprise product line and giving contributors direct ownership of the distribution's future.
-
-### Why Fedora is Foundational
-
-- **Community Linux Pioneer**: Demonstrated that a commercially sponsored distribution can remain community-governed
-- **RPM Standard**: Helped establish the RPM package format as a widely used Linux standard
-- **Upstream Integration Model**: Proved that integrating upstream work early produces better enterprise software
-- **Innovation Pipeline**: Serves as the primary testbed where new technologies mature before reaching enterprise users
-- **Industry Standards**: Early adoption of SELinux, systemd, Wayland, PipeWire, and container technologies
-- **Global Community**: Built one of the largest and most active volunteer-driven Linux projects
-
-### Major Milestones
-
-- **1993**: Bob Young and Marc Ewing found Red Hat, targeting the commercial Linux market
-- **1995**: Red Hat Linux 2.0 introduces the RPM package manager, revolutionizing Linux software management
-- **1999**: Red Hat IPO, the most successful first-day stock performance in NASDAQ history at the time
-- **2003**: Fedora Project created as a community-driven upstream project
-- **2006**: Fedora Core merges with Fedora Extras, becoming a fully community-curated distribution
-- **2011**: Fedora adopts systemd, shaping modern Linux initialization
-- **2014**: Fedora.next introduces editions for Workstation, Server, and Cloud
-- **2021**: Fedora Linux 34 ships PipeWire by default, unifying Linux audio
-- **2024**: Fedora continues six-month releases with Atomic Desktops and AI/ML tooling
-
-### Development Process & Community Structure
-
-#### Fedora Development Cycle
-
-The Fedora community operates a transparent, community-driven development model that turns upstream innovation into a stable distribution:
-
-```mermaid
-graph TB
-    A[Upstream Projects] --> B[Fedora Rawhide]
-    B --> C[Fedora Alpha/Beta]
-    C --> D[Fedora Stable Release]
-    D --> E{Stability Assessment}
-    E -->|Needs More Testing| B
-    E -->|Stable and Mature| F[Accepted Upstream Contribution]
-
-    G[Community Contributors] --> B
-    H[Red Hat Engineering] --> B
-    I[Special Interest Groups] --> C
-
-    style D fill:#e3f2fd
-    style F fill:#e8f5e8
+```text
+A 25-year-old Latinx person with light olive skin and faint natural flush on high cheekbones, thick medium-length wavy brown hair slightly tousled with individual waves catching light, pushed back with a simple matte black hair clip, warm brown eyes wide and bright with idea-spark framed by dark lashes and slightly asymmetrical expressive eyebrows, narrow nose with slight bump, full mouth with a small gap between front teeth showing in a quick grin, lean wiry build with long fingers, faded acne scars across jaw, wearing a deep Fedora blue (#294172) technical mid-weight cotton-poly blend hoodie with smooth outer face and soft brushed interior, asymmetric matte gunmetal zipper angling from left shoulder to right hip, oversized structured hood brim, heather grey merino wool base layer visible at collar with fine ribbed texture, dark indigo raw selvedge denim jeans cuffed twice revealing charcoal wool socks with subtle geometric diamond patterns, charcoal knit running shoes with bright white soles and single electric blue accent line, simple black silicone smartwatch band with blank dark display showing abstract geometric data visualizations, standing in a trendy studio loft with polished concrete floors and natural tan woven jute rug, entire wall covered in whiteboards with overlapping architectural diagrams flowcharts and abstract schematic drawings in blue green and black marker shapes and connecting lines, matte black steel and reclaimed wood standing desk with ultrawide monitor, 3D-printed prototype drone frame in white PLA, breadboard with snaking wires, Raspberry Pi cluster in transparent acrylic case with blinking LEDs, cool blue-white LED ceiling strips mixed with warm adjustable architect's lamp, large industrial windows showing twilight campus scene outside with indigo sky, cartoonish but realistic digital illustration style, professional character design, clean lines, soft shading, Fedora blue (#294172) and white and electric blue color palette with charcoal and warm wood accents, high-contrast innovation mood
 ```
 
-#### Community Governance Structure
+## <i data-lucide="clock" class="section-icon"></i> History and Context
 
-Red Hat sponsors Fedora while the community retains technical leadership:
+### <i data-lucide="book-open" class="section-icon"></i> The Founding Story (1993–2003)
 
-```mermaid
-graph TD
-    A[Red Hat Inc] --> B[Fedora Sponsorship]
-    A --> C[Engineering Support]
+Red Hat was founded by Bob Young and Marc Ewing in 1993. Ewing's "Red Hat Linux"—named after his Cornell lacrosse cap—became the foundation of the company's distribution work. Red Hat Linux pioneered practical, commercially friendly packaging and introduced the RPM package manager, which made Linux software management reliable. By the early 2000s, Red Hat Linux had grown into a dual-use product: a community distribution and the basis for an enterprise offering. In 2003, the Fedora Project was created as a community-driven upstream project, separating community innovation from the enterprise product line and giving contributors direct ownership of the distribution's future.
 
-    D[Fedora Community] --> E[Fedora Engineering & Steering Committee]
-    E --> F[Package Maintainers]
-    E --> G[Special Interest Groups]
+### <i data-lucide="trending-up" class="section-icon"></i> Why Fedora is Foundational
 
-    H[Fedora Council] --> I[Community Leadership]
-    H --> J[Technical Decisions]
+<ul class="feature-list">
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Community Linux Pioneer:</strong> Demonstrated that a commercially sponsored distribution can remain community-governed.</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>RPM Standard:</strong> Helped establish the RPM package format as a widely used Linux standard.</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Upstream Integration Model:</strong> Proved that integrating upstream work early produces better enterprise software.</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Innovation Pipeline:</strong> Serves as a primary testbed where new technologies mature before reaching enterprise users.</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Industry Standards:</strong> Early adoption of SELinux, systemd, Wayland, PipeWire, and container technologies.</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Global Community:</strong> Built one of the largest and most active volunteer-driven Linux projects.</li>
+</ul>
 
-    K[Red Hat Engineers] --> L{Dual Role}
-    L --> M[Community Contributors]
-    L --> N[Corporate Employees]
+### <i data-lucide="flag" class="section-icon"></i> Major Milestones
 
-    O[Hardware Vendors] --> P[Compatibility Testing]
-    O --> Q[Driver Support]
+- **1993**: Bob Young and Marc Ewing found Red Hat, targeting the commercial Linux market.
+- **1995**: Red Hat Linux 2.0 introduces the RPM package manager, revolutionizing Linux software management.
+- **1999**: Red Hat IPO becomes one of the most successful first-day stock performances in NASDAQ history at the time.
+- **2003**: The Fedora Project is created as a community-driven upstream project.
+- **2007**: Fedora Core merges with Fedora Extras, becoming a fully community-curated distribution.
+- **2011**: Fedora adopts systemd, shaping modern Linux initialization.
+- **2014**: Fedora.next introduces editions for Workstation, Server, and Cloud.
+- **2021**: Fedora Linux 34 ships PipeWire by default, unifying Linux audio.
+- **Present**: Fedora continues six-month releases with Atomic Desktops and the latest upstream toolchains.
 
-    R[Community Innovation] --> E
+## <i data-lucide="git-branch" class="section-icon"></i> Development Process
 
-    style A fill:#cc0000
-    style E fill:#2196f3
-    style H fill:#4caf50
-    style L fill:#ff9800
-```
+### <i data-lucide="git-branch" class="section-icon"></i> Fedora Development Cycle
 
-#### Release Methodology & Quality Assurance
+The Fedora community operates a transparent, community-driven model that turns upstream innovation into a stable distribution:
+
+<div class="distro-model">
+  <div class="model-row">
+    <div class="model-node">Upstream Projects</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Fedora Rawhide</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Alpha / Beta</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Stable Release</div>
+  </div>
+</div>
+<p class="model-caption">Upstream innovations land in Rawhide, pass through alpha and beta testing, and mature into a stable Fedora release.</p>
+
+### <i data-lucide="landmark" class="section-icon"></i> Community Governance Structure
+
+Red Hat sponsors Fedora while the community retains technical leadership. The Fedora Council sets community direction, the Fedora Engineering and Steering Committee guides technical work, and package maintainers plus Special Interest Groups carry out day-to-day development. Red Hat engineers often participate as community members as well as employees, while hardware vendors and contributors supply testing, drivers, and new ideas.
+
+### <i data-lucide="shield-check" class="section-icon"></i> Release Methodology & Quality Assurance
 
 Fedora uses a fast, transparent quality process designed for community participation:
 
-1. **Rapid Innovation Cycle**: 6-month releases with latest technologies
-2. **Community Testing**: Extensive alpha and beta testing by enthusiasts
-3. **Automated CI/CD**: Comprehensive automated testing infrastructure
-4. **Go/No-Go Meetings**: Community decision on release readiness
-5. **Rawhide Continuity**: A rolling development branch that feeds each release
+1. **Rapid Innovation Cycle**: 6-month releases with the latest technologies.
+2. **Community Testing**: Extensive alpha and beta testing by enthusiasts.
+3. **Automated CI/CD**: Comprehensive automated testing infrastructure.
+4. **Go/No-Go Meetings**: Community decision on release readiness.
+5. **Rawhide Continuity**: A rolling development branch that feeds each release.
 
-#### Technology Flow Workflow
+### <i data-lucide="workflow" class="section-icon"></i> Technology Flow Workflow
 
 New technologies enter Fedora through Rawhide and are refined by the community:
 
-```mermaid
-graph LR
-    A[New Technology] --> B[Fedora Rawhide Integration]
-    B --> C[Community Testing - 6 months]
-    C --> D{Stability Assessment}
-    D -->|Stable| E[Fedora Stable Feature]
-    D -->|Issues| F[Refinement Cycle]
+<div class="distro-model">
+  <div class="model-row">
+    <div class="model-node">New Technology</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Rawhide Integration</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Community Testing</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Stable Feature</div>
+  </div>
+</div>
+<p class="model-caption">New technologies enter Rawhide, are exercised by the community for roughly six months, and graduate to stable Fedora features once they are deemed ready.</p>
 
-    style C fill:#e1f5fe
-    style E fill:#e8f5e8
-```
+### <i data-lucide="git-compare" class="section-icon"></i> Contrasts with Other Distributions
 
-### Release Model
+- **Debian**: Community democracy vs. commercially sponsored upstream integration.
+- **Ubuntu**: Single-company control vs. community council governance.
+- **openSUSE**: YaST and openQA tooling vs. RPM and Fedora CI.
+- **Arch Linux**: Rolling release vs. scheduled six-month releases.
+- **Enterprise Linux distributions**: Long-term enterprise stability vs. leading-edge community innovation.
+
+## <i data-lucide="calendar" class="section-icon"></i> Release Model
 
 Fedora publishes a new release approximately every six months:
 
 <div class="distro-model">
   <div class="model-row">
-    <div class="model-node dev rolling">Rawhide</div>
+    <div class="model-node rolling">Rawhide</div>
     <div class="model-arrow">→</div>
-    <div class="model-node">F37</div>
+    <div class="model-node">F(N)</div>
     <div class="model-arrow">→</div>
-    <div class="model-node">F38</div>
+    <div class="model-node">F(N+1)</div>
     <div class="model-arrow">→</div>
-    <div class="model-node">F39</div>
+    <div class="model-node">F(N+2)</div>
     <div class="model-arrow">→</div>
-    <div class="model-node">F40</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">F41</div>
+    <div class="model-node">F(N+3)</div>
   </div>
-  <p class="model-caption">The rolling Rawhide branch continuously feeds a new stable Fedora release every six months.</p>
 </div>
+<p class="model-caption">The rolling Rawhide branch continuously feeds a new stable Fedora release every six months.</p>
 
-- **Fedora**: 6-month releases with the latest technologies and a 13-month lifecycle
-- **Rawhide**: Continuous development branch feeding the next Fedora release
-- **Editions**: Fedora Workstation, Fedora Server, Fedora IoT, Fedora Cloud, and Fedora Atomic Desktops
-- **Lifecycle**: Each release is supported for approximately 13 months with updates
-- **Upgrade Path**: Users can upgrade from one release to the next using DNF system-upgrade
-
-### Contrasts with Other Distributions
-
-- **Debian**: Community democracy vs. commercially sponsored upstream integration
-- **Ubuntu**: Single-company control vs. community council governance
-- **openSUSE**: YaST and openQA tooling vs. RPM and Fedora CI
-- **Arch Linux**: Rolling release vs. scheduled six-month releases
-- **Enterprise Linux distributions**: Long-term enterprise stability vs. leading-edge community innovation
+- **Fedora**: 6-month releases with the latest technologies and a ~13-month lifecycle.
+- **Rawhide**: Continuous development branch feeding the next Fedora release.
+- **Editions**: Fedora Workstation, Fedora Server, Fedora IoT, Fedora Cloud, and Fedora Atomic Desktops.
+- **Lifecycle**: Each release is supported for approximately 13 months with updates.
+- **Upgrade Path**: Users can upgrade from one release to the next using DNF system-upgrade.
