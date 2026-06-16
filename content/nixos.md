@@ -8,33 +8,43 @@ description = "The first truly reproducible and declarative Linux distribution, 
   <div class="distro-header-phrase">"Impurity is the root of all system administration evil."</div>
 </div>
 
-## Overview
+## <i data-lucide="eye" class="section-icon"></i> Overview
 
-NixOS fundamentally reimagines operating system design through pure functional programming principles, creating the first truly reproducible and declarative Linux distribution. Developed by Eelco Dolstra starting in 2003, it solved long-standing problems in system administration by making configurations mathematical functions rather than accumulated state changes.
+NixOS reimagines operating system design through pure functional programming, creating the first truly reproducible and declarative Linux distribution. Developed by Eelco Dolstra starting in 2003, it treats system configurations as mathematical functions rather than accumulated state changes.
 
-**Philosophy:** "Impurity is the root of all system administration evil."
+<div class="highlight-box"><i data-lucide="quote" class="inline-icon"></i> <strong>Philosophy:</strong> "Impurity is the root of all system administration evil."</div>
 
-### Key Founding Principles
+### <i data-lucide="target" class="section-icon"></i> Key Founding Principles
 
-- **Functional Programming**: System configuration as pure functions with no side effects
-- **Complete Reproducibility**: Identical configurations produce bit-for-bit identical systems
-- **Declarative Management**: Describe desired state, not procedural steps to achieve it
-- **Atomic Operations**: System changes are either completely successful or leave no trace
+<ul class="feature-list">
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Functional Programming:</strong> System configuration as pure functions with no side effects</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Complete Reproducibility:</strong> Identical configurations produce equivalent systems across environments</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Declarative Management:</strong> Describe desired state, not procedural steps to achieve it</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Atomic Operations:</strong> System changes are either completely successful or leave no trace</li>
+</ul>
 
-### Primary Target Audience
+### <i data-lucide="users" class="section-icon"></i> Primary Target Audience
 
-- **DevOps Engineers**: Professionals requiring perfect reproducibility and infrastructure-as-code approaches
-- **System Researchers**: Those exploring advanced system administration methodologies
-- **Development Teams**: Organizations needing identical development, testing, and production environments
-- **Infrastructure Architects**: Those designing complex, maintainable system deployments
+<ul class="feature-list">
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>DevOps Engineers:</strong> Professionals requiring reproducible infrastructure-as-code approaches</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>System Researchers:</strong> Those exploring advanced system administration methodologies</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Development Teams:</strong> Organizations needing identical development, testing, and production environments</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Infrastructure Architects:</strong> Those designing complex, maintainable system deployments</li>
+</ul>
 
-### Development Philosophy
+### <i data-lucide="quote" class="section-icon"></i> Development Philosophy
 
-NixOS's evolution follows **mathematical consistency** - each improvement strengthens the functional programming foundation rather than adding conventional features, creating increasingly powerful declarative capabilities.
+NixOS's evolution follows **mathematical consistency** — each improvement strengthens the functional programming foundation rather than adding conventional features, creating increasingly powerful declarative capabilities.
 
-## Personality
+## <i data-lucide="user" class="section-icon"></i> Personality
 
-### Dr. Adelaide "Proof" Chen
+<div class="character-card">
+  <div class="character-portrait">
+    <img src="../pics/nixos.png" alt="Dr. Adelaide &quot;Proof&quot; Chen">
+  </div>
+  <div class="character-description">
+
+### <i data-lucide="sparkles" class="section-icon"></i> Dr. Adelaide "Proof" Chen
 
 **Dr. Adelaide "Proof" Chen** possesses a heart-shaped face with high, pronounced cheekbones and smooth porcelain skin that catches the cool blue-white glow of her monitors. Her long straight black hair is pulled into a severe low ponytail, each strand so precisely aligned it looks almost architectural, with a few shorter wisps escaping at her temples to soften the geometry. Her eyes are a deep dark brown, almost obsidian, narrowed in perpetual focused concentration—eyes that flicker with rapid calculation when she reads a configuration file. Thin, sharp eyebrows frame them like precise vector lines. Her lips are naturally pale, pressed into a thin line when debugging, relaxing into a barely perceptible half-smile when a derivation evaluates cleanly. She has the compact, controlled posture of someone who treats her own body as a well-instrumented system: shoulders square but not rigid, spine straight, hands held slightly forward and ready to gesture. A faint scar traces her left knuckle—a reminder from an early hardware build. When she speaks, her head tilts exactly fifteen degrees, a micro-expression of curiosity that she is likely unaware of.
 
@@ -44,207 +54,165 @@ Her home office occupies what was once a second bedroom, now converted into a co
 
 Adelaide moves through her workspace with economical precision, never taking a step that doesn't serve a purpose. When she stands at the whiteboard to trace a derivation, she holds the marker like a conductor's baton and moves in tight, controlled arcs, her wrist pivoting to create perfect arrowheads. She paces when thinking—three steps toward the whiteboard, pivot, three steps back—her boots making soft, rhythmic thuds. She explains concepts with her hands held at chest height, fingers spread to frame invisible structures, occasionally stabbing a finger upward to punctuate a point about referential transparency. There is an intense, humming energy about her, like a processor running at high clock speed: she gives off heat, her attention radiating outward in a cone. When she sits, she perches on the edge of her chair rather than settling into it, as if ready to spring up the moment a build completes. She sips her tea in measured intervals, three precise swallows, then sets the cup down at the exact same angle each time.
 
+  </div>
+</div>
+
 #### Image Generation Prompt
 
-```
+```text
 A 34-year-old East Asian woman with a heart-shaped face and smooth porcelain skin, long straight black hair pulled into a severe low ponytail with a few escaped wisps at the temples, deep obsidian-brown eyes narrowed in focused concentration behind thin gunmetal titanium hexagonal geometric glasses with anti-reflective blue coating, thin sharp eyebrows, pale lips pressed into a precise line, a faint scar on her left knuckle, wearing a structured deep navy wool-blend blazer with crisp tailored shoulders over a bone-white cotton poplin mandarin-collar shirt fastened to the top button, tailored charcoal wool trousers with a clean crease breaking above black matte leather ankle boots with a low stacked heel, a simple brushed silver band on her right middle finger, standing in a home office with floor-to-ceiling whiteboards covered in colorful abstract mathematical notation and system architecture diagrams in blue crimson black and green dry-erase ink, a solid pale ash wood desk with a dual-monitor workstation displaying code, a ceramic cup in solid matte NixOS blue (#5277C3) with no markings on a cork coaster beside a small succulent, cool 5000K overhead panel lighting mixed with warm amber desk lamp glow, blinds drawn against night outside creating a submarine-like focused atmosphere, she holds a marker like a conductor's baton mid-gesture at the whiteboard, cartoonish but realistic digital illustration style, professional character design, clean lines, soft shading, NixOS blue (#5277C3) and deep navy and white color palette with accents of crimson and amber, cool blue-white and warm amber lighting contrast, intense scholarly precision mood
 ```
 
-## History and Context
+## <i data-lucide="clock" class="section-icon"></i> History and Context
 
-### Founding Story
+### <i data-lucide="book-open" class="section-icon"></i> Founding Story
 
-Eelco Dolstra began developing the Nix package manager in 2003 as part of his PhD research at Utrecht University, focusing on solving the "dependency hell" problem through functional programming principles. His thesis "The Purely Functional Software Deployment Model" laid the theoretical foundation for treating software deployment as mathematics rather than imperative procedures. NixOS emerged in 2006 as a proof-of-concept: an entire operating system built around these functional principles, demonstrating that declarative system management could work in practice.
+Eelco Dolstra began developing the Nix package manager in 2003 as part of his PhD research at Utrecht University, focusing on solving dependency problems through functional programming principles. His thesis *The Purely Functional Software Deployment Model* laid the theoretical foundation for treating software deployment as mathematics rather than imperative procedures. NixOS emerged in 2006 as a proof-of-concept: an entire operating system built around these functional principles.
 
-### Why NixOS is an Honorable Mention
+### <i data-lucide="award" class="section-icon"></i> Why NixOS is an Honorable Mention
 
 NixOS earns recognition not as a traditional foundational distribution, but as a **paradigm pioneer** that fundamentally challenges how operating systems should work:
 
-- **Theoretical Breakthrough**: First OS to implement pure functional programming principles at system level
-- **Reproducibility Revolution**: Solved the "configuration drift" problem that plagues all other Linux distributions
-- **DevOps Influence**: Anticipated and enabled modern infrastructure-as-code and immutable infrastructure approaches
-- **Academic Impact**: Influenced computer science research in software deployment and system configuration
-- **Future Template**: Demonstrates how next-generation operating systems might be designed
-- **Industry Adoption**: Concepts increasingly adopted by cloud platforms and container orchestration
+<ul class="feature-list">
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Theoretical Breakthrough:</strong> First OS to implement pure functional programming principles at the system level</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Reproducibility Revolution:</strong> Solved the configuration-drift problem that plagues imperative Linux distributions</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>DevOps Influence:</strong> Anticipated and enabled modern infrastructure-as-code and immutable infrastructure approaches</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Academic Impact:</strong> Influenced computer science research in software deployment and system configuration</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Future Template:</strong> Demonstrates how next-generation operating systems might be designed</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Industry Adoption:</strong> Concepts increasingly adopted by cloud platforms and container orchestration</li>
+</ul>
 
-### Major Milestones
+### <i data-lucide="flag" class="section-icon"></i> Major Milestones
 
-- **2003**: Eelco Dolstra begins Nix package manager research at Utrecht University
-- **2004**: Nix package manager prototype demonstrates functional package management
-- **2006**: NixOS 0.01 released - first operating system built on functional principles
-- **2008**: Dolstra's PhD thesis published, establishing theoretical foundation
-- **2012**: Hydra build farm developed, enabling large-scale reproducible builds
-- **2015**: NixOS gains production adoption at companies requiring perfect reproducibility
-- **2018**: Flakes experimental feature introduces improved reproducibility and composability
-- **2020**: Major cloud platforms begin offering NixOS support
-- **2022**: Growing enterprise adoption for infrastructure-as-code deployments
-
-### Development Process and Community Structure
-
-#### Release Model
-
-NixOS follows a 6-month release cycle with stable branches and continuous development:
-
-<div class="distro-model">
-  <div class="model-column">
-    <div class="model-row">
-      <div class="model-node">22.05</div>
-      <div class="model-arrow">→</div>
-      <div class="model-node">22.11</div>
-      <div class="model-arrow">→</div>
-      <div class="model-node">23.05</div>
-      <div class="model-arrow">→</div>
-      <div class="model-node dev rolling">nixos-unstable</div>
-    </div>
-    <div class="model-row">
-      <div class="model-node">22.05.1 Patch</div>
-      <div class="model-arrow">→</div>
-      <div class="model-node">22.05.5 Final</div>
-    </div>
-    <div class="model-row">
-      <div class="model-node">22.11.1 Patch</div>
-      <div class="model-arrow">→</div>
-      <div class="model-node">22.11.4 Active</div>
-    </div>
-    <div class="model-row">
-      <div class="model-node">23.05.1</div>
-      <div class="model-arrow">→</div>
-      <div class="model-node">23.05.2 Current</div>
-    </div>
-  </div>
-  <p class="model-caption">Six-month stable releases (May/November) branch from the main development line and receive patch updates for ~7 months; nixos-unstable rolls continuously ahead.</p>
+<div class="timeline">
+  <div class="timeline-item"><span class="timeline-year">2003</span> Eelco Dolstra begins Nix package manager research at Utrecht University</div>
+  <div class="timeline-item"><span class="timeline-year">2004</span> Nix package manager prototype demonstrates functional package management</div>
+  <div class="timeline-item"><span class="timeline-year">2006</span> NixOS 0.01 released — first operating system built on functional principles</div>
+  <div class="timeline-item"><span class="timeline-year">2008</span> Dolstra's PhD thesis published, establishing the theoretical foundation</div>
+  <div class="timeline-item"><span class="timeline-year">2012</span> Hydra build farm developed, enabling large-scale reproducible builds</div>
+  <div class="timeline-item"><span class="timeline-year">2015</span> NixOS gains production adoption at companies requiring reproducibility</div>
+  <div class="timeline-item"><span class="timeline-year">2021</span> Flakes experimental feature introduces improved reproducibility and composability</div>
+  <div class="timeline-item"><span class="timeline-year">2020s</span> Cloud platforms and enterprises expand adoption for infrastructure-as-code deployments</div>
 </div>
 
-- **Stable Releases**: 6-month cycle (May/November) with 7-month support
-- **Unstable**: Continuous integration of latest packages and features
-- **Reproducible Builds**: Identical configurations produce identical systems
-- **Rollback Support**: Atomic upgrades with instant rollback capability
-- **Flakes**: Experimental feature for fully reproducible system configurations
+## <i data-lucide="git-branch" class="section-icon"></i> Development Process
 
-#### Functional Configuration Development Workflow
+### <i data-lucide="workflow" class="section-icon"></i> Functional Configuration Development Workflow
 
 NixOS operates a unique development model where system configurations are treated as mathematical expressions:
 
-```mermaid
-graph TB
-    A[Nixpkgs Repository] --> B[Package Expressions]
-    B --> C[Evaluation Phase]
-    C --> D[Dependency Graph]
-    D --> E[Build Phase]
-    E --> F[Store Paths]
-    F --> G[System Generation]
+<div class="distro-model">
+  <div class="model-row">
+    <div class="model-node">Nixpkgs Repository</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Evaluation Phase</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Build Phase</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Store Paths</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">System Generation</div>
+  </div>
+</div>
+<p class="model-caption">Pure expressions from Nixpkgs are evaluated, built into immutable store paths, and activated as a system generation.</p>
 
-    H[User Configuration] --> I[configuration.nix]
-    I --> J[NixOS Module System]
-    J --> K[Merged Configuration]
-    K --> C
-
-    L[Hydra Build Farm] --> M[Binary Cache]
-    M --> N[Reproducible Builds]
-
-    O[Channel Updates] --> P[Tested Configurations]
-    P --> Q[Release Process]
-
-    style F fill:#7c4dff
-    style G fill:#00bcd4
-    style N fill:#4caf50
-```
-
-#### Community Governance and RFC Process
+### <i data-lucide="landmark" class="section-icon"></i> Community Governance and RFC Process
 
 NixOS employs a structured approach to technical decision-making through RFCs (Request for Comments):
 
-```mermaid
-graph TD
-    A[NixOS Foundation] --> B[Infrastructure Support]
-    A --> C[Legal Framework]
+<div class="distro-model">
+  <div class="model-column">
+    <div class="model-node">NixOS Foundation</div>
+    <div class="model-arrow">↓</div>
+    <div class="model-node">RFC Steering Committee</div>
+    <div class="model-arrow">↓</div>
+    <div class="model-node">Core Team</div>
+    <div class="model-arrow">↓</div>
+    <div class="model-node">Working Groups</div>
+    <div class="model-arrow">↓</div>
+    <div class="model-node">Community Contributors</div>
+  </div>
+</div>
+<p class="model-caption">Governance flows from the foundation through RFC steering and core maintainers to working groups and community contributors.</p>
 
-    D[RFC Steering Committee] --> E[Technical Decisions]
-    E --> F[RFC Process]
-
-    G[Core Team] --> H[Repository Maintenance]
-    G --> I[Release Management]
-
-    J[Community Contributors] --> K[Package Maintenance]
-    J --> L[Module Development]
-    J --> M[Documentation]
-
-    N[Working Groups] --> O[Specialized Areas]
-    O --> P[Security Team]
-    O --> Q[Documentation Team]
-    O --> R[Release Team]
-
-    style D fill:#7c4dff
-    style G fill:#00bcd4
-    style N fill:#4caf50
-    style A fill:#ff6b35
-```
-
-#### Declarative System Configuration Flow
+### <i data-lucide="layers" class="section-icon"></i> Declarative System Configuration Flow
 
 The revolutionary process by which NixOS builds systems from pure expressions:
 
-```mermaid
-graph LR
-    A[System Configuration] --> B[Nix Expression Language]
-    B --> C{Module System}
-    C --> D[Service Definitions]
-    C --> E[Package Selections]
-    C --> F[System Settings]
+<div class="distro-model">
+  <div class="model-column">
+    <div class="model-node">Declarative Configuration</div>
+    <div class="model-arrow">↓</div>
+    <div class="model-node">Module System</div>
+    <div class="model-arrow">↓</div>
+    <div class="model-node">Evaluation</div>
+    <div class="model-arrow">↓</div>
+    <div class="model-node">Nix Store</div>
+    <div class="model-arrow">↓</div>
+    <div class="model-node">System Profile</div>
+  </div>
+</div>
+<p class="model-caption">The module system evaluates a declarative configuration into immutable store paths that become the active system profile.</p>
 
-    G[Evaluation] --> H[Dependency Resolution]
-    H --> I[Build Instructions]
-    I --> J[Nix Store]
-    J --> K[System Profile]
-    K --> L[Bootloader Entry]
-
-    M[Rollback Capability] --> N[Previous Generations]
-
-    style C fill:#7c4dff
-    style J fill:#00bcd4
-    style L fill:#4caf50
-```
-
-#### Nixpkgs Development Architecture
+### <i data-lucide="package" class="section-icon"></i> Nixpkgs Development Architecture
 
 The largest and most up-to-date package repository managed through functional principles:
 
-```mermaid
-graph TB
-    A[Upstream Sources] --> B[Nix Expressions]
-    B --> C[Stdenv Build Environment]
-    C --> D[Build Process]
-    D --> E[Output Validation]
-    E --> F[Store Path Generation]
+<div class="distro-model">
+  <div class="model-row">
+    <div class="model-node">Upstream Sources</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Nix Expressions</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Build Process</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Store Paths</div>
+  </div>
+</div>
+<p class="model-caption">Upstream sources are described as Nix expressions, built reproducibly, and stored as immutable paths.</p>
 
-    G[Overlays System] --> H[Package Customization]
-    H --> I[User Modifications]
+### <i data-lucide="git-compare" class="section-icon"></i> Contrasts with Other Distributions
 
-    J[Flakes System] --> K[Reproducible Inputs]
-    K --> L[Lock Files]
-    L --> M[Perfect Reproducibility]
+<ul class="feature-list">
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Traditional Linux:</strong> Imperative vs. declarative configuration</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Arch Linux:</strong> Manual setup vs. mathematical specification</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Debian:</strong> Accumulated state vs. pure functional approach</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Container Systems:</strong> Mutable vs. immutable infrastructure</li>
+</ul>
 
-    N[Cross-compilation] --> O[Multi-architecture]
-    O --> P[Embedded Systems]
-
-    style F fill:#7c4dff
-    style M fill:#00bcd4
-    style P fill:#4caf50
-```
-
-#### Contrasts with Other Distributions
-
-- **Traditional Linux**: Imperative vs. declarative configuration
-- **Arch Linux**: Manual setup vs. mathematical specification
-- **Debian**: Accumulated state vs. pure functional approach
-- **Container Systems**: Mutable vs. immutable infrastructure
-
-#### Release Methodology and Quality Assurance
+### <i data-lucide="shield-check" class="section-icon"></i> Quality Assurance
 
 NixOS's quality process relies on mathematical principles and automated testing:
 
-1. **Continuous Integration**: Every change tested across multiple scenarios
-2. **Reproducible Builds**: Bit-for-bit identical results across environments
-3. **Channel System**: Staged release process with extensive testing
-4. **Hydra Build Farm**: Massive distributed building and testing infrastructure
-5. **Property-based Testing**: Testing system properties rather than specific implementations
+<ul class="feature-list">
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Continuous Integration:</strong> Every change tested across multiple scenarios</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Reproducible Builds:</strong> Identical configurations produce equivalent systems</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Channel System:</strong> Staged release process with extensive testing</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Hydra Build Farm:</strong> Distributed building and testing infrastructure</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Property-based Testing:</strong> Testing system properties rather than specific implementations</li>
+</ul>
+
+## <i data-lucide="calendar" class="section-icon"></i> Release Model
+
+NixOS follows a six-month release cycle with stable branches and continuous development:
+
+<div class="distro-model">
+  <div class="model-row">
+    <div class="model-node rolling">nixos-unstable</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node lts">YY.05</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node lts">YY.11</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node lts">(YY+1).05</div>
+  </div>
+</div>
+<p class="model-caption">Stable releases branch from nixos-unstable every six months (May/November) and receive patch updates until about one month after the next stable release.</p>
+
+<ul class="feature-list">
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Stable Releases:</strong> Six-month cycle (May/November) with support until about one month after the next release</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Unstable:</strong> Continuous integration of the latest packages and features</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Reproducible Builds:</strong> Identical configurations produce equivalent systems</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Rollback Support:</strong> Atomic upgrades with instant rollback capability</li>
+  <li><i data-lucide="check" class="inline-icon"></i> <strong>Flakes:</strong> Experimental feature for fully reproducible system configurations</li>
+</ul>
