@@ -60,7 +60,7 @@ Judd Vinet wanted a distribution as simple as CRUX but with a real binary packag
 
 ### Marcus "Zero" Chen
 
-A 26-year-old security researcher who wears only black, lives in a spare industrial loft, and documents every change he makes to his machines. He speaks in short sentences, reads the manual before asking, and expects you to have done the same. Nothing in his space is decorative; everything earns its place.
+A 26-year-old security researcher who wears only black and lives in a spare industrial loft. He reads the Arch Wiki the way other people read novels, and rebuilds his setup whenever he finds a cleaner idea. Zero would rather understand a system completely than have it just work, and most of his questions start with "but why".
 
   </div>
 </div>
