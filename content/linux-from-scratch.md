@@ -8,33 +8,58 @@ description = "The ultimate educational journey into Linux system construction."
   <div class="distro-header-phrase">"True understanding comes from building it yourself."</div>
 </div>
 
+<dl class="glance">
+  <div><dt>Model</dt><dd>Versioned book, from a rolling development edition</dd></div>
+  <div><dt>Cadence</dt><dd>Twice a year (March, September)</dd></div>
+  <div><dt>Support</dt><dd>None: you maintain what you build</dd></div>
+  <div><dt>Lineage</dt><dd>Independent; sister books BLFS, ALFS</dd></div>
+</dl>
+
 ## Overview
 
-Linux From Scratch is the definitive educational journey into Linux system construction, teaching the fundamental knowledge that distribution creators use but rarely document. Created by Gerard Beekmans in 1999, LFS transforms users from consumers of distributions into architects of systems, providing a depth of understanding that no pre-built distribution can match.
+Linux From Scratch is not a distribution but a book. It explains, step by step, how to compile a complete Linux system from source code, starting from a temporary toolchain and ending with a bootable system. There is no package manager and no installer: the reader types every command. Gerard Beekmans wrote the first version in 1999; it has taught generations of distribution builders how a Linux system fits together.
 
-### Key Founding Principles
+## Development model
 
-<ul class="feature-list">
-  <li><strong>Educational Excellence:</strong> Learning through hands-on construction rather than theoretical study.</li>
-  <li><strong>Complete Transparency:</strong> Every component is built from source with full understanding of its purpose and function.</li>
-  <li><strong>System Mastery:</strong> Developing expertise that applies to all Linux distributions and embedded systems.</li>
-  <li><strong>Self-Reliance:</strong> Building confidence to solve complex system problems independently.</li>
-</ul>
+<div class="distro-model">
+  <div class="model-row">
+    <div class="model-node rolling">Development book</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">test build</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node lts">LFS 12.x</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node dev">Your own system</div>
+  </div>
+</div>
+<p class="model-caption">The book rolls in development and is released twice a year; the system you build is yours alone.</p>
 
-### Primary Target Audience
+The editors update the **development book** continuously as upstream projects release new versions; it is published in two variants, one with SysV init and one with systemd. Twice a year the book is frozen, built end to end, and released as a numbered version. The companion **Beyond LFS** book adds desktops, servers and applications. There are no updates to install: when you want newer software, you rebuild it yourself.
 
-<ul class="feature-list">
-  <li><strong>Aspiring System Administrators:</strong> Those seeking deep Linux knowledge for professional advancement.</li>
-  <li><strong>Embedded Systems Developers:</strong> Engineers creating custom Linux systems for specific hardware.</li>
-  <li><strong>Computer Science Students:</strong> Those studying operating systems and wanting practical implementation experience.</li>
-  <li><strong>Linux Enthusiasts:</strong> Advanced users wanting complete understanding of their computing environment.</li>
-</ul>
+## Governance
 
-### Development Philosophy
+A small group of editors maintains the books, led by Bruce Dubbs. Discussion and support happen on the project's mailing lists.
 
-<div class="highlight-box"><strong>Philosophy:</strong> "True understanding comes from building it yourself."</div>
+## Quality assurance
 
-LFS's evolution follows **educational refinement**: each version improves teaching methods, updates to current software versions, and incorporates lessons learned from community feedback.
+Before each release, the editors build the whole book from start to finish, largely automated with the ALFS tool jhalfs. Each package version is checked to compile and pass its own test suite.
+
+## History
+
+Gerard Beekmans built his own system by hand after finding existing distributions hard to understand, and wrote down the steps for others.
+
+<div class="timeline">
+  <div class="timeline-item"><span class="timeline-year">1999</span> Gerard Beekmans publishes the first LFS book.</div>
+  <div class="timeline-item"><span class="timeline-year">2002</span> Beyond Linux From Scratch (BLFS) begins.</div>
+  <div class="timeline-item"><span class="timeline-year">2015</span> A systemd edition is published alongside the SysV book.</div>
+  <div class="timeline-item"><span class="timeline-year">2023</span> LFS 12.0 released.</div>
+</div>
+
+## Compared with
+
+- **Gentoo:** both compile everything, but Gentoo automates it with Portage; LFS has you do it by hand.
+- **Arch:** Arch's minimal install teaches the system; LFS goes further and has you build the system itself.
+- **Slackware:** both are simple and traditional, but Slackware ships binaries and security updates.
 
 ## Personality
 
@@ -46,157 +71,15 @@ LFS's evolution follows **educational refinement**: each version improves teachi
 
 ### Professor Marcus "Builder" Okafor
 
-**Professor Marcus "Builder" Okafor** has a broad face with deep brown skin that glows with warm undertones, slightly weathered at the corners of his eyes from decades of squinting at screens and smiling at students. His close-cropped beard is salt-and-pepper, more salt than pepper now, with individual gray hairs catching the light like silver wire against the darker black. His head is shaved close, the dark scalp smooth with a faint sheen. His eyes are a rich warm brown, large and infinitely patient, crinkling deeply at the corners when he smiles—a frequent occurrence. His eyebrows are thick and expressive, rising and falling like punctuation marks during explanations. He has a broad nose and full lips that shape words with deliberate care. His build is sturdy and solid, neither tall nor short, with broad shoulders that have carried countless boxes of donated hardware. His hands are large and calloused, fingers slightly stained with thermal paste and ink, moving with surprising gentleness when handling delicate components. He wears wire-rimmed reading glasses on a cord around his neck, the thin metal frames tarnished with age.
-
-He wears a well-worn corduroy jacket in a warm chestnut brown, the wales wide and soft, faded slightly at the seams and elbows where genuine dark brown leather patches have been hand-stitched with visible cream-colored thread—the patches are matte and unmarked by any logo. Beneath the jacket, a casual button-down shirt in dusty blue chambray, the cotton softened by years of washing, collar slightly frayed, sleeves rolled to the mid-forearm revealing a simple woven cord bracelet in earth tones on his right wrist. His khakis are relaxed-fit cotton twill in a warm tan, broken in with a gentle drape, pockets slightly baggy from carrying tools and notebooks. On his feet are comfortable tan suede walking shoes with thick crepe rubber soles, scuffed at the toes, laces in natural hemp color.
-
-Marcus's home office is a teaching laboratory, a long rectangular room with exposed brick walls painted in warm cream, illuminated by late-afternoon sunlight streaming through tall sash windows with dark wood frames. The light is golden and directional, casting long rectangular pools across the worn hardwood floor. Along one wall, multiple computers sit in various stages of construction—open cases revealing motherboards, RAM sticks, and snaking cables—each machine marked only with colored tape dots rather than text labels. Whiteboards on wheeled stands display hand-drawn system architecture diagrams in blue and green marker, layered with flowcharts and memory maps. Bookshelves line another wall, crammed with programming texts with cloth-bound spines in burgundy, forest green, and navy, their titles abstracted into texture and color blocks. His primary desk is a heavy oak teacher's desk with a green leather blotter, upon which sits a simple desktop computer he built from source, its case transparent to show clean cable management inside. A ceramic mug in solid warm brown with an abstract geometric pattern sits on a stack of printed documentation, steam rising. Potted ivy trails from the top shelf, reaching toward the light.
-
-Marcus moves through his laboratory with the unhurried gait of someone who has nowhere more important to be than exactly where he is. When explaining a concept, he leans slightly forward, his large hands opening palms-up as if offering the knowledge on a platter, then closing into fists to emphasize a critical point. He has a habit of touching his chin with his thumb and forefinger when thinking, head nodding slowly. He laughs easily and fully, shoulders shaking, head tilted back. When working on hardware, he hums tunelessly—something between a spiritual and a folk song—and his hands move with the practiced choreography of a pianist, grounding components, seating RAM with a firm but gentle click. He gestures toward whiteboards with an open palm, inviting students to trace the logic themselves. His presence fills the room without dominating it; he is a hearth, warm and steady, around which understanding gathers. He sips his tea in long, appreciative pauses, blowing across the surface first even when it has cooled.
+A 48-year-old professor whose home office is a workshop full of half-assembled computers. He laughs easily, explains with open palms, and never gives the answer when a question will do. Marcus believes nobody really understands a machine until they have built one, and he has all the time in the world to show you how.
 
   </div>
 </div>
 
-#### Image Generation Prompt
+<details class="prompt"><summary>Image prompt</summary>
 
 ```text
 A 48-year-old Black man with broad face and deep brown skin with warm undertones, salt-and-pepper close-cropped beard with individual silver wire hairs catching light against black, shaved smooth dark scalp with faint sheen, rich warm brown eyes infinitely patient and crinkling deeply at corners, thick expressive eyebrows, wire-rimmed reading glasses on a cord around neck with tarnished thin metal frames, large calloused hands with fingers slightly stained with thermal paste and ink, wearing a well-worn chestnut brown wide-wale corduroy jacket with genuine dark brown leather elbow patches hand-stitched with visible cream thread and no logos, dusty blue chambray button-down shirt with softened collar slightly frayed and sleeves rolled to mid-forearm, simple woven earth-tone cord bracelet on right wrist, relaxed-fit warm tan cotton twill khakis with gentle drape, comfortable tan suede walking shoes with thick crepe rubber soles and natural hemp laces, standing in a teaching laboratory with exposed brick walls painted warm cream, late-afternoon golden sunlight through tall sash windows with dark wood frames casting long pools across worn hardwood floor, multiple computers in various stages of construction with colored tape dots, wheeled whiteboards with hand-drawn system architecture diagrams in blue and green marker, bookshelves with cloth-bound programming texts in burgundy forest green and navy, heavy oak teacher's desk with green leather blotter and transparent-case desktop computer, ceramic mug in solid warm brown with abstract geometric pattern on stack of documentation, trailing potted ivy, cartoonish but realistic digital illustration style, professional character design, clean lines, soft shading, warm academic browns and educational blues color palette with cream and forest green accents, warm directional golden-hour lighting, patient educator mood
 ```
 
-## History and Context
-
-### The Founding Story (1999)
-
-Gerard Beekmans created Linux From Scratch in 1999 out of frustration with existing Linux distributions' "black box" nature. Working as a system administrator, he found that when systems broke, he could not fix them because he did not understand how they were built. His solution was radical: document the complete process of building a Linux system from source code, component by component. The first LFS book was published online in December 1999, immediately attracting users who wanted to understand Linux at the deepest level.
-
-### Why Linux From Scratch is Foundational
-
-<ul class="feature-list">
-  <li><strong>Educational Standard:</strong> Became the gold standard for deep Linux system education.</li>
-  <li><strong>Knowledge Foundation:</strong> Trained thousands of system administrators, embedded developers, and distribution creators.</li>
-  <li><strong>Transparency Pioneer:</strong> Proved that complex system construction could be documented and taught.</li>
-  <li><strong>Industry Training:</strong> Influenced how Linux professionals understand and troubleshoot systems.</li>
-  <li><strong>Embedded Systems Impact:</strong> Provided foundation knowledge essential for custom embedded Linux development.</li>
-  <li><strong>Distribution Insight:</strong> Revealed the construction principles behind all major distributions.</li>
-</ul>
-
-### Major Milestones
-
-- **1999**: Gerard Beekmans publishes first LFS book online, documenting a complete system build.
-- **2000**: LFS community forms around collaborative documentation improvement.
-- **2002**: Beyond Linux From Scratch (BLFS) project launches for desktop applications.
-- **2003**: Cross Linux From Scratch (CLFS) project starts for cross-compilation scenarios.
-- **2004**: CLFS documentation matures, extending LFS to alternative architectures.
-- **2006**: LFS ecosystem grows to include Hardened LFS (HLFS) and Automated LFS (ALFS) projects.
-- **2010**: LFS influences embedded Linux training programs at universities and in industry.
-- **2015**: Container revolution increases relevance for minimal system construction.
-- **2020**: Cloud-native and embedded IoT development drive renewed interest.
-- **Present**: LFS, BLFS, and CLFS continue as living textbooks updated for current toolchains.
-
-### Contrasts with Other Educational Approaches
-
-- **Traditional Distributions**: Ready-made systems versus educational construction.
-- **Computer Science Courses**: Theoretical study versus hands-on building.
-- **Certification Programs**: Vendor-specific versus fundamental knowledge.
-- **Online Tutorials**: Fragmented learning versus comprehensive understanding.
-
-## Development Process
-
-Linux From Scratch operates a unique development model focused on educational content creation and maintenance.
-
-### Educational Documentation Development Workflow
-
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node">Software Updates</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Build Testing</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Book Publication</div>
-  </div>
-</div>
-<p class="model-caption">LFS documentation evolves through software updates, build testing, and book publication.</p>
-
-### Community Learning Structure
-
-<div class="distro-model">
-  <div class="model-column">
-    <div class="model-node">Editor-in-Chief</div>
-    <div class="model-arrow">↓</div>
-    <div class="model-node">Chapter Maintainers</div>
-    <div class="model-arrow">↓</div>
-    <div class="model-node">Community Contributors</div>
-  </div>
-</div>
-<p class="model-caption">The LFS community is organized from editorial leadership through maintainers to contributors.</p>
-
-### Educational Build Process Flow
-
-The systematic approach to teaching Linux system construction:
-
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node">Host System</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Temporary System</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Chroot Build</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Configuration</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Bootable System</div>
-  </div>
-</div>
-<p class="model-caption">Students progress from a host system through temporary tools to a self-built bootable system.</p>
-
-### Multi-Project Ecosystem Architecture
-
-The comprehensive LFS educational ecosystem:
-
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node">LFS</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">BLFS</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">CLFS</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">HLFS</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">ALFS</div>
-  </div>
-</div>
-<p class="model-caption">The LFS ecosystem extends the base system into desktop, cross-compilation, security, and automation projects.</p>
-
-### Release Methodology and Quality Assurance
-
-LFS quality process emphasizes educational effectiveness and technical accuracy:
-
-1. **Continuous Testing**: Every instruction tested on clean systems.
-2. **Community Validation**: Multiple users verify build procedures.
-3. **Version Synchronization**: All components tested together for compatibility.
-4. **Educational Review**: Content evaluated for learning effectiveness.
-5. **Progressive Complexity**: Concepts introduced in logical learning sequence.
-
-## Release Model
-
-LFS follows a content-driven release model based on educational needs and software currency:
-
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node lts">LFS Stable</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node lts">LFS Current</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node rolling">LFS Development</div>
-  </div>
-</div>
-<p class="model-caption">Each stable LFS release is maintained until two newer versions are published, while a rolling development branch continuously tests the next toolchain.</p>
-
-<ul class="feature-list">
-  <li><strong>Content Releases:</strong> New versions when significant toolchain updates occur.</li>
-  <li><strong>Educational Focus:</strong> Releases driven by pedagogical improvements, not features.</li>
-  <li><strong>Stable Versions:</strong> Point releases with errata corrections and minor updates.</li>
-  <li><strong>Development Version:</strong> Continuous updates testing the latest toolchain versions.</li>
-  <li><strong>Version Lifecycle:</strong> Each version is supported until two newer releases are published.</li>
-</ul>
+</details>
