@@ -8,33 +8,64 @@ description = "The community Linux distribution built around openQA, rolling Tum
   <div class="distro-header-phrase">"Good tools should feel natural."</div>
 </div>
 
+<dl class="glance">
+  <div><dt>Model</dt><dd>Rolling (Tumbleweed) + point release (Leap)</dd></div>
+  <div><dt>Cadence</dt><dd>Daily snapshots; Leap minor yearly</dd></div>
+  <div><dt>Support</dt><dd>Tumbleweed: current only; Leap: ~2 years</dd></div>
+  <div><dt>Lineage</dt><dd>Slackware → SUSE → shares its codebase with SLE</dd></div>
+</dl>
+
 ## Overview
 
-openSUSE is the community-driven Linux distribution at the heart of the SUSE ecosystem. It combines the rolling-release agility of Tumbleweed with the predictable cadence of Leap, all validated by openQA's pioneering automated testing. Born from Slackware roots and matured into something distinct, openSUSE made YaST — the most ambitious Linux system administration suite — widely available to everyday users.
+openSUSE is the community project sponsored by SUSE. It ships two distributions from one development pipeline: **Tumbleweed**, a tested rolling release, and **Leap**, a stable release that shares its core with SUSE Linux Enterprise. Its tools are used far beyond openSUSE: the Open Build Service builds packages for many distributions, and openQA tests Fedora and Debian as well.
 
-<div class="highlight-box"><strong>Philosophy:</strong> "Good tools should feel natural."</div>
+## Development model
 
-### Key Founding Principles
+<div class="distro-model">
+  <div class="model-row">
+    <div class="model-node rolling">Factory</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">openQA</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node rolling">Tumbleweed</div>
+  </div>
+  <div class="model-label">↓ snapshot every few years</div>
+  <div class="model-row">
+    <div class="model-node lts">SUSE Linux Enterprise core</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">Leap = SLE core + community packages</div>
+  </div>
+</div>
+<p class="model-caption">One pipeline, two products; Leap and SLE share the same base binaries.</p>
 
-<ul class="feature-list">
-  <li><strong>Integrated System Management:</strong> Everything configurable through unified, consistent interfaces.</li>
-  <li><strong>European Engineering Excellence:</strong> Emphasis on robust engineering and thorough testing methodologies.</li>
-  <li><strong>Community-First Innovation:</strong> Rapid access to new software through Tumbleweed and community packaging.</li>
-  <li><strong>Quality Through Automation:</strong> Pioneering automated testing and quality assurance with openQA.</li>
-</ul>
+All development goes into **Factory**. Changes are grouped in staging projects, built on the Open Build Service, and tested by openQA; only snapshots that pass are published as **Tumbleweed**, several times a week. Every few years SUSE takes a Factory snapshot as the base of a new **SUSE Linux Enterprise** major version. **Leap** is built from that same SLE base, using the identical binary packages, plus thousands of community packages on top. Leap 16 follows SLES 16, with a new minor release each year.
 
-### Primary Target Audience
+## Governance
 
-<ul class="feature-list">
-  <li><strong>Desktop Users:</strong> Those wanting polished, well-integrated computing experiences without unnecessary complexity.</li>
-  <li><strong>Developers:</strong> People who need current toolchains, libraries, and container workflows.</li>
-  <li><strong>System Administrators:</strong> Professionals evaluating software in community builds before enterprise deployment.</li>
-  <li><strong>Advanced Users:</strong> Power users appreciating sophisticated configuration options with intuitive interfaces.</li>
-</ul>
+The openSUSE Board, elected by project members, handles community matters; its chair is appointed by SUSE. Technical decisions are made by package maintainers and the release managers for Tumbleweed and Leap.
 
-### Development Philosophy
+## Quality assurance
 
-openSUSE's evolution follows **engineering excellence** — each release improves integration, automation, and user experience while maintaining stability and extensive hardware support.
+openQA installs and exercises every Tumbleweed snapshot in virtual machines, clicking through screens like a user would; failing snapshots never ship. Btrfs snapshots let users roll back a bad update from the boot menu.
+
+## History
+
+SUSE began in 1992 in Nuremberg, selling a German edition of Slackware before building its own distribution. The community project opened in 2005.
+
+<div class="timeline">
+  <div class="timeline-item"><span class="timeline-year">1994</span> First S.u.S.E. Linux release, based on Slackware.</div>
+  <div class="timeline-item"><span class="timeline-year">2005</span> Novell launches the openSUSE project.</div>
+  <div class="timeline-item"><span class="timeline-year">2014</span> Tumbleweed becomes the tested rolling release of Factory.</div>
+  <div class="timeline-item"><span class="timeline-year">2015</span> Leap 42.1, the first release built on an SLE base.</div>
+  <div class="timeline-item"><span class="timeline-year">2021</span> Leap 15.3 ships the exact same binaries as SLE 15 SP3.</div>
+  <div class="timeline-item"><span class="timeline-year">2025</span> Leap 16.0 released, based on SLES 16.</div>
+</div>
+
+## Compared with
+
+- **Fedora:** both are corporate-sponsored community projects, but Fedora is *upstream* of RHEL, while Leap *shares* SLE's binaries.
+- **Arch:** both roll, but Tumbleweed is gated by openQA, not by maintainers alone.
+- **Debian:** Leap is stable like Debian, but takes its base from an enterprise product instead of freezing its own.
 
 ## Personality
 
@@ -44,173 +75,17 @@ openSUSE's evolution follows **engineering excellence** — each release improve
   </div>
   <div class="character-description">
 
-### Klaus "Gecko" Weber (openSUSE)
+### Klaus "Gecko" Weber
 
-**Klaus "Gecko" Weber** has the open, friendly face of someone who spends more time outdoors than in boardrooms, with fair skin that shows faint freckles across his nose and cheekbones from weekends hiking in the Bavarian Alps. His tousled blonde hair is thick and slightly wavy, cut in a casual European style that falls across his forehead in irregular strands, each one catching the light differently — platinum at the tips, darker honey near the roots. His bright blue eyes are framed by prominent laugh lines that radiate from the corners, eyes that crinkle into crescents when he smiles, which is often. His eyebrows are light and unruly. He has a straight nose that turns slightly pink in cold weather, and a wide, easy mouth that reveals straight white teeth. His build is medium and athletic, with broad shoulders from climbing and a narrow waist, forearms tanned and slightly freckled where his sleeves are rolled. He moves with the loose-limbed gait of someone comfortable in their own body.
-
-He wears a well-fitted green flannel shirt in a rich forest tone that leans toward openSUSE green (#73BA25), woven from a soft brushed cotton with a subtle twill texture, the fabric thick enough to hold its shape but soft enough to drape naturally across his shoulders. The shirt is unbuttoned at the collar to reveal a heather grey tee beneath in a fine jersey cotton that clings slightly to his chest. The sleeves are rolled to the mid-forearm, secured casually. His dark raw denim jeans are slim but not tight, the indigo rigid and unwashed with visible vertical fading beginning at the thighs, cuffed to reveal weathered brown leather hiking boots with thick Vibram soles, the leather cracked and scuffed into a beautiful patina from actual trail use, laces in rawhide color, eyelets slightly tarnished. A simple leather cord bracelet with a single wooden bead wraps his right wrist.
-
-Klaus's apartment occupies the top floor of a converted craftsman building in Munich, the space defined by exposed wooden ceiling beams stained dark walnut, their grain and knotholes visible overhead like a topographical map. The walls are plaster in warm white, adorned with hanging pothos and spider plants in terracotta and ceramic pots. His workspace is a heavy oak table with visible dovetail joints, cluttered with precision tools, a mechanical keyboard with custom round keycaps in earth tones, and a widescreen monitor displaying a terminal with green text on black. Afternoon light streams through large windows with dark green painted frames, the sun warm and golden at a low angle, illuminating dust motes and casting long, soft-edged shadows across the wide-plank pine floor. A half-finished woodworking project sits on a nearby bench — maybe a custom keyboard case — shavings curling on the floor like wooden feathers. Potted ferns crowd the windowsill, their fronds creating lace patterns against the light.
-
-Klaus moves through his space with an easy, unselfconscious rhythm, humming bits of Bavarian folk tunes as he works. When he codes, he leans back in his chair, lacing his fingers behind his head, staring at the ceiling beams while thinking, then lunging forward to type in rapid bursts. He gestures broadly when explaining automation workflows, hands open and moving in sweeping arcs, occasionally pausing to tuck a strand of hair behind his ear. He has a habit of tapping his boots together when standing, knocking invisible mud from the soles, a remnant of trail habits. When he laughs, it is loud and unguarded, head thrown back slightly. He approaches problems with the patience of a craftsman, examining a failed script the way he might inspect a joint that didn't hold — curious rather than frustrated. He runs his thumb along the edge of his desk when thinking, feeling the wood grain. His energy is steady, warm, and grounding, like a well-tuned engine running at low RPM.
-
-**Philosophy:** "Good tools should feel natural."
+A 31-year-old automation engineer from Bavaria who spends weekends in the Alps and weekdays making machines test other machines. He is friendly, unhurried, and hums folk tunes while he works. Klaus would rather automate a check than do it twice, and he shares every tool he builds.
 
   </div>
 </div>
 
-#### Image Generation Prompt
+<details class="prompt"><summary>Image prompt</summary>
 
 ```text
 A 31-year-old German man with fair skin and faint freckles across nose and cheekbones, thick tousled slightly wavy blonde hair in casual European style with platinum tips and darker honey roots falling across forehead, bright blue eyes framed by prominent radiating laugh lines crinkling into crescents, light unruly eyebrows, straight nose with slight pinkness, wide easy mouth with straight white teeth, medium athletic build with broad shoulders and tanned forearms, wearing a well-fitted rich forest green brushed cotton flannel shirt with subtle twill texture unbuttoned at collar over a heather grey fine jersey cotton tee, sleeves rolled to mid-forearm, dark raw indigo denim jeans slim cuffed to reveal weathered brown leather hiking boots with thick Vibram soles cracked into a beautiful patina and rawhide laces, simple leather cord bracelet with single wooden bead on right wrist, standing in a converted craftsman apartment top floor with exposed dark walnut wooden ceiling beams with visible grain and knotholes, warm white plaster walls with hanging pothos and spider plants in terracotta and ceramic pots, heavy oak worktable with dovetail joints and precision tools, mechanical keyboard with custom round earth-tone keycaps, widescreen monitor with green-on-black terminal, warm golden afternoon light through large dark-green-framed windows illuminating dust motes and casting long soft-edged shadows across wide-plank pine floor, half-finished woodworking project with shavings curling like wooden feathers, potted ferns crowding windowsill with lace-pattern fronds, cartoonish but realistic digital illustration style, professional character design, clean lines, soft shading, openSUSE green (#73BA25) and warm wood and forest green color palette with honey and sage accents, warm natural afternoon lighting, approachable craftsman warmth mood
 ```
 
-## History and Context
-
-### The Founding Story (1992–1994)
-
-SUSE (*Software und System-Entwicklung*) was founded by Roland Dyroff, Burchard Steinbild, Hubert Mantel, and Thomas Fehr in Nuremberg, Germany, in 1992. Initially a Unix consulting company, they began distributing Slackware Linux on floppy disks in German-speaking regions. By 1994, they had created S.u.S.E. Linux 1.0, still based on Slackware but with German localization and their own improvements. The breakthrough came with YaST (Yet another Setup Tool), which made Linux administration accessible to non-experts.
-
-### Why openSUSE is Foundational
-
-<ul class="feature-list">
-  <li><strong>European Linux Pioneer:</strong> First major European Linux distribution, establishing Linux viability outside the US.</li>
-  <li><strong>System Integration Revolution:</strong> YaST proved Linux could match proprietary Unix systems in administrative sophistication.</li>
-  <li><strong>Community Innovation Platform:</strong> Provides a Fedora-like upstream for the enterprise distribution while remaining a full distribution.</li>
-  <li><strong>Quality Assurance Innovation:</strong> openQA automated testing became an industry standard beyond SUSE.</li>
-  <li><strong>Community-Enterprise Balance:</strong> Successfully balances community innovation with commercial stability.</li>
-  <li><strong>Btrfs Pioneer:</strong> First major distribution to adopt Btrfs as the default filesystem.</li>
-</ul>
-
-### Major Milestones
-
-- **1992**: SUSE founded as a Unix consulting company in Nuremberg, Germany.
-- **1994**: S.u.S.E. Linux 1.0 released, the first German Linux distribution with YaST installer.
-- **1996**: YaST matures, making Linux system administration accessible to a broader audience.
-- **2003**: Novell acquires SUSE for $210 million, legitimizing Linux in the enterprise.
-- **2005**: The openSUSE community project launches, creating a Fedora-like upstream model.
-- **2011**: Attachmate acquires Novell; SUSE becomes an independent business unit.
-- **2014**: Micro Focus acquires Attachmate.
-- **2015**: openSUSE Leap is introduced, sharing a codebase with SUSE Linux Enterprise.
-- **2019**: SUSE is acquired by EQT Partners.
-- **2021**: SUSE goes public; Leap 15.3 begins sharing binary packages with SUSE Linux Enterprise.
-
-### Contrasts with Other Distributions
-
-- **Fedora/RHEL**: US enterprise focus versus European engineering approach.
-- **Debian**: Democratic governance versus corporate-sponsored development.
-- **Ubuntu**: Consumer-first versus community-and-enterprise balanced design.
-- **Arch**: Minimal base versus comprehensive integration.
-
-## Development Process
-
-### Dual-Track Development Model
-
-openSUSE operates a sophisticated development model with both rolling (Tumbleweed) and point (Leap) releases:
-
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node">Upstream</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node rolling">Factory</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node rolling">Tumbleweed</div>
-  </div>
-  <div class="model-row" style="margin-top: 0.75rem;">
-    <div class="model-node">SLE Codebase</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node lts">Leap</div>
-  </div>
-</div>
-<p class="model-caption">Upstream packages enter Factory for rolling Tumbleweed releases, while Leap derives stability from the SUSE Linux Enterprise codebase.</p>
-
-### openQA Quality Assurance System
-
-SUSE pioneered automated distribution testing with openQA, now used across the Linux ecosystem:
-
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node">Build Trigger</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">openQA Tests</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Release Approval</div>
-  </div>
-</div>
-<p class="model-caption">Every build is automatically exercised by openQA across installation, desktop, application, and hardware scenarios before approval.</p>
-
-### YaST Integration Architecture
-
-YaST represents one of Linux's most ambitious integration projects:
-
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node">YaST Modules</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">System Config</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Services & Storage</div>
-  </div>
-</div>
-<p class="model-caption">YaST unifies installation, configuration, package, network, and service management through a single modular interface.</p>
-
-### Community Governance Structure
-
-openSUSE is governed as a community project sponsored by SUSE:
-
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node">SUSE Sponsorship</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">openSUSE Board</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Contributors</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Users</div>
-  </div>
-</div>
-<p class="model-caption">SUSE sponsors the project, the board guides community leadership, contributors maintain packages, and users provide feedback.</p>
-
-### Release Methodology & Quality Assurance
-
-openSUSE's quality process emphasizes automated testing and integration validation:
-
-#### Tumbleweed Quality Process
-
-1. **Continuous Integration**: Rolling updates with extensive automated testing.
-2. **openQA Validation**: Every package change tested across multiple scenarios.
-3. **Staging Projects**: Multi-stage validation before general availability.
-4. **Btrfs Snapshots**: Built-in rollback capability for failed updates.
-
-#### Leap Quality Process
-
-1. **SLE Codebase Sharing**: Leveraging enterprise-grade stability testing.
-2. **Extended Testing Cycles**: Months of validation before release.
-3. **Hardware Certification**: Extensive compatibility testing.
-4. **Community Beta Program**: Real-world validation by openSUSE users.
-
-## Release Model
-
-openSUSE operates a multi-branch model serving both rolling-release enthusiasts and those who prefer regular point releases:
-
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node rolling">Factory</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node rolling">Tumbleweed</div>
-  </div>
-  <div class="model-row" style="margin-top: 0.75rem;">
-    <div class="model-node lts">Leap 15.x</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node lts">Leap 15.x+1</div>
-  </div>
-  <div class="model-row" style="margin-top: 0.75rem;">
-    <div class="model-node">MicroOS</div>
-  </div>
-</div>
-<p class="model-caption">Factory feeds the rolling Tumbleweed release, Leap provides stable point releases aligned with SUSE Linux Enterprise, and MicroOS offers an immutable, container-focused variant.</p>
-
-- **Factory**: Continuous development integration testing all submissions.
-- **Tumbleweed**: Rolling release with daily snapshots after automated testing.
-- **Leap**: Point releases aligned with SUSE Linux Enterprise, released on a regular cadence.
-- **MicroOS**: Immutable container-focused variant for edge and cloud-native workloads.
+</details>
