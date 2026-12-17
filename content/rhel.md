@@ -60,6 +60,8 @@ Red Hat started selling boxed Linux in 1994. In 2003 it split its free distribut
 
 ### Victoria "Vic" Thompson
 
+<p class="mbti"><strong>ENTJ</strong> Decides which ideas are ready, then stands behind them for ten years.</p>
+
 A 38-year-old executive who walks into boardrooms as if she owns them, because some of them she does. She is polished, unhurried, and impossible to bluff. Vic doesn't invent things; she decides which inventions are ready, signs her name under them, and guarantees them for ten years.
 
   </div>
