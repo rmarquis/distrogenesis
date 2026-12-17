@@ -60,6 +60,8 @@ Ian Murdock announced Debian as a distribution to be built "openly, in the spiri
 
 ### Eleanor "Ellie" Martinez
 
+<p class="mbti"><strong>INFJ</strong> Principle first: the Social Contract is a conviction, not a policy.</p>
+
 A 42-year-old systems librarian and digital archivist who works from a Victorian house office full of oak shelves and catalogue cards. She is patient, precise, and allergic to shortcuts. She reads every proposal to the end, votes in every election, and believes something built carefully by many hands will outlast anything built quickly by one.
 
   </div>

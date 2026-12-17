@@ -60,6 +60,8 @@ Daniel Robbins began the project as Enoch Linux in 1999, renamed it after the ge
 
 ### Dmitri "Engine" Volkov
 
+<p class="mbti"><strong>ISTP</strong> Learns a machine by tuning it by hand, one flag at a time.</p>
+
 A 29-year-old performance specialist who notices thermal throttling before the monitoring software does. He tunes everything he owns, from compiler flags to his bicycle, and keeps notes on every change. Dmitri doesn't trust what he hasn't built himself, and he is happy to wait for the compiler if it means knowing exactly what runs.
 
   </div>
