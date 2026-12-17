@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block content %}
+{%- set rows = [
+  {"file": "arch.md", "data": "arch"},
+  {"file": "gentoo.md", "data": "gentoo"},
+  {"file": "opensuse.md", "data": "opensuse-sle", "name": "openSUSE ↔ SUSE Linux Enterprise", "also": "suse.md"},
+  {"file": "nixos.md", "data": "nixos"},
+  {"file": "alpine.md", "data": "alpine"},
+  {"file": "fedora.md", "data": "fedora-rhel", "name": "Fedora → RHEL", "also": "rhel.md"},
+  {"file": "ubuntu.md", "data": "ubuntu"},
+  {"file": "debian.md", "data": "debian"},
+  {"file": "slackware.md", "data": "slackware"},
+  {"file": "linux-from-scratch.md", "data": "linux-from-scratch"},
+] -%}
+<h1>{{ page.title }}</h1>
+{{ page.content | safe }}
+
+<table class="cmp-table">
+  <thead><tr><th>Distribution</th><th>Model</th><th>Cadence</th><th>Support</th></tr></thead>
+  <tbody>
+  {%- for r in rows -%}
+  {%- for path in [r.file, r.also or ""] -%}
+  {%- if path -%}
+  {%- set p = get_page(path=path) -%}
+  <tr>
+    <td><a href="{{ p.permalink }}">{{ p.title }}</a></td>
+    <td>{{ p.extra.model }}</td>
+    <td>{{ p.extra.cadence }}</td>
+    <td>{{ p.extra.support }}</td>
+  </tr>
+  {%- endif -%}
+  {%- endfor -%}
+  {%- endfor -%}
+  </tbody>
+</table>
+
+<h2>Side by side</h2>
+<p>Every diagram uses the same six-year scale, so line lengths and bar lengths can be compared directly.</p>
+{{ <model_legend /> }}
+
+{%- for r in rows -%}
+{%- set p = get_page(path=r.file) -%}
+{%- set mm = load_data(path="data/models/" ~ r.data ~ ".toml") -%}
+<section class="cmp-item">
+  <h3><a href="{{ p.permalink }}">{{ r.name or p.title }}</a></h3>
+  <p class="cmp-sub">{{ mm.caption }}</p>
+  {{ <model m={mm} compact={true} /> }}
+</section>
+{%- endfor -%}
+{% endblock %}
