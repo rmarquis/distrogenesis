@@ -1,0 +1,41 @@
+# Alpine: x in months over a 6-year window.
+caption = "A stable branch is cut from edge every May and November. All packages get fixes for six months, the main repository for two years."
+
+links = [
+  { from = "edge", to = "stable", x1 = 5, to_row = 0, label = "branch" },
+  { from = "edge", to = "stable", x1 = 11, to_row = 1 },
+  { from = "edge", to = "stable", x1 = 17, to_row = 2 },
+  { from = "edge", to = "stable", x1 = 23, to_row = 3 },
+  { from = "edge", to = "stable", x1 = 29, to_row = 0 },
+  { from = "edge", to = "stable", x1 = 35, to_row = 1 },
+  { from = "edge", to = "stable", x1 = 41, to_row = 2 },
+  { from = "edge", to = "stable", x1 = 47, to_row = 3 },
+  { from = "edge", to = "stable", x1 = 53, to_row = 0 },
+  { from = "edge", to = "stable", x1 = 59, to_row = 1 },
+  { from = "edge", to = "stable", x1 = 65, to_row = 2 },
+  { from = "edge", to = "stable", x1 = 71, to_row = 3 },
+]
+
+[[lanes]]
+id = "edge"
+label = "edge"
+
+[[lanes]]
+id = "stable"
+label = "Stable branches"
+kind = "track"
+rows = 4
+bars = [
+  { row = 0, from = 5, to = 11, label = "3.N" }, { row = 0, from = 11, to = 29, style = "ext", label = "main only" },
+  { row = 1, from = 11, to = 17 }, { row = 1, from = 17, to = 35, style = "ext" },
+  { row = 2, from = 17, to = 23 }, { row = 2, from = 23, to = 41, style = "ext" },
+  { row = 3, from = 23, to = 29 }, { row = 3, from = 29, to = 47, style = "ext" },
+  { row = 0, from = 29, to = 35 }, { row = 0, from = 35, to = 53, style = "ext" },
+  { row = 1, from = 35, to = 41 }, { row = 1, from = 41, to = 59, style = "ext" },
+  { row = 2, from = 41, to = 47 }, { row = 2, from = 47, to = 65, style = "ext" },
+  { row = 3, from = 47, to = 53 }, { row = 3, from = 53, to = 71, style = "ext" },
+  { row = 0, from = 53, to = 59 }, { row = 0, from = 59, to = 77, style = "ext" },
+  { row = 1, from = 59, to = 65 }, { row = 1, from = 65, to = 83, style = "ext" },
+  { row = 2, from = 65, to = 71 }, { row = 2, from = 71, to = 89, style = "ext" },
+  { row = 3, from = 71, to = 77 },
+]

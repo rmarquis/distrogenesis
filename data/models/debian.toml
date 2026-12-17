@@ -1,0 +1,83 @@
+# Debian: x in months over a 6-year window.
+caption = "sid and testing roll in parallel; every ~2 years testing freezes and becomes stable, supported ~3 years plus ~2 of LTS."
+
+[[lanes]]
+id = "exp"
+label = "experimental"
+kind = "dev"
+
+[[lanes]]
+id = "sid"
+label = "unstable (sid)"
+
+[[lanes]]
+id = "testing"
+label = "testing"
+bars = [
+  { from = 14, to = 20, style = "freeze", label = "freeze" },
+  { from = 38, to = 44, style = "freeze", label = "freeze" },
+  { from = 62, to = 68, style = "freeze", label = "freeze" },
+]
+
+[[lanes]]
+id = "stable"
+label = "stable"
+kind = "track"
+rows = 3
+bars = [
+  { row = 0, from = 0, to = 32, label = "N−1" },
+  { row = 0, from = 32, to = 56, style = "ext", label = "LTS" },
+  { row = 1, from = 20, to = 56, label = "N" },
+  { row = 1, from = 56, to = 80, style = "ext", label = "LTS" },
+  { row = 2, from = 44, to = 80, label = "N+1" },
+  { row = 0, from = 68, to = 104, label = "N+2" },
+]
+ticks = [
+  { row = 0, from = 6, to = 32, every = 3 },
+  { row = 1, from = 23, to = 56, every = 3 },
+  { row = 2, from = 50, to = 72, every = 3 },
+]
+
+[[links]]
+from = "exp"
+to = "sid"
+x1 = 8
+x2 = 9
+
+[[links]]
+from = "sid"
+to = "testing"
+x1 = 3
+x2 = 3.5
+label = "2–10 days"
+
+[[links]]
+from = "sid"
+to = "testing"
+x1 = 27
+x2 = 27.5
+
+[[links]]
+from = "sid"
+to = "testing"
+x1 = 51
+x2 = 51.5
+
+[[links]]
+from = "testing"
+to = "stable"
+x1 = 20
+to_row = 1
+label = "release"
+
+[[links]]
+from = "testing"
+to = "stable"
+x1 = 44
+to_row = 2
+
+[[links]]
+from = "testing"
+to = "stable"
+x1 = 68
+to_row = 0

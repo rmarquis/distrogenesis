@@ -1,19 +1,15 @@
 +++
 title = "Red Hat Enterprise Linux (RHEL)"
 description = "Red Hat Enterprise Linux (RHEL) is the commercial, stabilized enterprise Linux platform designed for mission-critical workloads, long-term support, and certified ecosystems."
+[extra]
+logo = "redhat.svg"
+logo_alt = "Red Hat Enterprise Linux logo"
+motto = "Innovation means nothing if it can't ship."
+model = "Enterprise major + minor releases"
+cadence = "Major every ~3 years, minor every 6 months"
+support = "10 years per major, more with add-ons"
+lineage = "Fedora → CentOS Stream → RHEL → AlmaLinux, Rocky, Oracle Linux"
 +++
-
-<div class="distro-header">
-  <div class="distro-header-logo"><img src="../logos/redhat.svg" alt="Red Hat Enterprise Linux logo"></div>
-  <div class="distro-header-phrase">"Innovation means nothing if it can't ship."</div>
-</div>
-
-<dl class="glance">
-  <div><dt>Model</dt><dd>Enterprise major + minor releases</dd></div>
-  <div><dt>Cadence</dt><dd>Major every ~3 years, minor every 6 months</dd></div>
-  <div><dt>Support</dt><dd>10 years per major, more with add-ons</dd></div>
-  <div><dt>Lineage</dt><dd>Fedora → CentOS Stream → RHEL → AlmaLinux, Rocky, Oracle Linux</dd></div>
-</dl>
 
 ## Overview
 
@@ -21,18 +17,9 @@ RHEL is Red Hat's commercial distribution, sold as a subscription that includes 
 
 ## Development model
 
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node rolling">Fedora Rawhide</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Fedora N</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node rolling">CentOS Stream N</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node lts">RHEL N.0, N.1, N.2…</div>
-  </div>
-</div>
-<p class="model-caption">Fedora is the upstream; CentOS Stream is where the next RHEL minor release is developed in public.</p>
+{% set model = load_data(path="data/models/fedora-rhel.toml") %}
+{{ <model m={model} focus="rhel" /> }}
+{{ <model_legend /> }}
 
 Every three years or so, Red Hat forks a Fedora release into a new **CentOS Stream** major version: RHEL 10 came from Fedora 40. CentOS Stream is a continuously updated preview of the next **RHEL** minor release, and that is where Red Hat engineers and outside contributors land changes. A new minor release (N.1, N.2…) is cut from it every six months. Each major version gets five years of full support and five of maintenance; Extended Update Support lets customers stay on one minor release longer.
 

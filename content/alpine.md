@@ -1,19 +1,15 @@
 +++
 title = "Alpine Linux"
 description = "A minimalist, security-first Linux distribution that became the de facto standard for container base images."
+[extra]
+logo = "alpine.svg"
+logo_alt = "Alpine Linux logo"
+motto = "Less surface area, fewer problems."
+model = "Point release, from rolling edge"
+cadence = "Every 6 months (May, November)"
+support = "2 years for main packages"
+lineage = "LEAF → Alpine → postmarketOS, most container images"
 +++
-
-<div class="distro-header">
-  <div class="distro-header-logo"><img src="../logos/alpine.svg" alt="Alpine Linux logo"></div>
-  <div class="distro-header-phrase">"Less surface area, fewer problems."</div>
-</div>
-
-<dl class="glance">
-  <div><dt>Model</dt><dd>Point release, from rolling edge</dd></div>
-  <div><dt>Cadence</dt><dd>Every 6 months (May, November)</dd></div>
-  <div><dt>Support</dt><dd>2 years for main packages</dd></div>
-  <div><dt>Lineage</dt><dd>LEAF → Alpine → postmarketOS, most container images</dd></div>
-</dl>
 
 ## Overview
 
@@ -21,18 +17,9 @@ Alpine is a small, security-minded distribution built on musl libc and BusyBox i
 
 ## Development model
 
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node rolling">edge</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">branch</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node lts">v3.N</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">3.N.1, 3.N.2…</div>
-  </div>
-</div>
-<p class="model-caption">A rolling edge branch, with a stable branch cut from it twice a year.</p>
+{% set model = load_data(path="data/models/alpine.toml") %}
+{{ <model m={model} /> }}
+{{ <model_legend /> }}
 
 All changes land in **edge**, a rolling branch built from the aports git repository. Every May and November a **stable branch** (3.21, 3.22…) is cut from edge and released. Stable branches only receive security and bug fixes, published as point releases. Packages in the main repository are supported for two years; packages in the community repository only until the next stable release.
 

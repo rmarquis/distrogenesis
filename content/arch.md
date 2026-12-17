@@ -1,19 +1,15 @@
 +++
 title = "Arch Linux"
 description = "A lightweight, rolling-release Linux distribution that empowers users through simplicity, control, and cutting-edge software."
+[extra]
+logo = "arch.svg"
+logo_alt = "Arch Linux logo"
+motto = "Understand everything or understand nothing."
+model = "Rolling release"
+cadence = "Continuous; monthly install image"
+support = "Current packages only"
+lineage = "Independent → Manjaro, EndeavourOS, SteamOS"
 +++
-
-<div class="distro-header">
-  <div class="distro-header-logo"><img src="../logos/arch.svg" alt="Arch Linux logo"></div>
-  <div class="distro-header-phrase">"Understand everything or understand nothing."</div>
-</div>
-
-<dl class="glance">
-  <div><dt>Model</dt><dd>Rolling release</dd></div>
-  <div><dt>Cadence</dt><dd>Continuous; monthly install image</dd></div>
-  <div><dt>Support</dt><dd>Current packages only</dd></div>
-  <div><dt>Lineage</dt><dd>Independent → Manjaro, EndeavourOS, SteamOS</dd></div>
-</dl>
 
 ## Overview
 
@@ -21,18 +17,9 @@ Arch is a minimal, binary, rolling-release distribution founded by Judd Vinet in
 
 ## Development model
 
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node dev">Upstream release</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node rolling">[core-testing] / [extra-testing]</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node rolling">[core] / [extra]</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Every user, same day</div>
-  </div>
-</div>
-<p class="model-caption">One line, no versions: every installation tracks the same moving repositories.</p>
+{% set model = load_data(path="data/models/arch.toml") %}
+{{ <model m={model} /> }}
+{{ <model_legend /> }}
 
 There are no releases. A maintainer packages a new upstream version, pushes it to a testing repository, and moves it to the main repositories once it has been tried; for most packages that takes days, not months. Large rebuilds, such as a new Python or toolchain, are prepared in a separate staging repository so they land in one piece. Packages are plain shell recipes (PKGBUILDs), which also power the user-run AUR. When an update needs manual action, it is announced on the Arch news feed.
 

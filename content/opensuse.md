@@ -1,19 +1,15 @@
 +++
 title = "openSUSE"
 description = "The community Linux distribution built around openQA, rolling Tumbleweed releases, and the stable Leap series."
+[extra]
+logo = "opensuse.svg"
+logo_alt = "openSUSE logo"
+motto = "Good tools should feel natural."
+model = "Rolling (Tumbleweed) + point release (Leap)"
+cadence = "Daily snapshots; Leap minor yearly"
+support = "Tumbleweed: current only; Leap: ~2 years"
+lineage = "Slackware → SUSE → shares its codebase with SLE"
 +++
-
-<div class="distro-header">
-  <div class="distro-header-logo"><img src="../logos/opensuse.svg" alt="openSUSE logo"></div>
-  <div class="distro-header-phrase">"Good tools should feel natural."</div>
-</div>
-
-<dl class="glance">
-  <div><dt>Model</dt><dd>Rolling (Tumbleweed) + point release (Leap)</dd></div>
-  <div><dt>Cadence</dt><dd>Daily snapshots; Leap minor yearly</dd></div>
-  <div><dt>Support</dt><dd>Tumbleweed: current only; Leap: ~2 years</dd></div>
-  <div><dt>Lineage</dt><dd>Slackware → SUSE → shares its codebase with SLE</dd></div>
-</dl>
 
 ## Overview
 
@@ -21,22 +17,9 @@ openSUSE is the community project sponsored by SUSE. It ships two distributions 
 
 ## Development model
 
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node rolling">Factory</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">openQA</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node rolling">Tumbleweed</div>
-  </div>
-  <div class="model-label">↓ snapshot every few years</div>
-  <div class="model-row">
-    <div class="model-node lts">SUSE Linux Enterprise core</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Leap = SLE core + community packages</div>
-  </div>
-</div>
-<p class="model-caption">One pipeline, two products; Leap and SLE share the same base binaries.</p>
+{% set model = load_data(path="data/models/opensuse-sle.toml") %}
+{{ <model m={model} focus="opensuse" /> }}
+{{ <model_legend /> }}
 
 All development goes into **Factory**. Changes are grouped in staging projects, built on the Open Build Service, and tested by openQA; only snapshots that pass are published as **Tumbleweed**, several times a week. Every few years SUSE takes a Factory snapshot as the base of a new **SUSE Linux Enterprise** major version. **Leap** is built from that same SLE base, using the identical binary packages, plus thousands of community packages on top. Leap 16 follows SLES 16, with a new minor release each year.
 

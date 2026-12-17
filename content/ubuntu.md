@@ -1,19 +1,15 @@
 +++
 title = "Ubuntu"
 description = "The Linux distribution that made Linux genuinely accessible to mainstream users while building an independent ecosystem rivaling its parent."
+[extra]
+logo = "ubuntu.svg"
+logo_alt = "Ubuntu logo"
+motto = "Technology should serve everyone, not just the experts."
+model = "Time-based release, with LTS"
+cadence = "Every 6 months; LTS every 2 years"
+support = "Interim 9 months; LTS 5 years, up to 12 with Pro"
+lineage = "Debian → Ubuntu → Linux Mint, Pop!_OS, elementary OS"
 +++
-
-<div class="distro-header">
-  <div class="distro-header-logo"><img src="../logos/ubuntu.svg" alt="Ubuntu logo"></div>
-  <div class="distro-header-phrase">"Technology should serve everyone, not just the experts."</div>
-</div>
-
-<dl class="glance">
-  <div><dt>Model</dt><dd>Time-based release, with LTS</dd></div>
-  <div><dt>Cadence</dt><dd>Every 6 months; LTS every 2 years</dd></div>
-  <div><dt>Support</dt><dd>Interim 9 months; LTS 5 years, up to 12 with Pro</dd></div>
-  <div><dt>Lineage</dt><dd>Debian → Ubuntu → Linux Mint, Pop!_OS, elementary OS</dd></div>
-</dl>
 
 ## Overview
 
@@ -21,18 +17,9 @@ Ubuntu was created in 2004 by Mark Shuttleworth's company Canonical to make Debi
 
 ## Development model
 
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node rolling">Debian unstable</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">import + freezes</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">YY.04 / YY.10</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node lts">LTS every 2 years</div>
-  </div>
-</div>
-<p class="model-caption">A six-month train that starts from Debian unstable each time.</p>
+{% set model = load_data(path="data/models/ubuntu.toml") %}
+{{ <model m={model} /> }}
+{{ <model_legend /> }}
 
 Each cycle begins by importing packages from **Debian unstable**. Ubuntu developers then add their own changes and stop importing at the Debian Import Freeze, followed by feature, interface and kernel freezes. The release ships in April or October, whether or not every feature made it. Packages move from a proposed pocket to the release only after automated tests pass, as in Debian. Every April of an even year the release is an **LTS** with five years of standard support, extended to ten or twelve years through Ubuntu Pro. Interim releases last nine months.
 
