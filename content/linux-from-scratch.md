@@ -8,35 +8,35 @@ description = "The ultimate educational journey into Linux system construction."
   <div class="distro-header-phrase">"True understanding comes from building it yourself."</div>
 </div>
 
-## <i data-lucide="eye" class="section-icon"></i> Overview
+## Overview
 
 Linux From Scratch is the definitive educational journey into Linux system construction, teaching the fundamental knowledge that distribution creators use but rarely document. Created by Gerard Beekmans in 1999, LFS transforms users from consumers of distributions into architects of systems, providing a depth of understanding that no pre-built distribution can match.
 
-### <i data-lucide="target" class="section-icon"></i> Key Founding Principles
+### Key Founding Principles
 
 <ul class="feature-list">
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Educational Excellence:</strong> Learning through hands-on construction rather than theoretical study.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Complete Transparency:</strong> Every component is built from source with full understanding of its purpose and function.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>System Mastery:</strong> Developing expertise that applies to all Linux distributions and embedded systems.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Self-Reliance:</strong> Building confidence to solve complex system problems independently.</li>
+  <li><strong>Educational Excellence:</strong> Learning through hands-on construction rather than theoretical study.</li>
+  <li><strong>Complete Transparency:</strong> Every component is built from source with full understanding of its purpose and function.</li>
+  <li><strong>System Mastery:</strong> Developing expertise that applies to all Linux distributions and embedded systems.</li>
+  <li><strong>Self-Reliance:</strong> Building confidence to solve complex system problems independently.</li>
 </ul>
 
-### <i data-lucide="users" class="section-icon"></i> Primary Target Audience
+### Primary Target Audience
 
 <ul class="feature-list">
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Aspiring System Administrators:</strong> Those seeking deep Linux knowledge for professional advancement.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Embedded Systems Developers:</strong> Engineers creating custom Linux systems for specific hardware.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Computer Science Students:</strong> Those studying operating systems and wanting practical implementation experience.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Linux Enthusiasts:</strong> Advanced users wanting complete understanding of their computing environment.</li>
+  <li><strong>Aspiring System Administrators:</strong> Those seeking deep Linux knowledge for professional advancement.</li>
+  <li><strong>Embedded Systems Developers:</strong> Engineers creating custom Linux systems for specific hardware.</li>
+  <li><strong>Computer Science Students:</strong> Those studying operating systems and wanting practical implementation experience.</li>
+  <li><strong>Linux Enthusiasts:</strong> Advanced users wanting complete understanding of their computing environment.</li>
 </ul>
 
-### <i data-lucide="quote" class="section-icon"></i> Development Philosophy
+### Development Philosophy
 
-<div class="highlight-box"><i data-lucide="quote" class="inline-icon"></i> <strong>Philosophy:</strong> "True understanding comes from building it yourself."</div>
+<div class="highlight-box"><strong>Philosophy:</strong> "True understanding comes from building it yourself."</div>
 
 LFS's evolution follows **educational refinement**: each version improves teaching methods, updates to current software versions, and incorporates lessons learned from community feedback.
 
-## <i data-lucide="user" class="section-icon"></i> Personality
+## Personality
 
 <div class="character-card">
   <div class="character-portrait">
@@ -44,7 +44,7 @@ LFS's evolution follows **educational refinement**: each version improves teachi
   </div>
   <div class="character-description">
 
-### <i data-lucide="smile" class="section-icon"></i> Professor Marcus "Builder" Okafor
+### Professor Marcus "Builder" Okafor
 
 **Professor Marcus "Builder" Okafor** has a broad face with deep brown skin that glows with warm undertones, slightly weathered at the corners of his eyes from decades of squinting at screens and smiling at students. His close-cropped beard is salt-and-pepper, more salt than pepper now, with individual gray hairs catching the light like silver wire against the darker black. His head is shaved close, the dark scalp smooth with a faint sheen. His eyes are a rich warm brown, large and infinitely patient, crinkling deeply at the corners when he smiles—a frequent occurrence. His eyebrows are thick and expressive, rising and falling like punctuation marks during explanations. He has a broad nose and full lips that shape words with deliberate care. His build is sturdy and solid, neither tall nor short, with broad shoulders that have carried countless boxes of donated hardware. His hands are large and calloused, fingers slightly stained with thermal paste and ink, moving with surprising gentleness when handling delicate components. He wears wire-rimmed reading glasses on a cord around his neck, the thin metal frames tarnished with age.
 
@@ -63,24 +63,24 @@ Marcus moves through his laboratory with the unhurried gait of someone who has n
 A 48-year-old Black man with broad face and deep brown skin with warm undertones, salt-and-pepper close-cropped beard with individual silver wire hairs catching light against black, shaved smooth dark scalp with faint sheen, rich warm brown eyes infinitely patient and crinkling deeply at corners, thick expressive eyebrows, wire-rimmed reading glasses on a cord around neck with tarnished thin metal frames, large calloused hands with fingers slightly stained with thermal paste and ink, wearing a well-worn chestnut brown wide-wale corduroy jacket with genuine dark brown leather elbow patches hand-stitched with visible cream thread and no logos, dusty blue chambray button-down shirt with softened collar slightly frayed and sleeves rolled to mid-forearm, simple woven earth-tone cord bracelet on right wrist, relaxed-fit warm tan cotton twill khakis with gentle drape, comfortable tan suede walking shoes with thick crepe rubber soles and natural hemp laces, standing in a teaching laboratory with exposed brick walls painted warm cream, late-afternoon golden sunlight through tall sash windows with dark wood frames casting long pools across worn hardwood floor, multiple computers in various stages of construction with colored tape dots, wheeled whiteboards with hand-drawn system architecture diagrams in blue and green marker, bookshelves with cloth-bound programming texts in burgundy forest green and navy, heavy oak teacher's desk with green leather blotter and transparent-case desktop computer, ceramic mug in solid warm brown with abstract geometric pattern on stack of documentation, trailing potted ivy, cartoonish but realistic digital illustration style, professional character design, clean lines, soft shading, warm academic browns and educational blues color palette with cream and forest green accents, warm directional golden-hour lighting, patient educator mood
 ```
 
-## <i data-lucide="clock" class="section-icon"></i> History and Context
+## History and Context
 
-### <i data-lucide="landmark" class="section-icon"></i> The Founding Story (1999)
+### The Founding Story (1999)
 
 Gerard Beekmans created Linux From Scratch in 1999 out of frustration with existing Linux distributions' "black box" nature. Working as a system administrator, he found that when systems broke, he could not fix them because he did not understand how they were built. His solution was radical: document the complete process of building a Linux system from source code, component by component. The first LFS book was published online in December 1999, immediately attracting users who wanted to understand Linux at the deepest level.
 
-### <i data-lucide="award" class="section-icon"></i> Why Linux From Scratch is Foundational
+### Why Linux From Scratch is Foundational
 
 <ul class="feature-list">
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Educational Standard:</strong> Became the gold standard for deep Linux system education.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Knowledge Foundation:</strong> Trained thousands of system administrators, embedded developers, and distribution creators.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Transparency Pioneer:</strong> Proved that complex system construction could be documented and taught.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Industry Training:</strong> Influenced how Linux professionals understand and troubleshoot systems.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Embedded Systems Impact:</strong> Provided foundation knowledge essential for custom embedded Linux development.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Distribution Insight:</strong> Revealed the construction principles behind all major distributions.</li>
+  <li><strong>Educational Standard:</strong> Became the gold standard for deep Linux system education.</li>
+  <li><strong>Knowledge Foundation:</strong> Trained thousands of system administrators, embedded developers, and distribution creators.</li>
+  <li><strong>Transparency Pioneer:</strong> Proved that complex system construction could be documented and taught.</li>
+  <li><strong>Industry Training:</strong> Influenced how Linux professionals understand and troubleshoot systems.</li>
+  <li><strong>Embedded Systems Impact:</strong> Provided foundation knowledge essential for custom embedded Linux development.</li>
+  <li><strong>Distribution Insight:</strong> Revealed the construction principles behind all major distributions.</li>
 </ul>
 
-### <i data-lucide="flag" class="section-icon"></i> Major Milestones
+### Major Milestones
 
 - **1999**: Gerard Beekmans publishes first LFS book online, documenting a complete system build.
 - **2000**: LFS community forms around collaborative documentation improvement.
@@ -93,18 +93,18 @@ Gerard Beekmans created Linux From Scratch in 1999 out of frustration with exist
 - **2020**: Cloud-native and embedded IoT development drive renewed interest.
 - **Present**: LFS, BLFS, and CLFS continue as living textbooks updated for current toolchains.
 
-### <i data-lucide="git-compare" class="section-icon"></i> Contrasts with Other Educational Approaches
+### Contrasts with Other Educational Approaches
 
 - **Traditional Distributions**: Ready-made systems versus educational construction.
 - **Computer Science Courses**: Theoretical study versus hands-on building.
 - **Certification Programs**: Vendor-specific versus fundamental knowledge.
 - **Online Tutorials**: Fragmented learning versus comprehensive understanding.
 
-## <i data-lucide="git-branch" class="section-icon"></i> Development Process
+## Development Process
 
 Linux From Scratch operates a unique development model focused on educational content creation and maintenance.
 
-### <i data-lucide="cog" class="section-icon"></i> Educational Documentation Development Workflow
+### Educational Documentation Development Workflow
 
 <div class="distro-model">
   <div class="model-row">
@@ -117,7 +117,7 @@ Linux From Scratch operates a unique development model focused on educational co
 </div>
 <p class="model-caption">LFS documentation evolves through software updates, build testing, and book publication.</p>
 
-### <i data-lucide="users" class="section-icon"></i> Community Learning Structure
+### Community Learning Structure
 
 <div class="distro-model">
   <div class="model-column">
@@ -130,7 +130,7 @@ Linux From Scratch operates a unique development model focused on educational co
 </div>
 <p class="model-caption">The LFS community is organized from editorial leadership through maintainers to contributors.</p>
 
-### <i data-lucide="layers" class="section-icon"></i> Educational Build Process Flow
+### Educational Build Process Flow
 
 The systematic approach to teaching Linux system construction:
 
@@ -149,7 +149,7 @@ The systematic approach to teaching Linux system construction:
 </div>
 <p class="model-caption">Students progress from a host system through temporary tools to a self-built bootable system.</p>
 
-### <i data-lucide="network" class="section-icon"></i> Multi-Project Ecosystem Architecture
+### Multi-Project Ecosystem Architecture
 
 The comprehensive LFS educational ecosystem:
 
@@ -168,7 +168,7 @@ The comprehensive LFS educational ecosystem:
 </div>
 <p class="model-caption">The LFS ecosystem extends the base system into desktop, cross-compilation, security, and automation projects.</p>
 
-### <i data-lucide="shield-check" class="section-icon"></i> Release Methodology and Quality Assurance
+### Release Methodology and Quality Assurance
 
 LFS quality process emphasizes educational effectiveness and technical accuracy:
 
@@ -178,7 +178,7 @@ LFS quality process emphasizes educational effectiveness and technical accuracy:
 4. **Educational Review**: Content evaluated for learning effectiveness.
 5. **Progressive Complexity**: Concepts introduced in logical learning sequence.
 
-## <i data-lucide="calendar" class="section-icon"></i> Release Model
+## Release Model
 
 LFS follows a content-driven release model based on educational needs and software currency:
 
@@ -194,9 +194,9 @@ LFS follows a content-driven release model based on educational needs and softwa
 <p class="model-caption">Each stable LFS release is maintained until two newer versions are published, while a rolling development branch continuously tests the next toolchain.</p>
 
 <ul class="feature-list">
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Content Releases:</strong> New versions when significant toolchain updates occur.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Educational Focus:</strong> Releases driven by pedagogical improvements, not features.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Stable Versions:</strong> Point releases with errata corrections and minor updates.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Development Version:</strong> Continuous updates testing the latest toolchain versions.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Version Lifecycle:</strong> Each version is supported until two newer releases are published.</li>
+  <li><strong>Content Releases:</strong> New versions when significant toolchain updates occur.</li>
+  <li><strong>Educational Focus:</strong> Releases driven by pedagogical improvements, not features.</li>
+  <li><strong>Stable Versions:</strong> Point releases with errata corrections and minor updates.</li>
+  <li><strong>Development Version:</strong> Continuous updates testing the latest toolchain versions.</li>
+  <li><strong>Version Lifecycle:</strong> Each version is supported until two newer releases are published.</li>
 </ul>

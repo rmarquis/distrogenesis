@@ -8,35 +8,35 @@ description = "A minimalist, security-first Linux distribution that became the d
   <div class="distro-header-phrase">"Less surface area, fewer problems."</div>
 </div>
 
-## <i data-lucide="eye" class="section-icon"></i> Overview
+## Overview
 
 Alpine Linux pioneered the minimalist, security-first approach that became essential for the container revolution, proving that smaller, simpler systems can be more secure and efficient. Founded in 2005 by Natanael Copa as a fork of the LEAF project, it adopted radical design decisions such as musl libc and BusyBox to create a distribution small enough for embedded devices yet robust enough to power millions of containers worldwide.
 
-### <i data-lucide="target" class="section-icon"></i> Key Founding Principles
+### Key Founding Principles
 
 <ul class="feature-list">
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Security Through Minimalism:</strong> Reduce attack surface by including only essential components.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Container-First Design:</strong> Optimize for containerized workloads and cloud-native architectures.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Resource Efficiency:</strong> Maximize functionality with minimal memory and storage footprint.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Hardened by Default:</strong> Enable security features out of the box rather than as afterthoughts.</li>
+  <li><strong>Security Through Minimalism:</strong> Reduce attack surface by including only essential components.</li>
+  <li><strong>Container-First Design:</strong> Optimize for containerized workloads and cloud-native architectures.</li>
+  <li><strong>Resource Efficiency:</strong> Maximize functionality with minimal memory and storage footprint.</li>
+  <li><strong>Hardened by Default:</strong> Enable security features out of the box rather than as afterthoughts.</li>
 </ul>
 
-### <i data-lucide="users" class="section-icon"></i> Primary Target Audience
+### Primary Target Audience
 
 <ul class="feature-list">
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Container Developers:</strong> Those building minimal, secure container images for production.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Embedded Systems Engineers:</strong> Developers creating resource-constrained Linux systems.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Security Professionals:</strong> Those requiring minimal attack surface and hardened configurations.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Cloud Infrastructure Operators:</strong> Teams managing large-scale, efficient cloud deployments.</li>
+  <li><strong>Container Developers:</strong> Those building minimal, secure container images for production.</li>
+  <li><strong>Embedded Systems Engineers:</strong> Developers creating resource-constrained Linux systems.</li>
+  <li><strong>Security Professionals:</strong> Those requiring minimal attack surface and hardened configurations.</li>
+  <li><strong>Cloud Infrastructure Operators:</strong> Teams managing large-scale, efficient cloud deployments.</li>
 </ul>
 
-### <i data-lucide="quote" class="section-icon"></i> Development Philosophy
+### Development Philosophy
 
 Alpine's evolution follows <strong>purposeful minimalism</strong>: each release removes unnecessary components while adding essential security features, creating increasingly efficient and secure systems.
 
-<div class="highlight-box"><i data-lucide="quote" class="inline-icon"></i> <strong>Philosophy:</strong> "Less surface area, fewer problems."</div>
+<div class="highlight-box"><strong>Philosophy:</strong> "Less surface area, fewer problems."</div>
 
-## <i data-lucide="user" class="section-icon"></i> Personality
+## Personality
 
 <div class="character-card">
   <div class="character-portrait">
@@ -44,7 +44,7 @@ Alpine's evolution follows <strong>purposeful minimalism</strong>: each release 
   </div>
   <div class="character-description">
 
-### <i data-lucide="user" class="section-icon"></i> River "Compact" Singh
+### River "Compact" Singh
 
 **River "Compact" Singh** has an oval face with warm brown skin that carries a subtle golden undertone, smooth but with a faint smattering of freckles across the bridge of her nose from weekends in high-altitude sun. Her hair is short-cropped black, buzzed close on the sides with slightly more length on top, each individual strand visible and catching light differently, creating a subtle texture like velvet. Her dark brown eyes are large, observant, and constantly scanning—eyes that assess exits, evaluate structural integrity, and notice vulnerabilities in a single sweep. Thick, straight eyebrows frame them. Her nose is slightly upturned, her mouth wide and expressive, usually curled in a half-smile that suggests she's already three moves ahead. She has a compact, wiry athletic build: narrow shoulders, strong forearms with visible veins from climbing, a core like braided cable. Her posture is alert but relaxed, weight shifted slightly to the balls of her feet, ready to move. A thin silver helix piercing in her left ear catches the light. She has the restless energy of a predator in repose.
 
@@ -63,46 +63,46 @@ River moves with startling efficiency, each gesture stripped of flourish. When s
 A 27-year-old Indian woman with warm brown skin with golden undertone and faint freckles across her nose, short-cropped black hair buzzed close on the sides with textured length on top, large dark brown observant eyes constantly scanning, thick straight eyebrows, slightly upturned nose, wide expressive mouth in a knowing half-smile, compact wiry athletic build with strong forearms and narrow shoulders, thin silver helix piercing in left ear, wearing a plain white heavyweight organic cotton crew-neck t-shirt, unlined matte black nylon windbreaker with no branding, slim-fit black Japanese raw selvedge denim jeans with faint wear patterns, lightweight charcoal approach shoes with gum rubber soles, matte black digital watch with blank face, small olive-drab canvas crossbody bag with brass clasp, standing in a 180-square-foot tiny house interior with light vertical-grain pine walls and honey-toned glow, fold-out ash desk with matte-black laptop and bright blue coiled ethernet cable running to a ventilated server closet with blinking LED lights, stainless steel water bottle with geometric diamond texture, large window showing snow-capped mountain peaks in late afternoon light, warm wood-filtered daylight with 3000K LED ceiling strip, cartoonish but realistic digital illustration style, professional character design, clean lines, soft shading, Alpine Linux blue (#0D597F) and white and pine-wood color palette with charcoal and olive accents, warm natural cabin lighting, alert minimalist mood
 ```
 
-## <i data-lucide="clock" class="section-icon"></i> History and Context
+## History and Context
 
-### <i data-lucide="book-open" class="section-icon"></i> Founding Story
+### Founding Story
 
 Alpine Linux was founded by Natanael Copa in 2005, originally as a fork of the LEAF (Linux Embedded Appliance Framework) project. Copa, working on embedded router systems, needed a Linux distribution that was both smaller and more secure than existing options. Early releases used a minimal userspace and focused on router and firewall appliances. The major architectural shift came in 2014 with Alpine 3.0, which adopted musl libc in place of uClibc and reinforced the distribution's identity as a general-purpose, security-hardened minimal platform.
 
-### <i data-lucide="target" class="section-icon"></i> Why It Is an Honorable Mention
+### Why It Is an Honorable Mention
 
 <ul class="feature-list">
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Container Revolution Enabler:</strong> Became the foundation for millions of containers due to size and security advantages.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Security Innovation:</strong> Proved that minimal systems could be more secure through reduced attack surface.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Cloud-Native Anticipation:</strong> Designed for cloud computing before "cloud-native" became mainstream.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Embedded Systems Advancement:</strong> Advanced embedded Linux through modern tooling and security practices.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Industry Standard:</strong> Became the de facto standard base image for production container deployments.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Resource Efficiency:</strong> Demonstrated that modern Linux could be extremely resource-efficient.</li>
+  <li><strong>Container Revolution Enabler:</strong> Became the foundation for millions of containers due to size and security advantages.</li>
+  <li><strong>Security Innovation:</strong> Proved that minimal systems could be more secure through reduced attack surface.</li>
+  <li><strong>Cloud-Native Anticipation:</strong> Designed for cloud computing before "cloud-native" became mainstream.</li>
+  <li><strong>Embedded Systems Advancement:</strong> Advanced embedded Linux through modern tooling and security practices.</li>
+  <li><strong>Industry Standard:</strong> Became the de facto standard base image for production container deployments.</li>
+  <li><strong>Resource Efficiency:</strong> Demonstrated that modern Linux could be extremely resource-efficient.</li>
 </ul>
 
-### <i data-lucide="clock" class="section-icon"></i> Major Milestones
+### Major Milestones
 
 <ul class="feature-list">
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>2005:</strong> Natanael Copa begins the Alpine Linux project as a LEAF fork for embedded systems.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>2010:</strong> Docker ecosystem adoption begins; Alpine's size advantage becomes apparent.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>2014:</strong> Alpine 3.0 adopts musl libc and becomes a widely used Docker base image option.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>2016:</strong> Alpine 3.4 introduces further container optimizations and security improvements.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>2017:</strong> Major cloud platforms begin offering Alpine-based container services.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>2021:</strong> Edge computing adoption accelerates due to minimal resource requirements.</li>
+  <li><strong>2005:</strong> Natanael Copa begins the Alpine Linux project as a LEAF fork for embedded systems.</li>
+  <li><strong>2010:</strong> Docker ecosystem adoption begins; Alpine's size advantage becomes apparent.</li>
+  <li><strong>2014:</strong> Alpine 3.0 adopts musl libc and becomes a widely used Docker base image option.</li>
+  <li><strong>2016:</strong> Alpine 3.4 introduces further container optimizations and security improvements.</li>
+  <li><strong>2017:</strong> Major cloud platforms begin offering Alpine-based container services.</li>
+  <li><strong>2021:</strong> Edge computing adoption accelerates due to minimal resource requirements.</li>
 </ul>
 
-### <i data-lucide="users" class="section-icon"></i> Contrasts with Other Distributions
+### Contrasts with Other Distributions
 
 <ul class="feature-list">
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Ubuntu:</strong> Minimal base vs. feature-rich desktop focus.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Debian:</strong> Security through minimalism vs. stability through testing.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>CentOS/RHEL:</strong> Container-first vs. enterprise server focus.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Arch:</strong> Hardened simplicity vs. user customization.</li>
+  <li><strong>Ubuntu:</strong> Minimal base vs. feature-rich desktop focus.</li>
+  <li><strong>Debian:</strong> Security through minimalism vs. stability through testing.</li>
+  <li><strong>CentOS/RHEL:</strong> Container-first vs. enterprise server focus.</li>
+  <li><strong>Arch:</strong> Hardened simplicity vs. user customization.</li>
 </ul>
 
-## <i data-lucide="git-branch" class="section-icon"></i> Development Process
+## Development Process
 
-### <i data-lucide="landmark" class="section-icon"></i> Community Structure and Governance
+### Community Structure and Governance
 
 Alpine operates with a lean governance model focused on security and efficiency. Natanael Copa remains the primary project leader, supported by a core team of maintainers responsible for package maintenance, security response, and release management. Contributors submit package updates, bug reports, and security patches, while the container community provides usage feedback that shapes performance requirements.
 
@@ -119,7 +119,7 @@ Alpine operates with a lean governance model focused on security and efficiency.
 </div>
 <p class="model-caption">Alpine's lean governance flows from project leadership through the core team, contributors, and container community.</p>
 
-### <i data-lucide="cog" class="section-icon"></i> Development Workflow
+### Development Workflow
 
 Alpine's development prioritizes container efficiency and security hardening. Packages flow from upstream sources through musl compatibility checks, security hardening, and size optimization before reaching the main repository. The security team monitors CVEs and pushes rapid patches to the Edge repository, which are then backported to stable branches.
 
@@ -136,7 +136,7 @@ Alpine's development prioritizes container efficiency and security hardening. Pa
 </div>
 <p class="model-caption">Packages flow from upstream sources through Alpine packaging and security hardening before reaching the main repository.</p>
 
-### <i data-lucide="shield-check" class="section-icon"></i> Quality Assurance
+### Quality Assurance
 
 Alpine's quality process emphasizes security and efficiency:
 
@@ -148,7 +148,7 @@ Alpine's quality process emphasizes security and efficiency:
   <li><strong>Multi-architecture:</strong> Support for diverse hardware platforms.</li>
 </ol>
 
-## <i data-lucide="calendar" class="section-icon"></i> Release Model
+## Release Model
 
 Alpine follows a biannual release cycle: stable branches are cut from the rolling Edge branch roughly every six months and receive security updates for about two years.
 
@@ -166,9 +166,9 @@ Alpine follows a biannual release cycle: stable branches are cut from the rollin
 <p class="model-caption">Biannual stable releases branch from Edge and receive security updates for approximately two years.</p>
 
 <ul class="feature-list">
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Stable Releases:</strong> Biannual cycle with roughly two years of security support.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Edge:</strong> Rolling development branch for the latest packages.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Security Focus:</strong> Rapid security patches, typically within 24–48 hours.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Container Optimized:</strong> Releases optimized for minimal container images.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Hardware Support:</strong> Limited to essential drivers for size constraints.</li>
+  <li><strong>Stable Releases:</strong> Biannual cycle with roughly two years of security support.</li>
+  <li><strong>Edge:</strong> Rolling development branch for the latest packages.</li>
+  <li><strong>Security Focus:</strong> Rapid security patches, typically within 24–48 hours.</li>
+  <li><strong>Container Optimized:</strong> Releases optimized for minimal container images.</li>
+  <li><strong>Hardware Support:</strong> Limited to essential drivers for size constraints.</li>
 </ul>
