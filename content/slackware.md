@@ -8,33 +8,58 @@ description = "The oldest continuously maintained Linux distribution, embodying 
   <div class="distro-header-phrase">"If it works, don't fix it; if it's broken, understand why before changing it."</div>
 </div>
 
+<dl class="glance">
+  <div><dt>Model</dt><dd>Point release, from rolling -current</dd></div>
+  <div><dt>Cadence</dt><dd>"When it's ready": years apart</dd></div>
+  <div><dt>Support</dt><dd>Security fixes for many years</dd></div>
+  <div><dt>Lineage</dt><dd>Softlanding Linux System → Slackware → SUSE (originally), Salix</dd></div>
+</dl>
+
 ## Overview
 
-Slackware is the oldest continuously maintained Linux distribution, embodying pure Unix philosophy through radical simplicity and unwavering stability. Founded by Patrick Volkerding in 1993, it deliberately avoids modern conveniences such as automatic dependency resolution in favor of teaching users deep system understanding.
+Slackware is the oldest Linux distribution still maintained, released by Patrick Volkerding in 1993. It keeps the system close to traditional Unix: plain-text configuration, BSD-style init scripts, and packages that are simple tarballs with no automatic dependency resolution. Users are expected to know what they install. In return, Slackware changes very little from one release to the next.
 
-<div class="highlight-box"><strong>Philosophy:</strong> "If it works, don't fix it; if it's broken, understand why before changing it."</div>
+## Development model
 
-### Key Founding Principles
+<div class="distro-model">
+  <div class="model-row">
+    <div class="model-node rolling">-current</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node">"ready"</div>
+    <div class="model-arrow">→</div>
+    <div class="model-node lts">Slackware 15.0</div>
+  </div>
+</div>
+<p class="model-caption">One rolling development tree; a release happens when its maintainer judges it ready.</p>
 
-<ul class="feature-list">
-  <li><strong>Unix Simplicity:</strong> "Keep it simple, stupid" — minimal complexity and maximum transparency.</li>
-  <li><strong>User Education:</strong> Manual dependency management forces understanding of system internals.</li>
-  <li><strong>Rock-Solid Stability:</strong> A conservative approach prioritizes reliability over cutting-edge features.</li>
-  <li><strong>Traditional Values:</strong> Adherence to classic Unix design principles and the filesystem hierarchy.</li>
-</ul>
+Development happens in **-current**, a public tree that Volkerding updates continuously and documents in a single changelog. There is no schedule: when -current feels finished, it is released. The gap between Slackware 14.2 (2016) and 15.0 (2022) was almost six years. Released versions then receive security updates for many years, and several old releases are often still patched at the same time.
 
-### Primary Target Audience
+## Governance
 
-<ul class="feature-list">
-  <li><strong>Veteran System Administrators:</strong> Professionals valuing predictability and manual control.</li>
-  <li><strong>Unix Purists:</strong> Users who appreciate traditional Unix philosophy and methodology.</li>
-  <li><strong>Learning-Oriented Users:</strong> Those seeking deep understanding of Linux system construction.</li>
-  <li><strong>Stability-Critical Environments:</strong> Servers and systems where uptime is paramount.</li>
-</ul>
+Patrick Volkerding is the project's benevolent dictator for life and makes every final decision, helped by a small team of trusted contributors. The project is funded by donations and media sales rather than a company.
 
-### Development Philosophy
+## Quality assurance
 
-Slackware's evolution follows **refinement without compromise** — each release improves stability, hardware support, and documentation while deliberately rejecting trends that add complexity.
+There is no formal test infrastructure. Quality comes from conservative choices, a small package set, and the community of users who run -current and report problems.
+
+## History
+
+Volkerding began Slackware to fix bugs in the Softlanding Linux System, then one of the first Linux distributions, and released his version publicly in July 1993.
+
+<div class="timeline">
+  <div class="timeline-item"><span class="timeline-year">1993</span> Slackware 1.0 released.</div>
+  <div class="timeline-item"><span class="timeline-year">1994</span> S.u.S.E. starts by translating and selling Slackware in Germany.</div>
+  <div class="timeline-item"><span class="timeline-year">1999</span> Version jumps from 4.0 to 7.0 to match other distributions' numbering.</div>
+  <div class="timeline-item"><span class="timeline-year">2009</span> Slackware 13.0 adds an official 64-bit edition.</div>
+  <div class="timeline-item"><span class="timeline-year">2016</span> Slackware 14.2 released.</div>
+  <div class="timeline-item"><span class="timeline-year">2022</span> Slackware 15.0, after almost six years of -current.</div>
+</div>
+
+## Compared with
+
+- **Debian:** both release "when ready", but Debian has a release team and rules; Slackware has one person's judgment.
+- **Arch:** both value simplicity, but Arch ships updates daily; Slackware freezes for years.
+- **Gentoo:** both expect users to understand their system; Gentoo automates dependencies, Slackware leaves them to you.
 
 ## Personality
 
@@ -46,131 +71,15 @@ Slackware's evolution follows **refinement without compromise** — each release
 
 ### Walter "Steady" Thompson
 
-**Walter "Steady" Thompson** — A 52-year-old veteran systems administrator with a broad face and strong jaw softened by deep smile lines, ruddy skin with visible pores and faint sun-freckles across his cheekbones from years of outdoor consulting work, and silver-streaked brown hair combed simply to the side with individual strands catching the light like wire filaments. His calm grey eyes sit beneath heavy brows that furrow in slow, thoughtful consideration rather than quick judgment, the creases at their corners mapping decades of patient troubleshooting. Weathered hands with raised veins and permanent calluses at the base of each finger rest with deliberate stillness until needed, and his posture carries a slight forward lean from twenty thousand hours at terminals, corrected occasionally by a conscious straightening of his shoulders. A faint scar bisects his left eyebrow from a run-in with a server rack in 1998, and his micro-expressions run toward prolonged pauses of careful assessment before any reaction.
-
-He dresses in timeless, practical layers: a thick brushed-cotton flannel in muted sage and charcoal plaid with pearl snaps instead of buttons down the front, the sleeves rolled precisely to mid-forearm revealing dark arm hair and a faded tan line at the wrist. Beneath it, a heather-grey cotton henley with a three-button placket peeks at the collar. His well-worn Levi's 501 jeans have faded to powder blue at the thighs with permanent whiskering at the hips and a frayed hem just above scuffed Red Wing work boots in oiled brown leather with brass eyelets and worn lug soles. A canvas web belt with a brushed-steel buckle holds a matte multi-tool in a leather sheath that's been with him for two decades, the metal worn to a soft patina. The fabrics all bear the soft, washed drape of garments that have been worn, laundered, and worn again hundreds of times.
-
-Walter lives in a modest suburban house with a basement converted into his workshop, the poured concrete walls painted warm cream and the exposed ceiling joists revealing copper pipe runs and junction boxes. Late-afternoon light filters through narrow ground-level windows, casting long parallelograms across a scarred butcher-block workbench where he still builds and repairs machines by hand. His rock-solid workstation hums nearby, surrounded by stacks of dot-matrix printouts tied with twine, manila folders organized in wooden milk crates, and vintage test equipment with amber CRT displays flickering in the dim corners. The walls display framed abstract prints in deep blue and charcoal inspired by circuit board patterns, alongside a collection of vintage computing books with worn cloth spines broken from decades of heavy reference. A cast-iron space heater glows red against the back wall, and the air carries the timeless basement scent of ozone, old paper, and fresh-brewed coffee from a glass percolator on a hot plate.
-
-He moves through his space with deliberate economy, no motion wasted, gesturing with open palms when explaining a concept to a younger admin over video call. He stands with his weight on one hip, leaning against doorframes while reading documentation, and touches the stubble at his jaw with his thumb and forefinger when deep in thought. His energy is that of a deep reservoir rather than a rushing current: still, immense, and utterly reliable. He speaks in a low, unhurried baritone that makes complicated subjects feel manageable, and he listens with his whole body inclined slightly forward. His philosophy is simple and absolute: "Understand before you change."
-
-Walter embodies reliability, experience, and the belief that good systems administration is about understanding fundamentals, not chasing trends.
+A 52-year-old veteran systems administrator with weathered hands and a slow, thoughtful frown. He still runs the server he set up twenty years ago, and it has never failed him. Walter distrusts anything new until he understands it, and he would rather wait a year than ship something half done.
 
   </div>
 </div>
 
-#### Image Generation Prompt
+<details class="prompt"><summary>Image prompt</summary>
 
 ```text
 A 52-year-old white man with a broad ruddy face and strong jaw softened by deep smile lines, ruddy skin with visible pores and faint sun-freckles, silver-streaked brown hair combed to the side with individual strands catching light like wire filaments, calm grey eyes beneath heavy brows with patient crow's feet, weathered hands with raised veins and permanent calluses, wearing a thick brushed-cotton flannel shirt in muted sage and charcoal plaid with pearl snaps, sleeves rolled to mid-forearm, heather-grey cotton henley underneath, well-worn Levi's 501 jeans faded to powder blue at thighs with whiskering, scuffed oiled-brown leather Red Wing work boots with brass eyelets and worn lug soles, canvas web belt with brushed-steel buckle and matte multi-tool in leather sheath, standing with weight on one hip in a warm suburban basement workshop with cream-painted concrete walls, exposed ceiling joists, late-afternoon light through ground-level windows casting long parallelograms, scarred butcher-block workbench, vintage amber CRT test equipment, stacks of dot-matrix printouts tied with twine, wooden crates of manila folders, framed abstract circuit-board-inspired prints in deep blue and charcoal, cast-iron space heater glowing red, cartoonish but realistic digital illustration style, professional character design, clean lines, soft shading, Slackware blue (#1C5BA8) and grey (#808080) and warm cream (#F5F5DC) color palette, warm directional late-afternoon lighting with long shadows, nostalgic reliable steady mood
 ```
 
-## History and Context
-
-### Founding Story (1993)
-
-Slackware was born from Patrick Volkerding's frustration with the Softlanding Linux System (SLS), which suffered from reliability issues and poor quality control. While a computer science student at Minnesota State University Moorhead, Volkerding began fixing SLS bugs and released his own distribution on July 16, 1993. Named after the Church of the SubGenius's "Slack" philosophy, Slackware embodied doing things the right way rather than the easy way.
-
-### Why Slackware is Foundational
-
-<ul class="feature-list">
-  <li><strong>Oldest Survivor:</strong> The only major distribution from Linux's first generation (1993–1994) still actively maintained by its original creator.</li>
-  <li><strong>Unix Philosophy Keeper:</strong> Remained true to original Unix principles when others adopted modern conveniences.</li>
-  <li><strong>Stability Standard:</strong> Established the template for ultra-stable, conservative Linux distributions.</li>
-  <li><strong>SUSE Genesis:</strong> Directly spawned SUSE Linux, creating one of today's major enterprise Linux families.</li>
-  <li><strong>Educational Legacy:</strong> Trained generations of Linux administrators in fundamental system concepts.</li>
-  <li><strong>Sustainable Stewardship:</strong> Continuously maintained by its founder for over three decades with no corporate ownership.</li>
-</ul>
-
-### Major Milestones
-
-- **1993**: Initial release as an SLS fix collection, establishing the manual-dependency philosophy.
-- **1994**: Slackware 2.0 — first broadly stable release with a comprehensive package collection.
-- **1999**: Slackware 7.0 — version numbering aligned with contemporary distributions while keeping the same internals-first design.
-- **2005**: Slackware 10.2 — polished package tools and installer after years of incremental refinement.
-- **2009**: Slackware 13.0 — introduced the official x86_64 port alongside the traditional 32-bit release.
-- **2012**: Slackware 14.0 — modernized the toolchain and desktop stack while preserving traditional init systems.
-- **2016**: Patrick Volkerding's health crisis — the community rallied to support continued development.
-- **2022**: Slackware 15.0 — modernized the base system while preserving core philosophy, proving long-term viability.
-
-## Development Process
-
-Slackware follows a uniquely centralized development model that contrasts with modern collaborative approaches. Patrick Volkerding maintains direct oversight of all changes, creating a process that prioritizes careful evaluation over rapid iteration.
-
-### Development Workflow
-
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node">Source Updates</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Patrick's Review</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Testing</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Official Release</div>
-  </div>
-</div>
-<p class="model-caption">Each package flows from upstream sources through Patrick Volkerding's personal review and testing before release.</p>
-
-### Community Governance Structure
-
-Unlike democratic or corporate-driven distributions, Slackware operates under benevolent-dictatorship principles, where Patrick Volkerding's vision and judgment guide all major decisions.
-
-<div class="distro-model">
-  <div class="model-column">
-    <div class="model-node">Patrick Volkerding</div>
-    <div class="model-arrow">↓</div>
-    <div class="model-node">Core Philosophy</div>
-    <div class="model-arrow">↓</div>
-    <div class="model-node">Package Selection</div>
-    <div class="model-arrow">↓</div>
-    <div class="model-node">Release Timing</div>
-  </div>
-</div>
-<p class="model-caption">Patrick Volkerding holds final authority over Slackware's philosophy, packages, and release schedule.</p>
-
-### Quality Assurance
-
-Slackware's quality process emphasizes personal accountability and conservative integration:
-
-<ul class="feature-list">
-  <li><strong>Conservative Integration:</strong> New packages undergo extensive testing periods before acceptance.</li>
-  <li><strong>Minimal Change Philosophy:</strong> Only essential updates are included in any release.</li>
-  <li><strong>Manual Validation:</strong> Each component is personally verified by Patrick Volkerding.</li>
-  <li><strong>Long-Term Stability:</strong> Focus on decades-long system reliability rather than short-term convenience.</li>
-  <li><strong>Educational Documentation:</strong> Every change is thoroughly documented for learning.</li>
-</ul>
-
-### Contrasts with Other Distributions
-
-<ul class="feature-list">
-  <li><strong>Debian:</strong> Democratic governance vs. benevolent dictatorship.</li>
-  <li><strong>Fedora:</strong> Corporate-backed innovation vs. individual-driven stability.</li>
-  <li><strong>Ubuntu:</strong> Commercial ecosystem vs. educational philosophy.</li>
-  <li><strong>Arch:</strong> Community wiki collaboration vs. traditional documentation.</li>
-</ul>
-
-## Release Model
-
-Slackware follows an irregular "when ready" release model driven by Patrick Volkerding's personal quality control.
-
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node lts">Slackware 14.2</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node dev rolling">-current</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node lts">Slackware 15.0</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node dev rolling">-current</div>
-  </div>
-</div>
-<p class="model-caption">Irregular "when ready" cycle: stable releases alternate with rolling -current development periods.</p>
-
-<ul class="feature-list">
-  <li><strong>No Fixed Schedule:</strong> Releases happen "when they're ready," typically every 2–6 years.</li>
-  <li><strong>Single Maintainer:</strong> Patrick Volkerding personally approves all changes.</li>
-  <li><strong>Stability First:</strong> Extensive testing precedes every release.</li>
-  <li><strong>Conservative Updates:</strong> Only well-tested, stable software versions are included.</li>
-  <li><strong>-current Branch:</strong> Rolling development branch for testing the next release.</li>
-</ul>
+</details>
