@@ -1,0 +1,54 @@
+# openSUSE and SUSE Linux Enterprise share one diagram: one pipeline, a shared core.
+# Groups: "opensuse", "sle".
+caption = "Factory feeds Tumbleweed continuously. A Factory snapshot becomes the SLE core, and Leap is built from the very same core binaries."
+
+links = [
+  { from = "factory", to = "tw", x1 = 2, x2 = 2.4 },
+  { from = "factory", to = "tw", x1 = 14, x2 = 14.4 },
+  { from = "factory", to = "tw", x1 = 26, x2 = 26.4, label = "openQA gate" },
+  { from = "factory", to = "tw", x1 = 38, x2 = 38.4 },
+  { from = "factory", to = "tw", x1 = 50, x2 = 50.4 },
+  { from = "factory", to = "tw", x1 = 62, x2 = 62.4 },
+  { from = "factory", to = "sle", x1 = 5, x2 = 8, label = "snapshot" },
+  { from = "sle", to = "leap", x1 = 10, to_row = 0, label = "same binaries" },
+  { from = "sle", to = "leap", x1 = 22, to_row = 1 },
+  { from = "sle", to = "leap", x1 = 34, to_row = 0 },
+  { from = "sle", to = "leap", x1 = 46, to_row = 1 },
+  { from = "sle", to = "leap", x1 = 58, to_row = 0 },
+  { from = "sle", to = "leap", x1 = 70, to_row = 1 },
+]
+
+[[lanes]]
+id = "factory"
+label = "openSUSE Factory"
+kind = "dev"
+group = "opensuse"
+
+[[lanes]]
+id = "tw"
+label = "Tumbleweed"
+strong = true
+group = "opensuse"
+
+[[lanes]]
+id = "sle"
+label = "SUSE Linux Enterprise"
+kind = "track"
+group = "sle"
+bars = [ { from = 8, to = 160, label = "SLE N core" } ]
+ticks = [ { from = 20, to = 72, every = 12 } ]
+
+[[lanes]]
+id = "leap"
+label = "openSUSE Leap"
+kind = "track"
+group = "opensuse"
+rows = 2
+bars = [
+  { row = 0, from = 10, to = 34, label = "N.0" },
+  { row = 1, from = 22, to = 46, label = "N.1" },
+  { row = 0, from = 34, to = 58, label = "N.2" },
+  { row = 1, from = 46, to = 70, label = "N.3" },
+  { row = 0, from = 58, to = 82, label = "N.4" },
+  { row = 1, from = 70, to = 94 },
+]

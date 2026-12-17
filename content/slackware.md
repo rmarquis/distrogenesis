@@ -1,19 +1,15 @@
 +++
 title = "Slackware"
 description = "The oldest continuously maintained Linux distribution, embodying pure Unix philosophy through radical simplicity and unwavering stability."
+[extra]
+logo = "slackware.svg"
+logo_alt = "Slackware logo"
+motto = "If it works, don't fix it; if it's broken, understand why before changing it."
+model = "Point release, from rolling -current"
+cadence = "\"When it's ready\": years apart"
+support = "Security fixes for many years"
+lineage = "Softlanding Linux System → Slackware → SUSE (originally), Salix"
 +++
-
-<div class="distro-header">
-  <div class="distro-header-logo"><img src="../logos/slackware.svg" alt="Slackware logo"></div>
-  <div class="distro-header-phrase">"If it works, don't fix it; if it's broken, understand why before changing it."</div>
-</div>
-
-<dl class="glance">
-  <div><dt>Model</dt><dd>Point release, from rolling -current</dd></div>
-  <div><dt>Cadence</dt><dd>"When it's ready": years apart</dd></div>
-  <div><dt>Support</dt><dd>Security fixes for many years</dd></div>
-  <div><dt>Lineage</dt><dd>Softlanding Linux System → Slackware → SUSE (originally), Salix</dd></div>
-</dl>
 
 ## Overview
 
@@ -21,16 +17,9 @@ Slackware is the oldest Linux distribution still maintained, released by Patrick
 
 ## Development model
 
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node rolling">-current</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">"ready"</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node lts">Slackware 15.0</div>
-  </div>
-</div>
-<p class="model-caption">One rolling development tree; a release happens when its maintainer judges it ready.</p>
+{% set model = load_data(path="data/models/slackware.toml") %}
+{{ <model m={model} /> }}
+{{ <model_legend /> }}
 
 Development happens in **-current**, a public tree that Volkerding updates continuously and documents in a single changelog. There is no schedule: when -current feels finished, it is released. The gap between Slackware 14.2 (2016) and 15.0 (2022) was almost six years. Released versions then receive security updates for many years, and several old releases are often still patched at the same time.
 

@@ -1,0 +1,21 @@
+# Slackware: x in months over a 6-year window.
+caption = "One development tree, -current, and a release only when it is ready: almost six years separated 14.2 and 15.0."
+
+links = [
+  { from = "current", to = "rel", x1 = 68, to_row = 1, label = "\"ready\"" },
+]
+
+[[lanes]]
+id = "current"
+label = "-current"
+notes = [ { x = 20, text = "years of continuous development, no schedule" } ]
+
+[[lanes]]
+id = "rel"
+label = "Releases"
+kind = "track"
+rows = 2
+bars = [
+  { row = 0, from = 0, to = 90, label = "N: security fixes for many years" },
+  { row = 1, from = 68, to = 120, label = "N+1" },
+]

@@ -1,19 +1,15 @@
 +++
 title = "SUSE Linux Enterprise"
 description = "Enterprise Linux stabilized through engineering excellence, rigorous quality assurance, and long-term commercial support."
+[extra]
+logo = "suse.svg"
+logo_alt = "SUSE Linux Enterprise logo"
+motto = "Engineering excellence is non-negotiable."
+model = "Enterprise major + service packs / minor releases"
+cadence = "Major every several years, update yearly"
+support = "10+ years, extended with LTSS"
+lineage = "openSUSE Factory → SLE ↔ shares its codebase with Leap"
 +++
-
-<div class="distro-header">
-  <div class="distro-header-logo"><img src="../logos/suse.svg" alt="SUSE Linux Enterprise logo"></div>
-  <div class="distro-header-phrase">"Engineering excellence is non-negotiable."</div>
-</div>
-
-<dl class="glance">
-  <div><dt>Model</dt><dd>Enterprise major + service packs / minor releases</dd></div>
-  <div><dt>Cadence</dt><dd>Major every several years, update yearly</dd></div>
-  <div><dt>Support</dt><dd>10+ years, extended with LTSS</dd></div>
-  <div><dt>Lineage</dt><dd>openSUSE Factory → SLE ↔ shares its codebase with Leap</dd></div>
-</dl>
 
 ## Overview
 
@@ -21,19 +17,9 @@ SUSE Linux Enterprise (SLE) is SUSE's commercial distribution, with SUSE Linux E
 
 ## Development model
 
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node rolling">openSUSE Factory</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">snapshot</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node lts">SLE N core</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node lts">SLES N.x</div>
-  </div>
-  <div class="model-label">The same core also builds openSUSE Leap</div>
-</div>
-<p class="model-caption">SLE and Leap are two products built on one shared base.</p>
+{% set model = load_data(path="data/models/opensuse-sle.toml") %}
+{{ <model m={model} focus="sle" /> }}
+{{ <model_legend /> }}
 
 A new major version starts from a snapshot of **openSUSE Factory**, the same development tree that feeds Tumbleweed. SUSE stabilizes it into the **SLE core**, which then receives one feature update a year. SLE 15 called these service packs (SP1 to SP7); SLES 16, released in 2025, calls them minor releases (16.0, 16.1…). Each major version is supported for a decade or more, and Long Term Service Pack Support keeps an older update level alive. **openSUSE Leap** is built from the same core binaries, so a fix in SLE reaches Leap too.
 

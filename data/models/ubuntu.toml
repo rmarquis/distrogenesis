@@ -1,0 +1,44 @@
+# Ubuntu: x in months over a 6-year window.
+caption = "Every six months Ubuntu imports Debian unstable and ships on schedule. Interim releases last nine months; every fourth release is an LTS supported for years."
+
+links = [
+  { from = "sid", to = "lts", x1 = 3, x2 = 4, to_row = 0, label = "import" },
+  { from = "sid", to = "interim", x1 = 9, x2 = 10, to_row = 0 },
+  { from = "sid", to = "interim", x1 = 15, x2 = 16, to_row = 1 },
+  { from = "sid", to = "interim", x1 = 21, x2 = 22, to_row = 0 },
+  { from = "sid", to = "lts", x1 = 27, x2 = 28, to_row = 1 },
+  { from = "sid", to = "interim", x1 = 33, x2 = 34, to_row = 0 },
+  { from = "sid", to = "interim", x1 = 39, x2 = 40, to_row = 1 },
+  { from = "sid", to = "interim", x1 = 45, x2 = 46, to_row = 0 },
+  { from = "sid", to = "lts", x1 = 51, x2 = 52, to_row = 2 },
+  { from = "sid", to = "interim", x1 = 57, x2 = 58, to_row = 0 },
+  { from = "sid", to = "interim", x1 = 63, x2 = 64, to_row = 1 },
+  { from = "sid", to = "interim", x1 = 69, x2 = 70, to_row = 0 },
+]
+
+[[lanes]]
+id = "sid"
+label = "Debian unstable"
+kind = "dev"
+
+[[lanes]]
+id = "interim"
+label = "Interim (YY.10, YY.04)"
+kind = "track"
+rows = 2
+bars = [
+  { row = 0, from = 10, to = 19 }, { row = 1, from = 16, to = 25 }, { row = 0, from = 22, to = 31 },
+  { row = 0, from = 34, to = 43 }, { row = 1, from = 40, to = 49 }, { row = 0, from = 46, to = 55 },
+  { row = 0, from = 58, to = 67 }, { row = 1, from = 64, to = 73 }, { row = 0, from = 70, to = 79 },
+]
+
+[[lanes]]
+id = "lts"
+label = "LTS (even YY.04)"
+kind = "track"
+rows = 3
+bars = [
+  { row = 0, from = 4, to = 64, label = "LTS: 5 years" }, { row = 0, from = 64, to = 124, style = "ext", label = "Pro" },
+  { row = 1, from = 28, to = 88, label = "LTS" },
+  { row = 2, from = 52, to = 112, label = "LTS" },
+]

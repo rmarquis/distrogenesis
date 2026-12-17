@@ -1,19 +1,15 @@
 +++
 title = "Fedora"
 description = "Fedora is the community-driven upstream innovation platform where new open source technologies are developed, tested, and refined."
+[extra]
+logo = "fedora.svg"
+logo_alt = "Fedora logo"
+motto = "What if this crazy idea works?"
+model = "Time-based release, from rolling Rawhide"
+cadence = "Every 6 months (April, October)"
+support = "~13 months per release"
+lineage = "Red Hat Linux → upstream of CentOS Stream and RHEL"
 +++
-
-<div class="distro-header">
-  <div class="distro-header-logo"><img src="../logos/fedora.svg" alt="Fedora logo"></div>
-  <div class="distro-header-phrase">"What if this crazy idea works?"</div>
-</div>
-
-<dl class="glance">
-  <div><dt>Model</dt><dd>Time-based release, from rolling Rawhide</dd></div>
-  <div><dt>Cadence</dt><dd>Every 6 months (April, October)</dd></div>
-  <div><dt>Support</dt><dd>~13 months per release</dd></div>
-  <div><dt>Lineage</dt><dd>Red Hat Linux → upstream of CentOS Stream and RHEL</dd></div>
-</dl>
 
 ## Overview
 
@@ -21,19 +17,9 @@ Fedora is the community distribution sponsored by Red Hat, and the place where n
 
 ## Development model
 
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node rolling">Rawhide</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Branched</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Beta</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node lts">Fedora N</div>
-  </div>
-  <div class="model-label">Every ~3 years: Rawhide → CentOS Stream → RHEL</div>
-</div>
-<p class="model-caption">Rawhide rolls continuously; a release branches off every six months.</p>
+{% set model = load_data(path="data/models/fedora-rhel.toml") %}
+{{ <model m={model} focus="fedora" /> }}
+{{ <model_legend /> }}
 
 All development lands in **Rawhide**, a rolling branch that never stops. About two months before each release, Rawhide is branched; the branch goes through Beta and a final freeze, then ships as **Fedora N**. Each release receives updates until about a month after release N+2 ships, roughly 13 months. Significant changes need an approved Change Proposal with an owner and a deadline. Every three years or so, a Fedora release is forked into **CentOS Stream**, which becomes the next **RHEL**: Fedora is RHEL's upstream.
 

@@ -1,0 +1,39 @@
+# Linux From Scratch: x in months over a 6-year window.
+caption = "The development book rolls; a numbered edition is released every March and September. The system you build from it is yours to maintain."
+
+links = [
+  { from = "dev", to = "book", x1 = 3, label = "release" },
+  { from = "dev", to = "book", x1 = 9 },
+  { from = "dev", to = "book", x1 = 15 },
+  { from = "dev", to = "book", x1 = 21 },
+  { from = "dev", to = "book", x1 = 27 },
+  { from = "dev", to = "book", x1 = 33 },
+  { from = "dev", to = "book", x1 = 39 },
+  { from = "dev", to = "book", x1 = 45 },
+  { from = "dev", to = "book", x1 = 51 },
+  { from = "dev", to = "book", x1 = 57 },
+  { from = "dev", to = "book", x1 = 63 },
+  { from = "dev", to = "book", x1 = 69 },
+  { from = "book", to = "you", x1 = 15, x2 = 16, label = "you build it" },
+]
+
+[[lanes]]
+id = "dev"
+label = "Development book"
+
+[[lanes]]
+id = "book"
+label = "Book editions"
+kind = "track"
+bars = [
+  { from = 3, to = 3, label = "N" }, { from = 9, to = 9 }, { from = 15, to = 15 }, { from = 21, to = 21 },
+  { from = 27, to = 27 }, { from = 33, to = 33 }, { from = 39, to = 39 }, { from = 45, to = 45 },
+  { from = 51, to = 51 }, { from = 57, to = 57 }, { from = 63, to = 63 }, { from = 69, to = 69 },
+]
+
+[[lanes]]
+id = "you"
+label = "Your system"
+kind = "dev"
+from = 16
+notes = [ { x = 30, text = "no updates: you rebuild what you need" } ]

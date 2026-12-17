@@ -1,0 +1,135 @@
+{#
+  Development-model diagram.
+
+  One shared visual grammar for every distribution, on a common time scale
+  (x is in months, the window is 6 years), so diagrams can be compared:
+
+    lane kind "rolling"  solid line: a branch that updates continuously
+    lane kind "dev"      dashed line: development or external input
+    lane kind "track"    no line: a row that only holds releases
+    bar (default)        a supported release; its length is its support
+    bar style "ext"      extended or paid support
+    bar style "pre"      pre-release (branched, beta)
+    bar style "freeze"   a freeze on a rolling branch
+    bar from == to       a single point release (diamond)
+    link                 an arrow from one lane to another (branch, fork, import)
+
+  Data lives in data/models/<name>.toml. `focus` greys out every lane whose
+  `group` differs, so two related pages can share one diagram.
+#}
+{% component model(m, focus = "", caption = "", compact = false) %}
+{%- set W = 72 -%}
+{%- set X0 = 150 -%}
+{%- set PX = 8 -%}
+{%- set ROW = 16 -%}
+{%- set PAD = 10 -%}
+{%- set_global tops = [] -%}
+{%- set_global acc = 4 -%}
+{%- for l in m.lanes -%}
+{%- set_global tops = [...tops, acc] -%}
+{%- set_global acc = acc + (l.rows or 1) * ROW + PAD -%}
+{%- endfor -%}
+{%- set AXIS = acc + 6 -%}
+{%- set H = AXIS + 20 -%}
+{%- set cap = caption or m.caption -%}
+<figure class="model{{ ' compact' if compact else '' }}">
+<svg viewBox="0 0 {{ X0 + W * PX + 14 }} {{ H }}" role="img" aria-label="{{ cap }}">
+{%- for l in m.lanes -%}
+{%- set top = tops[loop.index0] + PAD / 2 -%}
+{%- set yc = top + ROW / 2 -%}
+{%- set kind = l.kind or "rolling" -%}
+{%- set dim = focus != "" and (l.group or "") != focus -%}
+<g class="lane {{ kind }}{{ ' strong' if l.strong else '' }}{{ ' dim' if dim else '' }}">
+<text class="lane-label" x="0" y="{{ yc + 4 }}">{{ l.label }}</text>
+{%- if kind != "track" -%}
+{%- set lx1 = X0 + (l.from or 0) * PX -%}
+{%- set lx2 = X0 + (l.to or W) * PX -%}
+<line class="roll" x1="{{ lx1 }}" y1="{{ yc }}" x2="{{ lx2 }}" y2="{{ yc }}"/>
+{%- if (l.to or W) >= W -%}<polygon class="head" points="{{ lx2 }},{{ yc - 4 }} {{ lx2 + 8 }},{{ yc }} {{ lx2 }},{{ yc + 4 }}"/>{%- endif -%}
+{%- endif -%}
+{%- for b in l.bars or [] -%}
+{%- set by = yc + (b.row or 0) * ROW -%}
+{%- set bx = X0 + b.from * PX -%}
+{%- set style = b.style or "" -%}
+{%- if b.to == b.from -%}
+<polygon class="bar point" points="{{ bx }},{{ by - 5 }} {{ bx + 5 }},{{ by }} {{ bx }},{{ by + 5 }} {{ bx - 5 }},{{ by }}"/>
+{%- if b.label -%}<text class="bar-label out" x="{{ bx + 8 }}" y="{{ by + 3.5 }}">{{ b.label }}</text>{%- endif -%}
+{%- else -%}
+{%- set bto = b.to if b.to < W else W -%}
+{%- set bw = (bto - b.from) * PX -%}
+{%- if style == "roll" -%}
+<line class="roll" x1="{{ bx }}" y1="{{ by }}" x2="{{ bx + bw }}" y2="{{ by }}"/>
+{%- if b.to >= W -%}<polygon class="head" points="{{ bx + bw }},{{ by - 4 }} {{ bx + bw + 8 }},{{ by }} {{ bx + bw }},{{ by + 4 }}"/>{%- endif -%}
+{%- if b.label -%}<text class="bar-label out" x="{{ bx + 2 }}" y="{{ by - 4 }}">{{ b.label }}</text>{%- endif -%}
+{%- else -%}
+<rect class="bar {{ style }}" x="{{ bx }}" y="{{ by - 5 }}" width="{{ bw }}" height="10"/>
+{%- if b.to > W -%}<polygon class="bar-more {{ style }}" points="{{ bx + bw }},{{ by - 5 }} {{ bx + bw + 6 }},{{ by }} {{ bx + bw }},{{ by + 5 }}"/>{%- endif -%}
+{%- if b.label -%}
+{%- if bw >= (b.label | length) * 5.6 + 8 -%}
+<text class="bar-label in {{ style }}" x="{{ bx + 3 }}" y="{{ by + 3.5 }}">{{ b.label }}</text>
+{%- else -%}
+<text class="bar-label out" x="{{ bx + bw + 4 }}" y="{{ by + 3.5 }}">{{ b.label }}</text>
+{%- endif -%}
+{%- endif -%}
+{%- endif -%}
+{%- endif -%}
+{%- endfor -%}
+{%- for t in l.ticks or [] -%}
+{%- set ty = yc + (t.row or 0) * ROW -%}
+{%- for x in range(start = t.from, end = t.to, step_by = t.every) -%}
+<line class="tick" x1="{{ X0 + x * PX }}" y1="{{ ty - 5 }}" x2="{{ X0 + x * PX }}" y2="{{ ty + 5 }}"/>
+{%- endfor -%}
+{%- endfor -%}
+{%- for n in l.notes or [] -%}
+<text class="note" x="{{ X0 + n.x * PX }}" y="{{ yc - 6 + (n.row or 0) * ROW }}">{{ n.text }}</text>
+{%- endfor -%}
+</g>
+{%- endfor -%}
+{%- for k in m.links or [] -%}
+{%- set_global y1 = 0 -%}
+{%- set_global y2 = 0 -%}
+{%- set_global dim1 = false -%}
+{%- set_global dim2 = false -%}
+{%- for l in m.lanes -%}
+{%- if l.id == k.from -%}
+{%- set_global y1 = tops[loop.index0] + PAD / 2 + ROW / 2 + (k.from_row or 0) * ROW + 5 -%}
+{%- set_global dim1 = focus != "" and (l.group or "") != focus -%}
+{%- endif -%}
+{%- if l.id == k.to -%}
+{%- set_global y2 = tops[loop.index0] + PAD / 2 + ROW / 2 + (k.to_row or 0) * ROW - 6 -%}
+{%- set_global dim2 = focus != "" and (l.group or "") != focus -%}
+{%- endif -%}
+{%- endfor -%}
+{%- set x1 = X0 + k.x1 * PX -%}
+{%- set x2 = X0 + (k.x2 or k.x1) * PX -%}
+{%- set ym = (y1 + y2) / 2 -%}
+<g class="link{{ ' dim' if dim1 and dim2 else '' }}">
+<path d="M{{ x1 }},{{ y1 }} L{{ x2 }},{{ y2 - 4 }}"/>
+<polygon points="{{ x2 - 3 }},{{ y2 - 5 }} {{ x2 + 3 }},{{ y2 - 5 }} {{ x2 }},{{ y2 }}"/>
+{%- if k.label -%}<text class="link-label" x="{{ X0 + k.lx * PX if k.lx else (x1 if x1 > x2 else x2) + 5 }}" y="{{ y1 + 7 }}">{{ k.label }}</text>{%- endif -%}
+</g>
+{%- endfor -%}
+<g class="axis">
+<line x1="{{ X0 }}" y1="{{ AXIS }}" x2="{{ X0 + W * PX }}" y2="{{ AXIS }}"/>
+{%- for yr in range(start = 0, end = 7) -%}
+<line x1="{{ X0 + yr * 12 * PX }}" y1="{{ AXIS }}" x2="{{ X0 + yr * 12 * PX }}" y2="{{ AXIS + 4 }}"/>
+<text x="{{ X0 + yr * 12 * PX }}" y="{{ AXIS + 15 }}" text-anchor="middle">{{ yr ~ ' yr' if yr > 0 else '0' }}</text>
+{%- endfor -%}
+</g>
+</svg>
+{%- if not compact -%}
+<figcaption>{{ cap }}</figcaption>
+{%- endif -%}
+</figure>
+{% endcomponent model %}
+
+{% component model_legend() %}
+<div class="model-legend">
+<span><i class="lg-roll"></i>Rolling branch</span>
+<span><i class="lg-dev"></i>Development / external</span>
+<span><i class="lg-bar"></i>Supported release</span>
+<span><i class="lg-ext"></i>Extended support</span>
+<span><i class="lg-pre"></i>Pre-release / freeze</span>
+<span><i class="lg-link"></i>Branch, fork or import</span>
+</div>
+{% endcomponent model_legend %}

@@ -1,6 +1,18 @@
 {% extends "base.html" %}
 
 {% block content %}
-{% if page.title %}<h1>{{ page.title }}</h1>{% endif %}
+<h1>{{ page.title }}</h1>
+{% if page.extra.logo %}
+<div class="distro-header">
+  <div class="distro-header-logo"><img src="{{ get_url(path='logos/' ~ page.extra.logo) }}" alt="{{ page.extra.logo_alt }}"></div>
+  <div class="distro-header-phrase">“{{ page.extra.motto }}”</div>
+</div>
+<dl class="glance">
+  <div><dt>Model</dt><dd>{{ page.extra.model }}</dd></div>
+  <div><dt>Cadence</dt><dd>{{ page.extra.cadence }}</dd></div>
+  <div><dt>Support</dt><dd>{{ page.extra.support }}</dd></div>
+  <div><dt>Lineage</dt><dd>{{ page.extra.lineage }}</dd></div>
+</dl>
+{% endif %}
 {{ page.content | safe }}
 {% endblock %}

@@ -433,79 +433,6 @@ hr {
     }
 }
 
-// Process diagrams
-
-.distro-model {
-    margin-block: 1.5rem 0.4rem;
-    padding: 1.25rem 0;
-    border-block: 1px solid var(--rule);
-    overflow-x: auto;
-}
-
-.model-row {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.4rem;
-    min-width: max-content;
-}
-
-.model-column {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.3rem;
-    min-width: max-content;
-}
-
-.model-node {
-    padding: 0.35rem 0.65rem;
-    border: 1px solid var(--rule-strong);
-    background-color: var(--bg);
-    color: var(--fg);
-    font-family: $sans;
-    font-size: 0.8rem;
-    font-weight: 500;
-    white-space: nowrap;
-
-    &.lts {
-        background-color: var(--fg);
-        border-color: var(--fg);
-        color: var(--bg);
-    }
-
-    &.rolling {
-        border-style: dashed;
-    }
-
-    &.dev {
-        border-color: var(--muted);
-        color: var(--muted);
-    }
-}
-
-.model-arrow {
-    color: var(--muted);
-    font-family: $sans;
-    font-size: 1rem;
-    line-height: 1;
-}
-
-.model-label {
-    text-align: center;
-    font-family: $sans;
-    font-size: 0.75rem;
-    color: var(--muted);
-}
-
-.model-caption {
-    text-align: left;
-    font-size: 0.88rem;
-    font-style: italic;
-    color: var(--muted);
-    margin-block: 0 1.5rem;
-}
-
 @media (max-width: 700px) {
     .character-card {
         flex-direction: column;
@@ -612,6 +539,222 @@ details.prompt {
     }
 }
 
-.distro-model > * + * {
-    margin-top: 0.5rem;
+// Development-model diagrams (templates/components.html)
+
+figure.model {
+    margin: 1.5rem 0 1.25rem;
+    padding: 0.9rem 0 0.4rem;
+    border-block: 1px solid var(--rule);
+    overflow-x: auto;
+
+    svg {
+        display: block;
+        width: 100%;
+        min-width: 36rem;
+        height: auto;
+        font-family: $sans;
+    }
+
+    figcaption {
+        margin-top: 0.5rem;
+        font-size: 0.88rem;
+        font-style: italic;
+        color: var(--muted);
+    }
+
+    &.compact {
+        margin: 0.4rem 0 0;
+        padding: 0.4rem 0 0;
+        border: 0;
+    }
+
+    .lane-label {
+        font-size: 11px;
+        fill: var(--fg);
+    }
+
+    .roll {
+        stroke: var(--fg);
+        stroke-width: 2;
+    }
+
+    .head {
+        fill: var(--fg);
+    }
+
+    .strong .roll {
+        stroke-width: 4;
+    }
+
+    .dev .roll {
+        stroke: var(--muted);
+        stroke-width: 1.5;
+        stroke-dasharray: 5 4;
+    }
+
+    .dev .head {
+        fill: var(--muted);
+    }
+
+    .bar,
+    .bar-more {
+        fill: var(--accent);
+    }
+
+    .bar.ext,
+    .bar-more.ext {
+        fill: var(--accent);
+        fill-opacity: 0.22;
+        stroke: var(--accent);
+        stroke-width: 1;
+    }
+
+    .bar.pre {
+        fill: none;
+        stroke: var(--accent);
+        stroke-width: 1;
+        stroke-dasharray: 3 2;
+    }
+
+    .bar.freeze {
+        fill: var(--bg);
+        stroke: var(--fg);
+        stroke-width: 1;
+    }
+
+    .bar-label {
+        font-size: 9.5px;
+        font-weight: 600;
+        fill: var(--accent-fg);
+
+        &.out,
+        &.ext,
+        &.pre,
+        &.freeze {
+            fill: var(--fg);
+        }
+    }
+
+    .tick {
+        stroke: var(--accent-fg);
+        stroke-width: 1;
+        stroke-opacity: 0.55;
+    }
+
+    .note {
+        font-size: 9.5px;
+        font-style: italic;
+        fill: var(--muted);
+    }
+
+    .link {
+        path {
+            fill: none;
+            stroke: var(--muted);
+            stroke-width: 1;
+        }
+
+        polygon {
+            fill: var(--muted);
+        }
+    }
+
+    .link-label {
+        font-size: 9.5px;
+        font-style: italic;
+        fill: var(--muted);
+    }
+
+    .dim {
+        opacity: 0.3;
+    }
+
+    .axis {
+        line {
+            stroke: var(--rule);
+        }
+
+        text {
+            font-size: 9px;
+            fill: var(--muted);
+        }
+    }
+}
+
+.model-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 1.1rem;
+    margin-block: 0.5rem 1.5rem;
+    font-family: $sans;
+    font-size: 0.75rem;
+    color: var(--muted);
+
+    span {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+    }
+
+    i {
+        display: inline-block;
+        width: 1.4rem;
+        height: 0.55rem;
+    }
+
+    .lg-roll { height: 0; border-top: 2px solid var(--fg); }
+    .lg-dev { height: 0; border-top: 1.5px dashed var(--muted); }
+    .lg-bar { background: var(--accent); }
+    .lg-ext { background: color-mix(in srgb, var(--accent) 22%, transparent); border: 1px solid var(--accent); }
+    .lg-pre { border: 1px dashed var(--accent); }
+    .lg-link { width: 0.9rem; height: 0.7rem; border-left: 1px solid var(--muted); border-bottom: 1px solid var(--muted); border-bottom-left-radius: 0.5rem; }
+}
+
+.site-nav {
+    margin-left: auto;
+    margin-right: 1.5rem;
+
+    a {
+        font-family: $sans;
+        font-size: 0.75rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+        text-decoration: none;
+
+        &:hover {
+            color: var(--accent);
+        }
+    }
+}
+
+// Comparison page
+
+.cmp-table td:first-child {
+    white-space: normal;
+}
+
+.cmp-item {
+    margin-block: 1.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--rule);
+
+    h3 {
+        margin: 0;
+
+        a {
+            color: var(--fg);
+            text-decoration: none;
+
+            &:hover {
+                color: var(--accent);
+            }
+        }
+    }
+
+    .cmp-sub {
+        margin: 0.2rem 0 0;
+        font-size: 0.9rem;
+        color: var(--muted);
+    }
 }

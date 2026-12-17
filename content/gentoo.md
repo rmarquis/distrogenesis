@@ -1,19 +1,15 @@
 +++
 title = "Gentoo Linux"
 description = "A source-based rolling distribution built on Portage, emphasizing complete user control, performance optimization, and hands-on system understanding."
+[extra]
+logo = "gentoo.svg"
+logo_alt = "Gentoo Linux logo"
+motto = "Build it yourself to truly understand it."
+model = "Rolling release, source-based"
+cadence = "Continuous; weekly install tarballs"
+support = "Current packages only"
+lineage = "Enoch → Gentoo → ChromeOS (Portage), Calculate, Pentoo"
 +++
-
-<div class="distro-header">
-  <div class="distro-header-logo"><img src="../logos/gentoo.svg" alt="Gentoo Linux logo"></div>
-  <div class="distro-header-phrase">"Build it yourself to truly understand it."</div>
-</div>
-
-<dl class="glance">
-  <div><dt>Model</dt><dd>Rolling release, source-based</dd></div>
-  <div><dt>Cadence</dt><dd>Continuous; weekly install tarballs</dd></div>
-  <div><dt>Support</dt><dd>Current packages only</dd></div>
-  <div><dt>Lineage</dt><dd>Enoch → Gentoo → ChromeOS (Portage), Calculate, Pentoo</dd></div>
-</dl>
 
 ## Overview
 
@@ -21,17 +17,9 @@ Gentoo is a rolling distribution where software is normally compiled on the user
 
 ## Development model
 
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node dev">New ebuild</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node rolling">~arch (testing)</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node rolling">arch (stable)</div>
-  </div>
-  <div class="model-label">Users choose stable or testing, globally or per package</div>
-</div>
-<p class="model-caption">A rolling tree with two speeds: each package version is stabilized separately for each architecture.</p>
+{% set model = load_data(path="data/models/gentoo.toml") %}
+{{ <model m={model} /> }}
+{{ <model_legend /> }}
 
 Every package is described by an **ebuild**, a build recipe in the shared Gentoo git repository. A new version first enters as **testing** (keyworded <code>~amd64</code>, <code>~arm64</code>…). After about 30 days without serious bugs, the maintainer asks the architecture team to mark it **stable**. Most users run stable and opt into testing for individual packages. There are no releases: install media are just fresh snapshots of the tree, and system-wide changes come as new profiles, such as the 23.0 profiles.
 

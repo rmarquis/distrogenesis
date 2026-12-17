@@ -1,19 +1,15 @@
 +++
 title = "Linux From Scratch"
 description = "The ultimate educational journey into Linux system construction."
+[extra]
+logo = "linux-from-scratch.svg"
+logo_alt = "Linux From Scratch logo"
+motto = "True understanding comes from building it yourself."
+model = "Versioned book, from a rolling development edition"
+cadence = "Twice a year (March, September)"
+support = "None: you maintain what you build"
+lineage = "Independent; sister books BLFS, ALFS"
 +++
-
-<div class="distro-header">
-  <div class="distro-header-logo"><img src="../logos/linux-from-scratch.svg" alt="Linux From Scratch logo"></div>
-  <div class="distro-header-phrase">"True understanding comes from building it yourself."</div>
-</div>
-
-<dl class="glance">
-  <div><dt>Model</dt><dd>Versioned book, from a rolling development edition</dd></div>
-  <div><dt>Cadence</dt><dd>Twice a year (March, September)</dd></div>
-  <div><dt>Support</dt><dd>None: you maintain what you build</dd></div>
-  <div><dt>Lineage</dt><dd>Independent; sister books BLFS, ALFS</dd></div>
-</dl>
 
 ## Overview
 
@@ -21,18 +17,9 @@ Linux From Scratch is not a distribution but a book. It explains, step by step, 
 
 ## Development model
 
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node rolling">Development book</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">test build</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node lts">LFS 12.x</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node dev">Your own system</div>
-  </div>
-</div>
-<p class="model-caption">The book rolls in development and is released twice a year; the system you build is yours alone.</p>
+{% set model = load_data(path="data/models/linux-from-scratch.toml") %}
+{{ <model m={model} /> }}
+{{ <model_legend /> }}
 
 The editors update the **development book** continuously as upstream projects release new versions; it is published in two variants, one with SysV init and one with systemd. Twice a year the book is frozen, built end to end, and released as a numbered version. The companion **Beyond LFS** book adds desktops, servers and applications. There are no updates to install: when you want newer software, you rebuild it yourself.
 

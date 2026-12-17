@@ -1,19 +1,15 @@
 +++
 title = "Debian"
 description = "The gold standard of community-driven Linux development, built on democratic governance and free software principles since 1993."
+[extra]
+logo = "debian.svg"
+logo_alt = "Debian logo"
+motto = "Democracy requires transparency, and transparency requires trust."
+model = "Point release, fed by rolling branches"
+cadence = "About every 2 years, \"when it's ready\""
+support = "~3 years, 5 with LTS"
+lineage = "Independent → Ubuntu, Raspberry Pi OS, Kali"
 +++
-
-<div class="distro-header">
-  <div class="distro-header-logo"><img src="../logos/debian.svg" alt="Debian logo"></div>
-  <div class="distro-header-phrase">"Democracy requires transparency, and transparency requires trust."</div>
-</div>
-
-<dl class="glance">
-  <div><dt>Model</dt><dd>Point release, fed by rolling branches</dd></div>
-  <div><dt>Cadence</dt><dd>About every 2 years, "when it's ready"</dd></div>
-  <div><dt>Support</dt><dd>~3 years, 5 with LTS</dd></div>
-  <div><dt>Lineage</dt><dd>Independent → Ubuntu, Raspberry Pi OS, Kali</dd></div>
-</dl>
 
 ## Overview
 
@@ -21,20 +17,9 @@ Debian is a volunteer-run distribution founded by Ian Murdock in 1993, bound by 
 
 ## Development model
 
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node dev">experimental</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node rolling">unstable (sid)</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node rolling">testing</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">freeze</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node lts">stable 13.x</div>
-  </div>
-</div>
-<p class="model-caption">Three branches run in parallel: sid and testing roll continuously while stable stays fixed.</p>
+{% set model = load_data(path="data/models/debian.toml") %}
+{{ <model m={model} /> }}
+{{ <model_legend /> }}
 
 Developers upload to **unstable**, nicknamed sid, which never releases. A package migrates automatically to **testing** after a few days if it builds on every release architecture, passes its automated tests, and has no new release-critical bugs. Roughly every two years testing is frozen in stages, bugs are fixed, and it becomes the new **stable**. Stable then receives only security and serious fixes, bundled in point releases (13.1, 13.2…) every couple of months. Uncertain work goes to **experimental** first.
 

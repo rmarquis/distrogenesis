@@ -1,19 +1,15 @@
 +++
 title = "NixOS"
 description = "The first truly reproducible and declarative Linux distribution, built on pure functional programming principles."
+[extra]
+logo = "nixos.svg"
+logo_alt = "NixOS logo"
+motto = "Impurity is the root of all system administration evil."
+model = "Point release, from rolling unstable"
+cadence = "Every 6 months (YY.05, YY.11)"
+support = "~7 months per release"
+lineage = "Independent; Nix also runs on other distros and macOS"
 +++
-
-<div class="distro-header">
-  <div class="distro-header-logo"><img src="../logos/nixos.svg" alt="NixOS logo"></div>
-  <div class="distro-header-phrase">"Impurity is the root of all system administration evil."</div>
-</div>
-
-<dl class="glance">
-  <div><dt>Model</dt><dd>Point release, from rolling unstable</dd></div>
-  <div><dt>Cadence</dt><dd>Every 6 months (YY.05, YY.11)</dd></div>
-  <div><dt>Support</dt><dd>~7 months per release</dd></div>
-  <div><dt>Lineage</dt><dd>Independent; Nix also runs on other distros and macOS</dd></div>
-</dl>
 
 ## Overview
 
@@ -21,20 +17,9 @@ NixOS is built on the Nix package manager, which Eelco Dolstra designed during h
 
 ## Development model
 
-<div class="distro-model">
-  <div class="model-row">
-    <div class="model-node rolling">nixpkgs master</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node">Hydra tests</div>
-    <div class="model-arrow">→</div>
-    <div class="model-node rolling">nixos-unstable</div>
-  </div>
-  <div class="model-label">↓ branched every May and November</div>
-  <div class="model-row">
-    <div class="model-node lts">nixos-YY.05 / YY.11</div>
-  </div>
-</div>
-<p class="model-caption">A rolling branch gated by tests, with a stable branch every six months.</p>
+{% set model = load_data(path="data/models/nixos.toml") %}
+{{ <model m={model} /> }}
+{{ <model_legend /> }}
 
 All packages and system modules live in one large git repository, **nixpkgs**, where contributors open pull requests. The Hydra build farm builds master continuously; the **nixos-unstable** channel only moves forward when its tests pass. Twice a year, in May and November, a **stable branch** is created. It receives security and bug fixes for about seven months, so there is a one-month overlap to upgrade. Changes that rebuild many packages go through a separate staging branch first.
 
