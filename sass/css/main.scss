@@ -543,3 +543,71 @@ hr {
         font-size: 1.1rem;
     }
 }
+
+// At a glance: four facts in one ruled row
+
+.glance {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0 0 2rem;
+    border-block: 1px solid var(--rule-strong);
+
+    > div {
+        padding: 0.6rem 0.9rem 0.7rem 0;
+    }
+
+    > div + div {
+        padding-left: 0.9rem;
+        border-left: 1px solid var(--rule);
+    }
+
+    dt {
+        font-family: $sans;
+        font-size: 0.65rem;
+        font-weight: 600;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--muted);
+    }
+
+    dd {
+        margin: 0.15rem 0 0;
+        font-size: 0.95rem;
+        line-height: 1.35;
+    }
+}
+
+@media (max-width: 700px) {
+    .glance {
+        grid-template-columns: repeat(2, 1fr);
+
+        > div:nth-child(3) {
+            padding-left: 0;
+            border-left: 0;
+        }
+
+        > div:nth-child(n + 3) {
+            border-top: 1px solid var(--rule);
+        }
+    }
+}
+
+// Collapsed image prompt
+
+details.prompt {
+    margin-block: 1rem 0;
+
+    summary {
+        font-family: $sans;
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+        cursor: pointer;
+
+        &:hover {
+            color: var(--accent);
+        }
+    }
+}
