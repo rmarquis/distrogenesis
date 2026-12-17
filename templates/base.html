@@ -23,8 +23,8 @@
         <div class="container">
             <a class="site-title" href="{{ get_url(path='/') }}">{{ config.title }}</a>
             <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-                <span class="theme-icon light-icon" aria-hidden="true">☀</span>
-                <span class="theme-icon dark-icon" aria-hidden="true">☾</span>
+                <span class="light-icon">Dark</span>
+                <span class="dark-icon">Light</span>
             </button>
         </div>
     </header>
@@ -40,41 +40,5 @@
     </footer>
 
     <script src="{{ get_url(path='js/theme.js') }}"></script>
-    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
-    <script>lucide.createIcons();</script>
-    <script type="module">
-        (function () {
-            const blocks = document.querySelectorAll('pre code[data-lang="mermaid"]');
-            if (blocks.length === 0) return;
-
-            blocks.forEach(function (code) {
-                const pre = code.parentElement;
-                const diagram = document.createElement('pre');
-                diagram.className = 'mermaid';
-                diagram.textContent = code.textContent;
-                pre.replaceWith(diagram);
-            });
-
-            import('https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs')
-                .then(function (m) {
-                    m.default.initialize({
-                        startOnLoad: true,
-                        theme: document.documentElement.classList.contains('dark') ? 'dark' : 'default'
-                    });
-                })
-                .catch(function () {
-                    // Fallback for older browsers
-                    const script = document.createElement('script');
-                    script.src = 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js';
-                    script.onload = function () {
-                        window.mermaid.initialize({
-                            startOnLoad: true,
-                            theme: document.documentElement.classList.contains('dark') ? 'dark' : 'default'
-                        });
-                    };
-                    document.head.appendChild(script);
-                });
-        })();
-    </script>
 </body>
 </html>

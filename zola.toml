@@ -13,8 +13,6 @@ build_search_index = false
 
 [markdown]
 
-[markdown.highlighting]
-theme = "catppuccin-mocha"
 
 [extra]
 author = "Distrogenesis"

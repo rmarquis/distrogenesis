@@ -8,37 +8,37 @@ description = "The gold standard of community-driven Linux development, built on
   <div class="distro-header-phrase">"Democracy requires transparency, and transparency requires trust."</div>
 </div>
 
-## <i data-lucide="eye" class="section-icon"></i> Overview
+## Overview
 
 Debian represents the gold standard of community-driven Linux development, reshaping how the world thinks about collaborative software distribution. Founded by Ian Murdock in 1993 on democratic principles and a firm commitment to free software, it created the modern package management paradigm that influences virtually every Linux distribution today.
 
-<div class="highlight-box"><i data-lucide="quote" class="inline-icon"></i> <strong>Philosophy:</strong> "Democracy requires transparency, and transparency requires trust."</div>
+<div class="highlight-box"><strong>Philosophy:</strong> "Democracy requires transparency, and transparency requires trust."</div>
 
 Debian's evolution follows **principled consistency**: major innovations are balanced with an unwavering commitment to stability and democratic decision-making. Unlike commercially driven distributions, its changes reflect community consensus rather than market pressure.
 
-### <i data-lucide="target" class="section-icon"></i> Key Founding Principles
+### Key Founding Principles
 
 <ul class="feature-list">
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Democratic Governance:</strong> Community-elected leadership with transparent decision-making processes.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Free Software Commitment:</strong> Strict adherence to free software principles via the Debian Social Contract and DFSG.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Stability Through Testing:</strong> Exhaustive testing cycles that deliver rock-solid reliability.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Universal Operating System:</strong> Supporting more hardware architectures than any other major distribution.</li>
+  <li><strong>Democratic Governance:</strong> Community-elected leadership with transparent decision-making processes.</li>
+  <li><strong>Free Software Commitment:</strong> Strict adherence to free software principles via the Debian Social Contract and DFSG.</li>
+  <li><strong>Stability Through Testing:</strong> Exhaustive testing cycles that deliver rock-solid reliability.</li>
+  <li><strong>Universal Operating System:</strong> Supporting more hardware architectures than any other major distribution.</li>
 </ul>
 
-### <i data-lucide="users" class="section-icon"></i> Primary Target Audience
+### Primary Target Audience
 
 <ul class="feature-list">
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>System Administrators:</strong> Professionals who need bulletproof stability and predictable behavior.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Server Deployments:</strong> Infrastructure that requires long-term support and security updates.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Privacy-Conscious Users:</strong> Those who value community governance over corporate control.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Derivative Creators:</strong> A solid base for building specialized distributions.</li>
+  <li><strong>System Administrators:</strong> Professionals who need bulletproof stability and predictable behavior.</li>
+  <li><strong>Server Deployments:</strong> Infrastructure that requires long-term support and security updates.</li>
+  <li><strong>Privacy-Conscious Users:</strong> Those who value community governance over corporate control.</li>
+  <li><strong>Derivative Creators:</strong> A solid base for building specialized distributions.</li>
 </ul>
 
-### <i data-lucide="quote" class="section-icon"></i> Development Philosophy
+### Development Philosophy
 
 Debian's changes reflect community consensus rather than market pressure. Major innovations are balanced with an unwavering commitment to stability and democratic decision-making.
 
-## <i data-lucide="user" class="section-icon"></i> Personality
+## Personality
 
 <div class="character-card">
   <div class="character-portrait">
@@ -46,7 +46,7 @@ Debian's changes reflect community consensus rather than market pressure. Major 
   </div>
   <div class="character-description">
 
-### <i data-lucide="user" class="section-icon"></i> Eleanor "Ellie" Martinez
+### Eleanor "Ellie" Martinez
 
 **Eleanor "Ellie" Martinez** — A 42-year-old systems librarian and digital archivist with an oval face and high cheekbones, warm olive skin bearing faint natural melasma across her cheekbones like sun-dappled parchment, and salt-and-pepper hair pulled back in a practical low bun with wispy grey strands escaping at her temples to frame her face. Her deep brown eyes behind vintage rectangular tortoiseshell glasses with micro-scratches on the lenses seem to take in everything with quiet, evaluative warmth, the kind of gaze that has catalogued both rare manuscripts and complex dependency trees with equal care. A full lower lip presses thin when she concentrates, and her hands show short, unpolished nails with calloused fingertips from decades of handling both books and mechanical keyboards. She carries herself with the erect posture of someone who spent years carrying heavy loads between library stacks, and her micro-expressions favor attentive listening over hasty response.
 
@@ -67,24 +67,24 @@ Ellie embodies democratic governance, institutional knowledge, and the belief th
 A 42-year-old Latina woman with an oval face and high cheekbones, warm olive skin with faint natural melasma, salt-and-pepper hair in a practical low bun with wispy grey temple strands escaping, deep brown eyes behind vintage rectangular tortoiseshell glasses with micro-scratches on the lenses, full lower lip pressed in concentration, short unpolished nails with calloused fingertips, wearing a fine-gauge merino wool cardigan in dusty burgundy with horn buttons over a cream silk blouse with mother-of-pearl collar buttons and pintuck pleats, well-worn khaki chinos faded at the knees, chestnut leather Clarks loafers with visible creasing and worn rubber heels, heavy canvas tote bag with geometric quilted patches in red and silver thread and leather bottom reinforcements, no text or logos, standing beside a solid walnut desk in a Victorian house office with original oak wainscoting, floor-to-ceiling built-in bookshelves with brass ladder rail, bay window with leaded glass filtering overcast morning light, brass banker lamp with green glass shade, ceramic celadon teapot, potted ferns and pothos on windowsill, cartoonish but realistic digital illustration style, professional character design, clean lines, soft shading, Debian red (#D70A53) and silver (#C0C0C0) and cream (#FFFDD0) and burgundy (#800020) color palette, warm diffused morning lighting with cool window light mixed with brass lamp glow, scholarly democratic trustworthy mood
 ```
 
-## <i data-lucide="clock" class="section-icon"></i> History and Context
+## History and Context
 
-### <i data-lucide="book-open" class="section-icon"></i> Founding Story
+### Founding Story
 
 Ian Ashley Murdock, a computer science student at Purdue University, founded Debian in August 1993 with a revolutionary vision: creating a Linux distribution through open, democratic collaboration. Named after his girlfriend (later wife) Debra Lynn and himself (Deb + Ian), Debian was conceived as an antidote to the commercial and chaotic nature of early Linux distributions. Murdock's manifesto called for a distribution built by the community, for the community, with an unwavering commitment to free software.
 
-### <i data-lucide="anchor" class="section-icon"></i> Why Debian is Foundational
+### Why Debian is Foundational
 
 <ul class="feature-list">
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Democratic Innovation:</strong> Created the first truly democratic open source project with formal governance structures.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Package Management Revolution:</strong> Invented the .deb format and APT system that became the gold standard for dependency resolution.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Derivative Mothership:</strong> Foundation for Ubuntu, Mint, elementary OS, and hundreds of other distributions.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Architecture Pioneer:</strong> First distribution to support multiple hardware architectures comprehensively.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Stability Standard:</strong> Established the three-branch model (stable/testing/unstable) copied by many others.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Community Template:</strong> Proved large-scale volunteer collaboration could create enterprise-quality software.</li>
+  <li><strong>Democratic Innovation:</strong> Created the first truly democratic open source project with formal governance structures.</li>
+  <li><strong>Package Management Revolution:</strong> Invented the .deb format and APT system that became the gold standard for dependency resolution.</li>
+  <li><strong>Derivative Mothership:</strong> Foundation for Ubuntu, Mint, elementary OS, and hundreds of other distributions.</li>
+  <li><strong>Architecture Pioneer:</strong> First distribution to support multiple hardware architectures comprehensively.</li>
+  <li><strong>Stability Standard:</strong> Established the three-branch model (stable/testing/unstable) copied by many others.</li>
+  <li><strong>Community Template:</strong> Proved large-scale volunteer collaboration could create enterprise-quality software.</li>
 </ul>
 
-### <i data-lucide="flag" class="section-icon"></i> Major Milestones
+### Major Milestones
 
 - **1993**: Ian Murdock's founding manifesto establishes democratic principles and the Social Contract.
 - **1995**: Debian 0.93R6 — first release with the .deb package format.
@@ -97,16 +97,16 @@ Ian Ashley Murdock, a computer science student at Purdue University, founded Deb
 - **2019**: Debian 10 "Buster" — mature systemd integration while preserving choice.
 - **2023**: Debian 12 "Bookworm" — current stable release, continuing the long-term support tradition.
 
-### <i data-lucide="git-compare" class="section-icon"></i> Contrasts with Other Distributions
+### Contrasts with Other Distributions
 
 - **Fedora / RHEL**: Corporate sponsorship versus pure community governance.
 - **Ubuntu**: Commercial timeline versus a "ready when ready" philosophy.
 - **Arch Linux**: Exhaustive testing versus rapid deployment.
 - **SUSE**: Enterprise-driven versus volunteer-driven development.
 
-## <i data-lucide="git-branch" class="section-icon"></i> Development Process
+## Development Process
 
-### <i data-lucide="git-branch" class="section-icon"></i> Democratic Development Workflow
+### Democratic Development Workflow
 
 Debian operates one of the most sophisticated democratic development models in open source, with formal governance structures ensuring community consensus on major decisions.
 
@@ -123,7 +123,7 @@ Debian operates one of the most sophisticated democratic development models in o
 </div>
 <p class="model-caption">Packages move from upload through peer review and automated testing before reaching the Stable branch.</p>
 
-### <i data-lucide="arrow-left-right" class="section-icon"></i> Three-Branch Package Flow
+### Three-Branch Package Flow
 
 Debian's three-branch system ensures stability while enabling continuous development:
 
@@ -138,7 +138,7 @@ Debian's three-branch system ensures stability while enabling continuous develop
 </div>
 <p class="model-caption">Packages migrate from Unstable into Testing after quality checks, then into Stable at release time.</p>
 
-### <i data-lucide="landmark" class="section-icon"></i> Community Governance Structure
+### Community Governance Structure
 
 Debian's constitution establishes a true democracy with elected leadership and transparent decision-making:
 
@@ -155,7 +155,7 @@ Debian's constitution establishes a true democracy with elected leadership and t
 </div>
 <p class="model-caption">Developers elect a Project Leader who works with committees to make binding project decisions.</p>
 
-### <i data-lucide="shield-check" class="section-icon"></i> Quality Assurance
+### Quality Assurance
 
 Debian's quality assurance process is legendary for thoroughness:
 
@@ -165,7 +165,7 @@ Debian's quality assurance process is legendary for thoroughness:
 4. **Democratic Approval:** Community consensus on major changes.
 5. **Long-term Testing:** Extensive testing period, often two years or more.
 
-## <i data-lucide="calendar" class="section-icon"></i> Release Model
+## Release Model
 
 Debian follows a three-branch model with "ready when ready" releases that prioritize stability over schedule:
 

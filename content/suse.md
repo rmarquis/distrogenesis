@@ -8,35 +8,35 @@ description = "Enterprise Linux stabilized through engineering excellence, rigor
   <div class="distro-header-phrase">"Engineering excellence is non-negotiable."</div>
 </div>
 
-## <i data-lucide="eye" class="section-icon"></i> Overview
+## Overview
 
 SUSE Linux Enterprise (SLE) is the commercial, enterprise-stabilized product built on the same engineering foundations as openSUSE. It transforms community innovation into a production-ready platform backed by long-term support, certifications, and professional services. Where openSUSE explores the cutting edge, SUSE Linux Enterprise hardens the result for mission-critical environments.
 
-### <i data-lucide="target" class="section-icon"></i> Key Founding Principles
+### Key Founding Principles
 
 <ul class="feature-list">
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Engineering Excellence:</strong> Enterprise releases held to rigorous quality, stability, and integration standards.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Long-Term Stability:</strong> Predictable lifecycles, service packs, and support commitments measured in years.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Commercial Support:</strong> Vendor accountability, certifications, and professional services for organizations.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Quality Through Automation:</strong> Pioneering automated testing and quality assurance (openQA) applied at enterprise scale.</li>
+  <li><strong>Engineering Excellence:</strong> Enterprise releases held to rigorous quality, stability, and integration standards.</li>
+  <li><strong>Long-Term Stability:</strong> Predictable lifecycles, service packs, and support commitments measured in years.</li>
+  <li><strong>Commercial Support:</strong> Vendor accountability, certifications, and professional services for organizations.</li>
+  <li><strong>Quality Through Automation:</strong> Pioneering automated testing and quality assurance (openQA) applied at enterprise scale.</li>
 </ul>
 
-### <i data-lucide="users" class="section-icon"></i> Primary Target Audience
+### Primary Target Audience
 
 <ul class="feature-list">
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Enterprise Organizations:</strong> Businesses, governments, and institutions requiring stable, supported infrastructure.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>System Administrators:</strong> Professionals managing large fleets who need predictable updates and rollback tools.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>European Enterprises:</strong> Organizations valuing engineering quality, data sovereignty, and comprehensive vendor support.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Regulated Industries:</strong> Sectors requiring certifications, long-term maintenance, and audited supply chains.</li>
+  <li><strong>Enterprise Organizations:</strong> Businesses, governments, and institutions requiring stable, supported infrastructure.</li>
+  <li><strong>System Administrators:</strong> Professionals managing large fleets who need predictable updates and rollback tools.</li>
+  <li><strong>European Enterprises:</strong> Organizations valuing engineering quality, data sovereignty, and comprehensive vendor support.</li>
+  <li><strong>Regulated Industries:</strong> Sectors requiring certifications, long-term maintenance, and audited supply chains.</li>
 </ul>
 
-### <i data-lucide="quote" class="section-icon"></i> Development Philosophy
+### Development Philosophy
 
 SUSE Linux Enterprise follows **engineering excellence** principles — each release improves integration, automation, and reliability while maintaining enterprise-grade stability and extensive hardware support.
 
-<div class="highlight-box"><i data-lucide="quote" class="inline-icon"></i> <strong>Philosophy:</strong> "Engineering excellence is non-negotiable."</div>
+<div class="highlight-box"><strong>Philosophy:</strong> "Engineering excellence is non-negotiable."</div>
 
-## <i data-lucide="user" class="section-icon"></i> Personality
+## Personality
 
 <div class="character-card">
   <div class="character-portrait">
@@ -44,7 +44,7 @@ SUSE Linux Enterprise follows **engineering excellence** principles — each rel
   </div>
   <div class="character-description">
 
-### <i data-lucide="user" class="section-icon"></i> Ingrid Hoffmann (SUSE Enterprise)
+### Ingrid Hoffmann (SUSE Enterprise)
 
 **Ingrid Hoffmann** possesses the kind of polished appearance that suggests both discipline and taste. Her skin is fair with cool undertones, smooth and well-maintained, with only the faintest lines at the corners of her eyes that she considers badges of experience rather than flaws. Her silver-blonde hair is precisely styled in an elegant chignon at the nape of her neck, not a single strand out of place, the color a striking blend of platinum and pale gold that catches the cool morning light like brushed metal. Her sharp blue eyes are framed by precisely shaped brows in a slightly darker ash-blonde, eyes that assess data, people, and strategic landscapes with equal acuity. Her face is oval with a defined jawline, her nose straight and narrow, her lips naturally pale and usually colored in a muted rose-mauve. She is tall and slender, with the elongated neck and upright carriage of a former dancer. Her hands are long and elegant, moving with the precise economy of a conductor.
 
@@ -65,24 +65,24 @@ Ingrid moves with the controlled grace of someone who understands that every act
 A 45-year-old German woman with fair cool-toned skin and faint experience lines at eye corners, precisely styled silver-blonde elegant chignon at nape with platinum and pale gold catching cool morning light like brushed metal, sharp blue eyes framed by precisely shaped ash-blonde brows assessing with strategic acuity, oval face with defined jawline, straight narrow nose, lips in muted rose-mauve, tall slender build with elongated neck and upright carriage, wearing an expertly tailored charcoal wool-silk blend suit with subtle lighter grey pinstripes and refined matte finish, single-breasted jacket with nipped waist and structured shoulders fastened with one dark mother-of-pearl button, muted sage silk blouse with soft liquid sheen and modern standing collar, straight-leg charcoal trousers breaking cleanly over designer black leather almond-toe pumps with slender 3.5-inch matte heel, small white gold hoop earrings and slim white gold bracelet on left wrist without engraving, thin rectangular silver titanium reading glasses resting on desk, standing in a glass-walled executive office in modern sustainable corporate campus with panoramic German countryside views of rolling green hills patchwork fields and distant forests under pale morning sky, cool clear northern European morning light with faint blue quality, massive tempered glass desk on brushed steel supports with dual monitors showing abstract data dashboards, matte black wireless keyboard, single perfect white orchid in cylindrical frosted glass vase, polished warm grey concrete floor, dark ash wood low cabinet with abstract geometric ceramic pieces in white and grey, precision pour-over coffee setup on side table, cartoonish but realistic digital illustration style, professional character design, clean lines, soft shading, SUSE green (#0C322C) and silver and charcoal color palette with muted sage and white accents, cool clear morning light, executive precision and authority mood
 ```
 
-## <i data-lucide="clock" class="section-icon"></i> History and Context
+## History and Context
 
-### <i data-lucide="book-open" class="section-icon"></i> The Founding Story (1992–1994)
+### The Founding Story (1992–1994)
 
 SUSE (*Software und System-Entwicklung*) was founded in 1992 in Nuremberg, Germany, by Roland Dyroff, Burchard Steinbild, Hubert Mantel, and Thomas Fehr. Initially a Unix consulting company, the team distributed Slackware Linux on floppy disks in German-speaking regions. By 1994 they had created S.u.S.E. Linux 1.0, still based on Slackware but with German localization and their own improvements. The breakthrough came with YaST, which made Linux administration accessible to non-experts and laid the groundwork for the enterprise products that followed.
 
-### <i data-lucide="star" class="section-icon"></i> Why SUSE Linux Enterprise is Foundational
+### Why SUSE Linux Enterprise is Foundational
 
 <ul class="feature-list">
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>European Linux Pioneer:</strong> First major European Linux distribution, establishing Linux viability outside the US.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>System Integration Revolution:</strong> YaST proved Linux could match proprietary Unix systems in administrative sophistication.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Enterprise Linux Alternative:</strong> Created a viable alternative to Red Hat in European and global enterprise markets.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Quality Assurance Innovation:</strong> openQA, developed by SUSE engineers, became an industry-standard automated testing framework.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Enterprise-Community Bridge:</strong> Transforms community innovation from openSUSE into supported, certified enterprise releases.</li>
-  <li><i data-lucide="check" class="inline-icon"></i> <strong>Btrfs Pioneer:</strong> First major distribution family to adopt Btrfs as the default filesystem, enabling enterprise snapshot and rollback workflows.</li>
+  <li><strong>European Linux Pioneer:</strong> First major European Linux distribution, establishing Linux viability outside the US.</li>
+  <li><strong>System Integration Revolution:</strong> YaST proved Linux could match proprietary Unix systems in administrative sophistication.</li>
+  <li><strong>Enterprise Linux Alternative:</strong> Created a viable alternative to Red Hat in European and global enterprise markets.</li>
+  <li><strong>Quality Assurance Innovation:</strong> openQA, developed by SUSE engineers, became an industry-standard automated testing framework.</li>
+  <li><strong>Enterprise-Community Bridge:</strong> Transforms community innovation from openSUSE into supported, certified enterprise releases.</li>
+  <li><strong>Btrfs Pioneer:</strong> First major distribution family to adopt Btrfs as the default filesystem, enabling enterprise snapshot and rollback workflows.</li>
 </ul>
 
-### <i data-lucide="flag" class="section-icon"></i> Major Milestones
+### Major Milestones
 
 - **1992**: SUSE founded as a Unix consulting company in Nuremberg, Germany.
 - **1994**: S.u.S.E. Linux 1.0 released, the first German Linux distribution with the YaST installer.
@@ -95,16 +95,16 @@ SUSE (*Software und System-Entwicklung*) was founded in 1992 in Nuremberg, Germa
 - **2018**: SUSE is sold to EQT Partners, regaining independence as a standalone company.
 - **2021**: SUSE goes public on the Frankfurt Stock Exchange, and openSUSE Leap begins sharing a common codebase with SLE.
 
-### <i data-lucide="git-compare" class="section-icon"></i> Contrasts with Other Distributions
+### Contrasts with Other Distributions
 
 - **Fedora/RHEL**: US enterprise focus vs. European engineering approach.
 - **Debian**: Democratic governance vs. corporate-sponsored enterprise development.
 - **Ubuntu**: Consumer-first vs. enterprise-first design philosophy.
 - **Arch**: Minimal base vs. comprehensive integration and support.
 
-## <i data-lucide="git-branch" class="section-icon"></i> Development Process
+## Development Process
 
-### <i data-lucide="workflow" class="section-icon"></i> Enterprise Development Model
+### Enterprise Development Model
 
 SUSE Linux Enterprise is developed from a hardened subset of openSUSE Factory and Leap contributions, with additional engineering, certification, and support obligations:
 
@@ -123,7 +123,7 @@ SUSE Linux Enterprise is developed from a hardened subset of openSUSE Factory an
 </div>
 <p class="model-caption">openSUSE Factory contributions are tested, hardened, and released as SUSE Linux Enterprise with long-term commercial support.</p>
 
-### <i data-lucide="shield-check" class="section-icon"></i> openQA Quality Assurance System
+### openQA Quality Assurance System
 
 SUSE pioneered automated distribution testing with openQA, applying the same framework to enterprise releases with additional compliance and certification scenarios:
 
@@ -140,7 +140,7 @@ SUSE pioneered automated distribution testing with openQA, applying the same fra
 </div>
 <p class="model-caption">Every build is validated by openQA; failures are fixed and resubmitted before release approval.</p>
 
-### <i data-lucide="layers" class="section-icon"></i> YaST Integration Architecture
+### YaST Integration Architecture
 
 YaST remains one of Linux's most ambitious integration projects and a core administrative framework for SUSE Linux Enterprise:
 
@@ -155,7 +155,7 @@ YaST remains one of Linux's most ambitious integration projects and a core admin
 </div>
 <p class="model-caption">YaST's unified framework drives configuration modules that manage system services, packages, and storage.</p>
 
-### <i data-lucide="landmark" class="section-icon"></i> Enterprise Governance Structure
+### Enterprise Governance Structure
 
 SUSE maintains the bridge between community development and enterprise requirements:
 
@@ -172,7 +172,7 @@ SUSE maintains the bridge between community development and enterprise requireme
 </div>
 <p class="model-caption">Community innovation flows through SUSE engineering and product management into enterprise releases shaped by customer feedback.</p>
 
-### <i data-lucide="shield-check" class="section-icon"></i> Release Methodology & Quality Assurance
+### Release Methodology & Quality Assurance
 
 SUSE's quality process emphasizes automated testing, certification, and integration validation at enterprise scale.
 
@@ -190,7 +190,7 @@ SUSE's quality process emphasizes automated testing, certification, and integrat
 3. **Hardware Certification**: Extensive compatibility testing.
 4. **Community Beta Program**: Real-world validation by openSUSE users feeds back into SLE hardening.
 
-## <i data-lucide="calendar" class="section-icon"></i> Release Model
+## Release Model
 
 SUSE Linux Enterprise operates a multi-branch model that emphasizes long-term stability, service packs, and predictable lifecycles.
 
