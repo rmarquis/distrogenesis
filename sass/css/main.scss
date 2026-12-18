@@ -246,25 +246,6 @@ hr {
     margin-block: 2rem;
 }
 
-.site-footer {
-    border-top: 1px solid var(--rule-strong);
-    padding-block: 1.25rem 2rem;
-    color: var(--muted);
-    font-size: 0.9rem;
-
-    p {
-        margin: 0;
-    }
-
-    a {
-        color: var(--muted);
-
-        &:hover {
-            color: var(--accent);
-        }
-    }
-}
-
 // Callouts
 
 .alert,
