@@ -759,6 +759,37 @@ figure.model {
     white-space: normal;
 }
 
+.cmp-name {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.cmp-logo {
+    width: 1.5rem;
+    height: 1.5rem;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+// A light plate in dark mode keeps dark logos visible, as on the map
+.dark .cmp-logo {
+    padding: 0.15rem;
+    background: var(--fg);
+}
+
+// On a phone, stack the logo above the name so the column stays narrow
+@media (max-width: 600px) {
+    .cmp-table .cmp-name {
+        display: block;
+    }
+
+    .cmp-table .cmp-logo {
+        display: block;
+        margin-bottom: 0.2rem;
+    }
+}
+
 .cmp-item {
     margin-block: 1.75rem;
     padding-top: 0.75rem;
