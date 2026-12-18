@@ -790,3 +790,18 @@ figure.model {
     font-size: 1.15rem;
     font-style: italic;
 }
+
+// Near misses: same grid, no links, visibly secondary
+.distro-grid.near-miss {
+    .distro-card {
+        color: var(--muted);
+
+        &:hover {
+            background-color: transparent;
+
+            .distro-name {
+                color: inherit;
+            }
+        }
+    }
+}
