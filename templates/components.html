@@ -204,7 +204,7 @@
 #}
 {% component schematic() %}
 <figure class="map schematic">
-<svg viewBox="0 0 690 230" role="img" aria-label="Upstream projects feed a distribution, which delivers to users either as a rolling line or as point releases.">
+<svg viewBox="0 0 690 200" role="img" aria-label="Upstream projects feed a distribution, which delivers to users either as a rolling line or as point releases.">
 {%- set boxes = [
   {"x": 0, "t": "Upstream projects", "s": "kernel, toolchains, desktops"},
   {"x": 260, "t": "Distribution", "s": "packages, tests, releases"},
@@ -222,27 +222,18 @@
 <text class="axis-title" x="345" y="92" text-anchor="middle">Two ways to deliver changes</text>
 <g class="lane-r">
 <text class="box-title" x="0" y="124">Rolling</text>
-<text class="tick" x="0" y="139">Arch, Gentoo, Tumbleweed</text>
-<line class="roll" x1="170" y1="128" x2="680" y2="128"/>
-<polygon class="head" points="680,124 688,128 680,132"/>
-{%- for x in range(start = 190, end = 680, step_by = 34) -%}
-<line class="upd" x1="{{ x }}" y1="118" x2="{{ x }}" y2="128"/>
-{%- endfor -%}
+<path class="wave" d="M0,150 q8,-9 16,0{%- for i in range(start = 0, end = 19) -%} t16,0{%- endfor -%}"/>
+<polygon class="head" points="320,145 329,150 320,155"/>
+<text class="tick" x="0" y="190">One continuous flow: updates reach users as they are ready.</text>
 </g>
 <g class="lane-p">
-<text class="box-title" x="0" y="184">Point release</text>
-<text class="tick" x="0" y="199">Debian, Fedora, Ubuntu, RHEL</text>
-<line class="dev" x1="170" y1="168" x2="680" y2="168"/>
-<polygon class="dev-head" points="680,164 688,168 680,172"/>
-{%- set rels = [[180, 360, 0], [320, 500, 1], [460, 640, 0], [600, 680, 1]] -%}
-{%- for r in rels -%}
-<line class="branch" x1="{{ r[0] }}" y1="168" x2="{{ r[0] }}" y2="{{ 184 + r[2] * 16 }}"/>
+<text class="box-title" x="380" y="124">Point release</text>
+{%- for r in [[380, 520, 136], [470, 610, 149], [560, 690, 162]] -%}
+<rect class="rel" x="{{ r[0] }}" y="{{ r[2] }}" width="{{ r[1] - r[0] }}" height="8"/>
 {%- endfor -%}
-{%- for r in rels -%}
-<rect class="rel" x="{{ r[0] }}" y="{{ 179 + r[2] * 16 }}" width="{{ r[1] - r[0] }}" height="10"/>
-{%- endfor -%}
+<text class="tick" x="380" y="190">Frozen versions, each supported for a set time.</text>
 </g>
 </svg>
-<figcaption>Every distribution sits between upstream projects and its users. What differs is how changes flow: continuously along one rolling line, or in frozen releases, each supported for a set time. The diagram on every page uses this language.</figcaption>
+<figcaption>Every distribution sits between upstream projects and its users. What sets them apart is how changes flow: continuously, or in frozen releases.</figcaption>
 </figure>
 {% endcomponent schematic %}

@@ -1046,3 +1046,9 @@ figure.map.schematic {
         fill: var(--accent);
     }
 }
+
+figure.map.schematic .wave {
+    fill: none;
+    stroke: var(--fg);
+    stroke-width: 2.5;
+}
