@@ -1,0 +1,92 @@
+# Lineage strip for the home page.
+# Each lane runs from its first year to today. `pre_from`/`pre_label` draw an
+# earlier, dashed segment under a former name; the solid line starts at `from`.
+# `parent` (a lane name) draws a branch from the parent lane in the lane's first year.
+
+start = 1992
+end = 2027
+caption = "Where each distribution came from. Dashed lines are earlier names; vertical links are branches, forks or bases."
+
+[[lanes]]
+name = "Slackware"
+slug = "slackware"
+logo = "slackware.svg"
+from = 1993
+
+[[lanes]]
+name = "openSUSE"
+slug = "opensuse"
+logo = "opensuse.svg"
+pre_from = 1994
+pre_label = "S.u.S.E. Linux"
+from = 2005
+parent = "Slackware"
+
+[[lanes]]
+name = "SUSE Linux Enterprise"
+slug = "suse"
+logo = "suse.svg"
+from = 2000
+parent = "openSUSE"
+
+[[lanes]]
+name = "Debian"
+slug = "debian"
+logo = "debian.svg"
+from = 1993
+
+[[lanes]]
+name = "Ubuntu"
+slug = "ubuntu"
+logo = "ubuntu.svg"
+from = 2004
+parent = "Debian"
+
+[[lanes]]
+name = "Fedora"
+slug = "fedora"
+logo = "fedora.svg"
+pre_from = 1994
+pre_label = "Red Hat Linux"
+from = 2003
+
+[[lanes]]
+name = "Red Hat Enterprise Linux"
+slug = "rhel"
+logo = "redhat.svg"
+from = 2002
+parent = "Fedora"
+
+[[lanes]]
+name = "Linux From Scratch"
+slug = "linux-from-scratch"
+logo = "linux-from-scratch.svg"
+from = 1999
+
+[[lanes]]
+name = "Gentoo"
+slug = "gentoo"
+logo = "gentoo.svg"
+pre_from = 1999
+pre_label = "Enoch"
+from = 2002
+
+[[lanes]]
+name = "Arch Linux"
+slug = "arch"
+logo = "arch.svg"
+from = 2002
+
+[[lanes]]
+name = "NixOS"
+slug = "nixos"
+logo = "nixos.svg"
+pre_from = 2003
+pre_label = "Nix"
+from = 2006
+
+[[lanes]]
+name = "Alpine Linux"
+slug = "alpine"
+logo = "alpine.svg"
+from = 2005

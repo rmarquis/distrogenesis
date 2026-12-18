@@ -911,3 +911,39 @@ figure.map .plate {
 .dark figure.map .plate {
     fill: var(--fg);
 }
+
+// Lineage strip on the home page
+figure.map.lineage {
+    .life {
+        stroke: var(--fg);
+        stroke-width: 2;
+    }
+
+    .head {
+        fill: var(--fg);
+    }
+
+    .pre {
+        stroke: var(--muted);
+        stroke-width: 1.5;
+        stroke-dasharray: 4 3;
+    }
+
+    .pre-label {
+        font-style: italic;
+        fill: var(--muted);
+    }
+
+    .branch {
+        stroke: var(--accent);
+        stroke-width: 1.5;
+    }
+
+    .plate {
+        fill: var(--bg);
+    }
+}
+
+.dark figure.map.lineage .plate {
+    fill: var(--fg);
+}
