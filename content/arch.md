@@ -19,7 +19,7 @@ Arch is a minimal, binary, rolling-release distribution that Judd Vinet founded 
 
 {% set model = load_data(path="data/models/arch.toml") %}
 {{ <model m={model} /> }}
-{{ <model_legend /> }}
+{{ <model_legend m={model} /> }}
 
 Arch has no releases. When upstream publishes a new version, a maintainer packages it, pushes it to a testing repository, and moves it to the main repositories once it has been tried. For most packages, that takes days, not months. Large rebuilds, such as those for a new Python or toolchain, are prepared in a separate staging repository so that they land in one piece. Packages are built from plain shell recipes (PKGBUILDs), the same format that powers the user-run AUR. When an update needs manual action, the Arch news feed announces it.
 

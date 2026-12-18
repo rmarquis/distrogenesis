@@ -19,7 +19,7 @@ Fedora is the community distribution sponsored by Red Hat, and the place where n
 
 {% set model = load_data(path="data/models/fedora-rhel.toml") %}
 {{ <model m={model} focus="fedora" /> }}
-{{ <model_legend /> }}
+{{ <model_legend m={model} /> }}
 
 All development lands in **Rawhide**, a rolling branch that never stops. About two months before each release, a new branch is cut from Rawhide; it goes through a Beta and a final freeze, then ships as **Fedora N**. Each release receives updates until about a month after release N+2 ships, or roughly 13 months. Significant changes need an approved Change Proposal with an owner and a deadline. Every three years or so, a Fedora release is forked into **CentOS Stream**, which becomes the next **RHEL**. That makes Fedora RHEL's upstream.
 

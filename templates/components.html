@@ -134,16 +134,40 @@
 </figure>
 {% endcomponent model %}
 
-{% component model_legend() %}
+{#
+  Legend for the model diagrams. Given a model, it lists only the symbols that
+  diagram uses; without one, it lists them all (Compare page).
+#}
+{% component model_legend(m = {}) %}
+{%- set_global used = [] -%}
+{%- for l in m.lanes or [] -%}
+{%- set kind = l.kind or "rolling" -%}
+{%- if l.wave -%}{%- set_global used = [...used, "wave"] -%}
+{%- elif kind != "track" -%}{%- set_global used = [...used, kind] -%}
+{%- endif -%}
+{%- for b in l.bars or [] -%}
+{%- set style = b.style or "bar" -%}
+{%- if b.from == b.to -%}{%- set_global used = [...used, "point"] -%}
+{%- elif style == "roll" -%}{%- set_global used = [...used, "rolling"] -%}
+{%- elif style == "freeze" -%}{%- set_global used = [...used, "pre"] -%}
+{%- else -%}{%- set_global used = [...used, style] -%}
+{%- endif -%}
+{%- endfor -%}
+{%- endfor -%}
+{%- for k in m.links or [] -%}
+{%- set_global used = [...used, "gate" if k.gate else "link"] -%}
+{%- endfor -%}
+{%- set all = used | length == 0 -%}
 <div class="model-legend">
-<span><svg class="lg-wave" viewBox="0 0 24 8" width="24" height="8" aria-hidden="true"><path d="M0,4 q2,-6 4,0 t4,0 t4,0 t4,0 t4,0 t4,0"/></svg>Rolling, for users</span>
-<span><i class="lg-roll"></i>Continuous branch</span>
-<span><i class="lg-dev"></i>Development / external</span>
-<span><i class="lg-bar"></i>Supported release</span>
-<span><i class="lg-ext"></i>Extended support</span>
-<span><i class="lg-pre"></i>Pre-release / freeze</span>
-<span><i class="lg-link"></i>Branch, fork or import</span>
-<span><svg class="lg-gate" viewBox="0 0 11 11" width="11" height="11" aria-hidden="true"><rect x="1" y="1" width="9" height="9"/><path d="M3,5.5 l2,2 l3.2,-4"/></svg>Automated gate</span>
+{%- if all or "wave" in used %}<span><svg class="lg-wave" viewBox="0 0 24 8" width="24" height="8" aria-hidden="true"><path d="M0,4 q2,-6 4,0 t4,0 t4,0 t4,0 t4,0 t4,0"/></svg>Rolling, for users</span>{%- endif -%}
+{%- if all or "rolling" in used %}<span><i class="lg-roll"></i>Continuous branch</span>{%- endif -%}
+{%- if all or "dev" in used %}<span><i class="lg-dev"></i>Development / external</span>{%- endif -%}
+{%- if all or "bar" in used %}<span><i class="lg-bar"></i>Supported release</span>{%- endif -%}
+{%- if all or "ext" in used %}<span><i class="lg-ext"></i>Extended support</span>{%- endif -%}
+{%- if all or "pre" in used %}<span><i class="lg-pre"></i>Pre-release / freeze</span>{%- endif -%}
+{%- if all or "point" in used %}<span><svg class="lg-point" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M5,0 L10,5 L5,10 L0,5 z"/></svg>Numbered edition</span>{%- endif -%}
+{%- if all or "link" in used %}<span><i class="lg-link"></i>Branch, fork or import</span>{%- endif -%}
+{%- if all or "gate" in used %}<span><svg class="lg-gate" viewBox="0 0 11 11" width="11" height="11" aria-hidden="true"><rect x="1" y="1" width="9" height="9"/><path d="M3,5.5 l2,2 l3.2,-4"/></svg>Automated gate</span>{%- endif -%}
 </div>
 {% endcomponent model_legend %}
 

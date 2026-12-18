@@ -729,6 +729,7 @@ figure.model {
     }
 
     .lg-wave { stroke: var(--fg); stroke-width: 2; }
+    .lg-point { fill: var(--accent); }
     .lg-roll { height: 0; border-top: 2px solid var(--fg); }
     .lg-dev { height: 0; border-top: 1.5px dashed var(--muted); }
     .lg-bar { background: var(--accent); }

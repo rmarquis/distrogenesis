@@ -19,7 +19,7 @@ Alpine is a small, security-minded distribution. It is built on musl libc and Bu
 
 {% set model = load_data(path="data/models/alpine.toml") %}
 {{ <model m={model} /> }}
-{{ <model_legend /> }}
+{{ <model_legend m={model} /> }}
 
 All changes land in **edge**, a rolling branch built from the aports git repository. Every May and November, a **stable branch** (3.21, 3.22…) is cut from edge and released. From then on it receives only security and bug fixes, published as point releases. Packages in the main repository are supported for two years; those in the community repository, only until the next stable release.
 

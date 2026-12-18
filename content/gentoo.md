@@ -19,7 +19,7 @@ Gentoo is a rolling distribution whose users normally compile software on their 
 
 {% set model = load_data(path="data/models/gentoo.toml") %}
 {{ <model m={model} /> }}
-{{ <model_legend /> }}
+{{ <model_legend m={model} /> }}
 
 Every package is described by an **ebuild**, a build recipe in the shared Gentoo git repository. A new version first enters as **testing** (keyworded <code>~amd64</code>, <code>~arm64</code>…). After about 30 days without serious bugs, the maintainer asks the architecture team to mark it **stable**. Most users run stable and opt into testing for individual packages. Gentoo has no releases: install media are just fresh snapshots of the tree, and system-wide changes arrive as new profiles, such as the 23.0 profiles.
 

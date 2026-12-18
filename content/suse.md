@@ -19,7 +19,7 @@ SUSE Linux Enterprise (SLE) is SUSE's commercial distribution; its main product 
 
 {% set model = load_data(path="data/models/opensuse-sle.toml") %}
 {{ <model m={model} focus="sle" /> }}
-{{ <model_legend /> }}
+{{ <model_legend m={model} /> }}
 
 A new major version starts from a snapshot of **openSUSE Factory**, the same development tree that feeds Tumbleweed. SUSE stabilizes the snapshot into the **SLE core**, which then receives one feature update a year. SLE 15 called these updates service packs (SP1 to SP7); SLES 16, released in 2025, calls them minor releases (16.0, 16.1…). SUSE supports each major version for a decade or more, and Long Term Service Pack Support (LTSS) keeps an older update level alive. **openSUSE Leap** is built from the same core binaries, so a fix in SLE reaches Leap too.
 
