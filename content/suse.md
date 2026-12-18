@@ -4,6 +4,7 @@ description = "SUSE's commercial Linux distribution, built from openSUSE Factory
 [extra]
 logo = "suse.svg"
 logo_alt = "SUSE Linux Enterprise logo"
+website = "https://www.suse.com/products/server/"
 motto = "Engineering excellence is non-negotiable."
 model = "Enterprise major + service packs / minor releases"
 cadence = "Major every several years, update yearly"

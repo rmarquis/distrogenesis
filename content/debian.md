@@ -4,6 +4,7 @@ description = "The model of community-driven Linux development, built on democra
 [extra]
 logo = "debian.svg"
 logo_alt = "Debian logo"
+website = "https://www.debian.org"
 motto = "Democracy requires transparency, and transparency requires trust."
 model = "Point release, fed by rolling branches"
 cadence = "About every 2 years, \"when it's ready\""

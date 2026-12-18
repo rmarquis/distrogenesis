@@ -4,6 +4,7 @@ description = "The community Linux distribution behind openQA, the rolling Tumbl
 [extra]
 logo = "opensuse.svg"
 logo_alt = "openSUSE logo"
+website = "https://www.opensuse.org"
 motto = "Good tools should feel natural."
 model = "Rolling (Tumbleweed) + point release (Leap)"
 cadence = "Daily snapshots; Leap minor yearly"

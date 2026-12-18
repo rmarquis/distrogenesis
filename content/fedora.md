@@ -4,6 +4,7 @@ description = "The community distribution, upstream of RHEL, where new open sour
 [extra]
 logo = "fedora.svg"
 logo_alt = "Fedora logo"
+website = "https://www.fedoraproject.org"
 motto = "What if this crazy idea works?"
 model = "Time-based release, from rolling Rawhide"
 cadence = "Every 6 months (April, October)"

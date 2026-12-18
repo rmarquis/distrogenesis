@@ -4,6 +4,7 @@ description = "A source-based rolling distribution built on Portage, for users w
 [extra]
 logo = "gentoo.svg"
 logo_alt = "Gentoo Linux logo"
+website = "https://www.gentoo.org"
 motto = "Build it yourself to truly understand it."
 model = "Rolling release, source-based"
 cadence = "Continuous; weekly install tarballs"

@@ -4,6 +4,7 @@ description = "Red Hat's commercial Linux distribution, stabilized from Fedora f
 [extra]
 logo = "redhat.svg"
 logo_alt = "Red Hat Enterprise Linux logo"
+website = "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux"
 motto = "Innovation means nothing if it can't ship."
 model = "Enterprise major + minor releases"
 cadence = "Major every ~3 years, minor every 6 months"

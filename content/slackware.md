@@ -4,6 +4,7 @@ description = "The oldest Linux distribution still maintained, true to Unix phil
 [extra]
 logo = "slackware.svg"
 logo_alt = "Slackware logo"
+website = "http://www.slackware.com"
 motto = "If it works, don't fix it; if it's broken, understand why before changing it."
 model = "Point release, from rolling -current"
 cadence = "\"When it's ready\": years apart"
