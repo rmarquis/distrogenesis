@@ -4,4 +4,4 @@ description = "How foundational Linux distributions get changes from developers 
 template = "compare.html"
 +++
 
-The same question, asked of every distribution: how does a change get from a developer to a user, and how long is a release looked after?
+We ask the same two questions of every distribution: how does a change get from a developer to a user, and how long is a release supported?

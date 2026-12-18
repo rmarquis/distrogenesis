@@ -1,5 +1,5 @@
 # Ubuntu: x in months over a 6-year window.
-caption = "Every six months Ubuntu imports Debian unstable and ships on schedule. Interim releases last nine months; every fourth release is an LTS supported for years."
+caption = "Every six months, Ubuntu imports packages from Debian unstable and ships on schedule. Interim releases last nine months; every fourth release is an LTS, supported for years."
 
 links = [
   { from = "sid", to = "lts", x1 = 3, x2 = 4, to_row = 0, label = "import" },

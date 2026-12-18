@@ -1,10 +1,10 @@
 +++
-description = "Introduction and criteria for selecting the distributions that shaped the Linux ecosystem."
+description = "A guide to the Linux distributions that shaped the ecosystem, and the criteria used to choose them."
 +++
 
-Welcome to **Distrogenesis**, a guide to the Linux distributions that have shaped the open-source operating system landscape. Rather than chasing every derivative or flavor-of-the-month, this site focuses on the *foundational* distributions: the roots from which whole lineages, philosophies, and communities grew.
+Welcome to **Distrogenesis**, a guide to the Linux distributions that shaped the open-source world. This site does not chase every derivative or flavor of the month. It focuses on the *foundational* distributions: the roots from which whole lineages, philosophies, and communities grew.
 
-Every page follows the same outline, so distributions can be compared side by side: how changes reach users (the **development model**), who decides (**governance**), how releases are tested (**quality assurance**), a short **history**, and a character who captures the project's **personality**. The [comparison page](compare/) puts all the development models side by side.
+Every page follows the same outline, so you can compare distributions point by point: how changes reach users (the **development model**), who decides (**governance**), how releases are tested (**quality assurance**), where the project came from (**history**), and a character who captures its **personality**. The [comparison page](compare/) sets all the development models side by side.
 
 {{ <schematic /> }}
 
@@ -12,23 +12,23 @@ Every page follows the same outline, so distributions can be compared side by si
 
 <div class="alert">
   
-  A distribution is included if it meets the four core criteria, or if it qualifies as a major hard fork with independent infrastructure and massive downstream influence.
+  We include a distribution if it meets the four core criteria, or if it is a major hard fork with independent infrastructure and massive downstream influence.
 </div>
 
 | Criterion | Description |
 |-----------|-------------|
-| **Independent Origin** | Created from scratch, or evolved into a fully independent project with its own package manager, build system, and release engineering. It is no longer a derivative dependent on a parent distro. |
-| **Unique Ecosystem** | Built distinct, integrated system-management tools—especially a recognizable package manager and build system—and cultivated a clear community identity around them. |
-| **Systemic Influence** | Significantly shaped the wider Linux ecosystem through technology, philosophy, or development models that others adopted. A large, active downstream tree is strong evidence of influence. |
-| **Sustainable Governance** | Maintained as a complete, general-purpose operating system by a viable community, company, or foundation for a decade or more of active development. |
-| **Major Hard Fork Exception** | A derivative that established its own independent infrastructure, governance, and downstream empire. It must demonstrate systemic influence and sustainable governance comparable to independent foundations. |
-| **Honorable Mention** | A project that is not a traditional general-purpose distribution but made exceptional contributions through specialization, education, or paradigm innovation. |
+| **Independent Origin** | It was created from scratch, or has become fully independent of its parent distribution, with its own package manager, build system, and release engineering. |
+| **Unique Ecosystem** | It built its own integrated tools for managing a system, above all a recognizable package manager and build system, and its community identifies with them. |
+| **Systemic Influence** | Others adopted its technology, philosophy, or development model, and the wider Linux ecosystem changed as a result. A large, active downstream tree is strong evidence. |
+| **Sustainable Governance** | A viable community, company, or foundation has actively developed it as a complete, general-purpose operating system for a decade or more. |
+| **Major Hard Fork Exception** | It began as a derivative but established its own infrastructure, governance, and downstream empire. Its influence and governance must be comparable to those of the independent foundations. |
+| **Honorable Mention** | It is not a traditional general-purpose distribution, but it made an exceptional contribution through specialization, education, or a new paradigm. |
 
 ### Notes on the Framework
 
-- **Independent foundations** are not required to be dependency-free from upstream Linux sources; they are required to be independent from another *distribution's* packaging, release engineering, and governance.
-- **Major hard forks** such as Ubuntu are deliberately included because excluding them would make the map feel wrong to anyone using Linux. They are labeled clearly as derivative in origin but independent in practice.
-- **Enterprise branches** like RHEL and SUSE Linux Enterprise are the commercial, stabilized products of their community upstreams (Fedora and openSUSE). They are listed separately because they have distinct governance, support models, and market roles.
+- **Independent foundations** may depend on upstream Linux sources. What they may not depend on is another *distribution's* packaging, release engineering, or governance.
+- **Major hard forks** such as Ubuntu are included deliberately: without them, the map would feel wrong to anyone who uses Linux. We label them clearly as derivative in origin but independent in practice.
+- **Enterprise branches** such as RHEL and SUSE Linux Enterprise are the commercial, stabilized products of community upstreams (Fedora and openSUSE). We list them separately because they have their own governance, support models, and market roles.
 
 ## Distributions
 
@@ -113,16 +113,16 @@ Every page follows the same outline, so distributions can be compared side by si
 Distributions that meet the four core criteria: Slackware, Debian, Fedora, Arch Linux, openSUSE, Gentoo, Alpine Linux, NixOS.
 
 ### Enterprise Branches
-Commercial, stabilized products derived from community upstreams: Red Hat Enterprise Linux, SUSE Linux Enterprise.
+Commercial, stabilized products built from community upstreams: Red Hat Enterprise Linux, SUSE Linux Enterprise.
 
 ### Major Hard Forks
-Derivatives that established independent infrastructure, governance, and a massive downstream tree: Ubuntu.
+Derivatives that established their own infrastructure, governance, and massive downstream tree: Ubuntu.
 
 ### Honorable Mentions
 Projects that are not traditional general-purpose distributions but made exceptional contributions to the ecosystem: Linux From Scratch.
 
 ## Near Misses
-Distributions that came close but did not make the final cut.
+Distributions that came close but did not make the cut, and why.
 
 <div class="distro-grid near-miss">
   <div class="distro-card">
@@ -149,4 +149,4 @@ Distributions that came close but did not make the final cut.
 
 ## References
 
-- For a visual map of Linux distribution relationships and timelines, see the excellent [Linux Timeline project](https://github.com/FabioLolix/LinuxTimeline) by FabioLolix.
+- FabioLolix's excellent [Linux Timeline project](https://github.com/FabioLolix/LinuxTimeline) maps the relationships and timelines of Linux distributions.

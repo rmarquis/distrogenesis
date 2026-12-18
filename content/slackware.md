@@ -1,6 +1,6 @@
 +++
 title = "Slackware"
-description = "The oldest continuously maintained Linux distribution, embodying pure Unix philosophy through radical simplicity and unwavering stability."
+description = "The oldest Linux distribution still maintained, true to Unix philosophy in its simplicity and stability."
 [extra]
 logo = "slackware.svg"
 logo_alt = "Slackware logo"
@@ -13,7 +13,7 @@ lineage = "Softlanding Linux System → Slackware → SUSE (originally), Salix"
 
 ## Overview
 
-Slackware is the oldest Linux distribution still maintained, released by Patrick Volkerding in 1993. It keeps the system close to traditional Unix: plain-text configuration, BSD-style init scripts, and packages that are simple tarballs with no automatic dependency resolution. Users are expected to know what they install. In return, Slackware changes very little from one release to the next.
+Slackware, which Patrick Volkerding first released in 1993, is the oldest Linux distribution still maintained. It stays close to traditional Unix: plain-text configuration, BSD-style init scripts, and packages that are simple tarballs, with no automatic dependency resolution. Slackware expects users to know what they install. In return, it changes very little from one release to the next.
 
 ## Development model
 
@@ -21,19 +21,19 @@ Slackware is the oldest Linux distribution still maintained, released by Patrick
 {{ <model m={model} /> }}
 {{ <model_legend /> }}
 
-Development happens in **-current**, a public tree that Volkerding updates continuously and documents in a single changelog. There is no schedule: when -current feels finished, it is released. The gap between Slackware 14.2 (2016) and 15.0 (2022) was almost six years. Released versions then receive security updates for many years, and several old releases are often still patched at the same time.
+Development happens in **-current**, a public tree that Volkerding updates continuously and documents in a single changelog. There is no schedule: when -current feels finished, it is released. Almost six years passed between Slackware 14.2 (2016) and 15.0 (2022). Each release then receives security updates for many years, so several old releases are often patched at the same time.
 
 ## Governance
 
-Patrick Volkerding is the project's benevolent dictator for life and makes every final decision, helped by a small team of trusted contributors. The project is funded by donations and media sales rather than a company.
+Patrick Volkerding is the project's benevolent dictator for life and makes every final decision, with help from a small team of trusted contributors. Donations and media sales, rather than a company, fund the project.
 
 ## Quality assurance
 
-There is no formal test infrastructure. Quality comes from conservative choices, a small package set, and the community of users who run -current and report problems.
+Slackware has no formal test infrastructure. Its quality comes from conservative choices, a small package set, and the users who run -current and report problems.
 
 ## History
 
-Volkerding began Slackware to fix bugs in the Softlanding Linux System, then one of the first Linux distributions, and released his version publicly in July 1993.
+Volkerding began Slackware to fix bugs in the Softlanding Linux System, one of the first Linux distributions, and released his version publicly in July 1993.
 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">1993</span> Slackware 1.0 released.</div>
@@ -46,9 +46,9 @@ Volkerding began Slackware to fix bugs in the Softlanding Linux System, then one
 
 ## Compared with
 
-- **Debian:** both release "when ready", but Debian has a release team and rules; Slackware has one person's judgment.
-- **Arch:** both value simplicity, but Arch ships updates daily; Slackware freezes for years.
-- **Gentoo:** both expect users to understand their system; Gentoo automates dependencies, Slackware leaves them to you.
+- **Debian:** both release "when it's ready", but Debian relies on a release team and rules, Slackware on one person's judgment.
+- **Arch:** both value simplicity, but Arch ships updates daily, while Slackware freezes for years.
+- **Gentoo:** both expect users to understand their system, but Gentoo resolves dependencies automatically, while Slackware leaves them to you.
 
 ## Personality
 

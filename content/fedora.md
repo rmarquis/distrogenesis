@@ -1,6 +1,6 @@
 +++
 title = "Fedora"
-description = "Fedora is the community-driven upstream innovation platform where new open source technologies are developed, tested, and refined."
+description = "The community distribution, upstream of RHEL, where new open source technologies are developed, tested, and refined."
 [extra]
 logo = "fedora.svg"
 logo_alt = "Fedora logo"
@@ -13,7 +13,7 @@ lineage = "Red Hat Linux → upstream of CentOS Stream and RHEL"
 
 ## Overview
 
-Fedora is the community distribution sponsored by Red Hat, and the place where new Linux technologies reach users first: systemd, Wayland by default, PipeWire, Btrfs by default on desktops. It is free software only, tracks upstream closely, and ships several editions (Workstation, Server, CoreOS, Atomic desktops) from the same package base. Every few years, a Fedora release becomes the seed of the next RHEL.
+Fedora is the community distribution sponsored by Red Hat, and the place where new Linux technologies reach users first: systemd, Wayland by default, PipeWire, Btrfs by default on desktops. It ships only free software, tracks upstream closely, and builds several editions (Workstation, Server, CoreOS, Atomic desktops) from the same packages. Every few years, a Fedora release becomes the seed of the next RHEL.
 
 ## Development model
 
@@ -21,19 +21,19 @@ Fedora is the community distribution sponsored by Red Hat, and the place where n
 {{ <model m={model} focus="fedora" /> }}
 {{ <model_legend /> }}
 
-All development lands in **Rawhide**, a rolling branch that never stops. About two months before each release, Rawhide is branched; the branch goes through Beta and a final freeze, then ships as **Fedora N**. Each release receives updates until about a month after release N+2 ships, roughly 13 months. Significant changes need an approved Change Proposal with an owner and a deadline. Every three years or so, a Fedora release is forked into **CentOS Stream**, which becomes the next **RHEL**: Fedora is RHEL's upstream.
+All development lands in **Rawhide**, a rolling branch that never stops. About two months before each release, a new branch is cut from Rawhide; it goes through a Beta and a final freeze, then ships as **Fedora N**. Each release receives updates until about a month after release N+2 ships, or roughly 13 months. Significant changes need an approved Change Proposal with an owner and a deadline. Every three years or so, a Fedora release is forked into **CentOS Stream**, which becomes the next **RHEL**. That makes Fedora RHEL's upstream.
 
 ## Governance
 
-The Fedora Council sets direction and is led by the Fedora Project Leader, a Red Hat employee. FESCo, an elected engineering committee, approves technical changes. Most contributors are volunteers; Red Hat funds infrastructure and many core developers.
+The Fedora Council sets the direction, led by the Fedora Project Leader, a Red Hat employee. FESCo, an elected engineering committee, approves technical changes. Most contributors are volunteers; Red Hat funds the infrastructure and many core developers.
 
 ## Quality assurance
 
-Every update passes through Bodhi, where testers give it karma before it reaches users, and automated tests including openQA. Releases have written release criteria; a public go/no-go meeting decides whether a release ships or slips.
+Every update passes through Bodhi before it reaches users: testers vote on it by giving it "karma", and automated tests, including openQA, check it. Releases must meet written criteria, and a public go/no-go meeting decides whether each one ships or slips.
 
 ## History
 
-Fedora replaced the free Red Hat Linux in 2003, when Red Hat split its offering into a community distribution and the commercial RHEL.
+Fedora replaced the free Red Hat Linux in 2003, when Red Hat split its offering in two: a community distribution and the commercial RHEL.
 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">2003</span> Fedora Core 1 released.</div>
@@ -46,9 +46,9 @@ Fedora replaced the free Red Hat Linux in 2003, when Red Hat split its offering 
 
 ## Compared with
 
-- **RHEL:** the same code years later, frozen and supported for a decade.
-- **Ubuntu:** the same six-month rhythm, but Ubuntu adds two-yearly LTS releases; Fedora has none.
-- **Arch:** both ship new software early; Fedora batches it into versioned releases, Arch delivers it continuously.
+- **RHEL:** RHEL is Fedora code years later, frozen and supported for a decade.
+- **Ubuntu:** both release every six months, but Ubuntu adds an LTS release every two years; Fedora has none.
+- **Arch:** both ship new software early, but Fedora batches it into versioned releases, while Arch delivers it continuously.
 
 ## Personality
 
