@@ -31,12 +31,12 @@ links = [
 
 [[lanes]]
 id = "rawhide"
-label = "Fedora Rawhide"
+label = "Rawhide"
 group = "fedora"
 
 [[lanes]]
 id = "frel"
-label = "Fedora releases"
+label = "Fedora"
 kind = "track"
 group = "fedora"
 rows = 3
