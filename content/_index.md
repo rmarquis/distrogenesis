@@ -4,9 +4,9 @@ description = "A guide to the Linux distributions that shaped the ecosystem, and
 
 Welcome to **Distrogenesis**, a guide to the Linux distributions that shaped the open-source world. This site does not chase every derivative or flavor of the month. It focuses on the *foundational* distributions: the roots from which whole lineages, philosophies, and communities grew.
 
-Every page follows the same outline, so you can compare distributions point by point: the three questions below, then the project's **history** and a character who captures its **personality**. The [comparison page](compare/) sets all the development models side by side.
-
 {{ <schematic /> }}
+
+Every page answers these three questions in the same order, then covers the project's **history** and introduces a character who captures its **personality**. The [comparison page](compare/) sets all the development models side by side.
 
 ## What Makes a Foundational Distribution?
 
