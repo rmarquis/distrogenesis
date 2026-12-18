@@ -9,7 +9,7 @@ motto = "Good tools should feel natural."
 model = "Rolling (Tumbleweed) + point release (Leap)"
 cadence = "Daily snapshots; Leap minor yearly"
 support = "Tumbleweed: current only; Leap: ~2 years"
-lineage = "Slackware → SUSE → shares its codebase with SLE"
+lineage = "S.u.S.E. Linux (first based on Slackware) → openSUSE ↔ shares its codebase with SLE"
 +++
 
 ## Overview

@@ -2,15 +2,15 @@
 
 {% block content %}
 {%- set rows = [
-  {"file": "arch.md", "data": "arch"},
-  {"file": "gentoo.md", "data": "gentoo"},
+  {"file": "slackware.md", "data": "slackware"},
+  {"file": "debian.md", "data": "debian"},
+  {"file": "ubuntu.md", "data": "ubuntu"},
   {"file": "opensuse.md", "data": "opensuse-sle", "name": "openSUSE ↔ SUSE Linux Enterprise", "also": "suse.md"},
+  {"file": "fedora.md", "data": "fedora-rhel", "name": "Fedora → RHEL", "also": "rhel.md"},
+  {"file": "gentoo.md", "data": "gentoo"},
+  {"file": "arch.md", "data": "arch"},
   {"file": "nixos.md", "data": "nixos"},
   {"file": "alpine.md", "data": "alpine"},
-  {"file": "fedora.md", "data": "fedora-rhel", "name": "Fedora → RHEL", "also": "rhel.md"},
-  {"file": "ubuntu.md", "data": "ubuntu"},
-  {"file": "debian.md", "data": "debian"},
-  {"file": "slackware.md", "data": "slackware"},
   {"file": "linux-from-scratch.md", "data": "linux-from-scratch"},
 ] -%}
 <h1>{{ page.title }}</h1>
