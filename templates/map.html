@@ -17,6 +17,10 @@
 <h1>{{ page.title }}</h1>
 {{ page.content | safe }}
 
+<h2>Lineage</h2>
+{%- set lin = load_data(path="data/lineage.toml") -%}
+{{ <lineage d={lin} /> }}
+
 {#- ---------- Chart 1: release cadence x support length ---------- -#}
 {%- set L = 74 -%}
 {%- set PW = 560 -%}
