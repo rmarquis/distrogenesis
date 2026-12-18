@@ -19,7 +19,7 @@ links = [
 
 [[lanes]]
 id = "factory"
-label = "openSUSE Factory"
+label = "Factory"
 kind = "dev"
 group = "opensuse"
 
@@ -39,7 +39,7 @@ ticks = [ { from = 20, to = 72, every = 12 } ]
 
 [[lanes]]
 id = "leap"
-label = "openSUSE Leap"
+label = "Leap"
 kind = "track"
 group = "opensuse"
 rows = 2
