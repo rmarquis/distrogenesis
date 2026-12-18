@@ -2,8 +2,7 @@
 #
 # cadence: measured. x = months between releases (0 = rolling),
 #          y = years each release is supported (0 = current packages only / none).
-#          ext = extended support in years, drawn as a bar. Only Ubuntu LTS has one:
-#          Debian's (5 years) would run into Ubuntu's point and read as a single bar.
+#          Standard support only: extended or paid support is not drawn.
 #          approx = no fixed schedule: drawn hollow, position approximate.
 # compass: editorial. x = who decides (0 = one person or company, 10 = elected community),
 #          y = how much the user builds (0 = turnkey, 10 = everything from source).
@@ -100,7 +99,6 @@ name = "Ubuntu LTS"
 page = "ubuntu.md"
 x = 24
 y = 5
-ext = 12
 ldx = 8
 ldy = 4
 
