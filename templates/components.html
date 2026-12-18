@@ -215,13 +215,21 @@
 <polygon class="head" points="{{ XE }},{{ y - 3.5 }} {{ XE + 7 }},{{ y }} {{ XE }},{{ y + 3.5 }}"/>
 <text x="{{ (x1 + 12) if l.pre_from else (x0 + 12) }}" y="{{ y - 5 }}">{{ l.name }}</text>
 <circle class="plate" cx="{{ x0 }}" cy="{{ y }}" r="{{ S / 2 + 2 }}"/>
-<image href="{{ get_url(path = 'logos/' ~ l.logo) }}" x="{{ x0 - S / 2 }}" y="{{ y - S / 2 }}" width="{{ S }}" height="{{ S }}"/>
+<use class="brand-{{ l.logo | replace(from=".svg", to="") }}" href="{{ get_url(path = 'logos/' ~ l.logo) }}#logo" transform="translate({{ x0 - S / 2 }} {{ y - S / 2 }}) scale({{ S / 24 }})"/>
 </a>
 {%- endfor -%}
 </svg>
 <figcaption>{{ d.caption }}</figcaption>
 </figure>
 {% endcomponent lineage %}
+
+{#
+  Distribution logo, coloured by the .brand-* rules in main.scss so it follows
+  the light and dark palettes. Without a label it is decorative.
+#}
+{% component brand_logo(file, label = "") %}
+<svg class="brand brand-{{ file | replace(from=".svg", to="") }}" viewBox="0 0 24 24"{% if label %} role="img" aria-label="{{ label }}"{% else %} aria-hidden="true"{% endif %}><use href="{{ get_url(path = 'logos/' ~ file) }}#logo"/></svg>
+{% endcomponent brand_logo %}
 
 {#
   Site mark: a root branching into three lines. Same drawing as static/favicon.svg,

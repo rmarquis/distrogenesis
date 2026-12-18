@@ -4,7 +4,7 @@
 <h1>{{ page.title }}</h1>
 {% if page.extra.logo %}
 <div class="distro-header">
-  <div class="distro-header-logo"><img src="{{ get_url(path='logos/' ~ page.extra.logo) }}" alt="{{ page.extra.logo_alt }}"></div>
+  <div class="distro-header-logo">{{ <brand_logo file={page.extra.logo} label={page.extra.logo_alt} /> }}</div>
   <div>
     <div class="distro-header-phrase">“{{ page.extra.motto }}”</div>
     {% if page.extra.website %}<a class="distro-header-site" href="{{ page.extra.website }}" title="Official website">{{ page.extra.website | split(pat="/") | nth(n=2) }}</a>{% endif %}

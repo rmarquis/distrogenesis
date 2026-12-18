@@ -24,7 +24,7 @@
   {%- if path -%}
   {%- set p = get_page(path=path) -%}
   <tr>
-    <td><span class="cmp-name"><img class="cmp-logo" src="{{ get_url(path='logos/' ~ p.extra.logo) }}" alt=""><a href="{{ p.permalink }}">{{ p.title }}</a></span></td>
+    <td><span class="cmp-name">{{ <brand_logo file={p.extra.logo} /> }}<a href="{{ p.permalink }}">{{ p.title }}</a></span></td>
     <td>{{ p.extra.model }}</td>
     <td>{{ p.extra.cadence }}</td>
     <td>{{ p.extra.support }}</td>
@@ -47,7 +47,7 @@
     {%- for path in [r.file, r.also or ""] -%}
     {%- if path -%}
     {%- set lp = get_page(path=path) -%}
-    <img class="cmp-logo" src="{{ get_url(path='logos/' ~ lp.extra.logo) }}" alt="">
+    {{ <brand_logo file={lp.extra.logo} /> }}
     {%- endif -%}
     {%- endfor -%}
     <a href="{{ p.permalink }}">{{ r.name or p.title }}</a></h3>
