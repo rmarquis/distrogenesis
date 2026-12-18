@@ -778,6 +778,12 @@ figure.model {
     background: var(--fg);
 }
 
+.dark .distro-logo img,
+.dark .distro-header-logo img {
+    padding: 0.3rem;
+    background: var(--fg);
+}
+
 // On a phone, stack the logo above the name so the column stays narrow
 @media (max-width: 600px) {
     .cmp-table .cmp-name {
