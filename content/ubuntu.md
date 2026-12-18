@@ -4,6 +4,7 @@ description = "The distribution that opened Linux to mainstream users and built 
 [extra]
 logo = "ubuntu.svg"
 logo_alt = "Ubuntu logo"
+website = "https://www.ubuntu.com"
 motto = "Technology should serve everyone, not just the experts."
 model = "Time-based release, with LTS"
 cadence = "Every 6 months; LTS every 2 years"

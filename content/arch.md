@@ -4,6 +4,7 @@ description = "A lightweight, rolling-release Linux distribution that gives user
 [extra]
 logo = "arch.svg"
 logo_alt = "Arch Linux logo"
+website = "https://www.archlinux.org"
 motto = "Understand everything or understand nothing."
 model = "Rolling release"
 cadence = "Continuous; monthly install image"

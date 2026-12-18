@@ -4,6 +4,7 @@ description = "A minimalist, security-first Linux distribution that became the d
 [extra]
 logo = "alpine.svg"
 logo_alt = "Alpine Linux logo"
+website = "https://www.alpinelinux.org"
 motto = "Less surface area, fewer problems."
 model = "Point release, from rolling edge"
 cadence = "Every 6 months (May, November)"

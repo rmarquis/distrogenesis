@@ -4,6 +4,7 @@ description = "A book that teaches how a Linux system works by having you build 
 [extra]
 logo = "linux-from-scratch.svg"
 logo_alt = "Linux From Scratch logo"
+website = "https://www.linuxfromscratch.org"
 motto = "True understanding comes from building it yourself."
 model = "Versioned book, from a rolling development edition"
 cadence = "Twice a year (March, September)"

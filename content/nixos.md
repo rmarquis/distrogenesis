@@ -4,6 +4,7 @@ description = "The first truly reproducible and declarative Linux distribution, 
 [extra]
 logo = "nixos.svg"
 logo_alt = "NixOS logo"
+website = "https://www.nixos.org"
 motto = "Impurity is the root of all system administration evil."
 model = "Point release, from rolling unstable"
 cadence = "Every 6 months (YY.05, YY.11)"
