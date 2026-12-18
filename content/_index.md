@@ -34,43 +34,43 @@ Every page follows the same outline, so distributions can be compared side by si
   <a class="distro-card" href="slackware/">
     <div class="distro-logo"><img src="logos/slackware.svg" alt="Slackware logo"></div>
     <div class="distro-name">Slackware</div>
-    <div class="distro-tag">Oldest living; SUSE's origin</div>
+    <div class="distro-tag">The oldest survivor, curated by one person</div>
     <span class="distro-category">Independent Foundation</span>
   </a>
   <a class="distro-card" href="debian/">
     <div class="distro-logo"><img src="logos/debian.svg" alt="Debian logo"></div>
     <div class="distro-name">Debian</div>
-    <div class="distro-tag">Community-driven .deb and APT</div>
+    <div class="distro-tag">Volunteer-run; releases when it’s ready</div>
     <span class="distro-category">Independent Foundation</span>
   </a>
   <a class="distro-card" href="fedora/">
     <div class="distro-logo"><img src="logos/fedora.svg" alt="Fedora logo"></div>
     <div class="distro-name">Fedora</div>
-    <div class="distro-tag">Community upstream and innovation platform</div>
+    <div class="distro-tag">Fast-moving upstream of RHEL</div>
     <span class="distro-category">Independent Foundation</span>
   </a>
   <a class="distro-card" href="arch/">
     <div class="distro-logo"><img src="logos/arch.svg" alt="Arch Linux logo"></div>
     <div class="distro-name">Arch Linux</div>
-    <div class="distro-tag">Rolling-release DIY philosophy</div>
+    <div class="distro-tag">Simple, rolling, do-it-yourself</div>
     <span class="distro-category">Independent Foundation</span>
   </a>
   <a class="distro-card" href="opensuse/">
     <div class="distro-logo"><img src="logos/opensuse.svg" alt="openSUSE logo"></div>
     <div class="distro-name">openSUSE</div>
-    <div class="distro-tag">Community distribution and openQA</div>
+    <div class="distro-tag">Rolling Tumbleweed, stable Leap</div>
     <span class="distro-category">Independent Foundation</span>
   </a>
   <a class="distro-card" href="gentoo/">
     <div class="distro-logo"><img src="logos/gentoo.svg" alt="Gentoo logo"></div>
     <div class="distro-name">Gentoo</div>
-    <div class="distro-tag">Source-based optimization</div>
+    <div class="distro-tag">Compiled from source, tuned by hand</div>
     <span class="distro-category">Independent Foundation</span>
   </a>
   <a class="distro-card" href="alpine/">
     <div class="distro-logo"><img src="logos/alpine.svg" alt="Alpine Linux logo"></div>
     <div class="distro-name">Alpine Linux</div>
-    <div class="distro-tag">Security-oriented, container-native</div>
+    <div class="distro-tag">Tiny and secure; the container default</div>
     <span class="distro-category">Independent Foundation</span>
   </a>
   <a class="distro-card" href="nixos/">
@@ -82,25 +82,25 @@ Every page follows the same outline, so distributions can be compared side by si
   <a class="distro-card" href="rhel/">
     <div class="distro-logo"><img src="logos/redhat.svg" alt="Red Hat logo"></div>
     <div class="distro-name">Red Hat Enterprise Linux</div>
-    <div class="distro-tag">Enterprise product of the Fedora line</div>
+    <div class="distro-tag">Fedora, stabilized for ten years</div>
     <span class="distro-category">Enterprise Branch</span>
   </a>
   <a class="distro-card" href="suse/">
     <div class="distro-logo"><img src="logos/suse.svg" alt="SUSE logo"></div>
     <div class="distro-name">SUSE Linux Enterprise</div>
-    <div class="distro-tag">Enterprise product of the openSUSE line</div>
+    <div class="distro-tag">openSUSE’s base, certified and supported</div>
     <span class="distro-category">Enterprise Branch</span>
   </a>
   <a class="distro-card" href="ubuntu/">
     <div class="distro-logo"><img src="logos/ubuntu.svg" alt="Ubuntu logo"></div>
     <div class="distro-name">Ubuntu</div>
-    <div class="distro-tag">Debian origin; independent empire</div>
+    <div class="distro-tag">Debian, made friendly and on schedule</div>
     <span class="distro-category">Major Hard Fork</span>
   </a>
   <a class="distro-card" href="linux-from-scratch/">
     <div class="distro-logo"><img src="logos/linux-from-scratch.svg" alt="Linux From Scratch logo"></div>
     <div class="distro-name">Linux From Scratch</div>
-    <div class="distro-tag">Build Linux from source</div>
+    <div class="distro-tag">A book: build your own Linux</div>
     <span class="distro-category">Honorable Mention</span>
   </a>
 </div>
