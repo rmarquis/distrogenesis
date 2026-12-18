@@ -1,6 +1,6 @@
 +++
 title = "Alpine Linux"
-description = "A minimalist, security-first Linux distribution that became the de facto standard for container base images."
+description = "A minimalist, security-first Linux distribution that became the de facto standard base for container images."
 [extra]
 logo = "alpine.svg"
 logo_alt = "Alpine Linux logo"
@@ -13,7 +13,7 @@ lineage = "LEAF → Alpine → postmarketOS, most container images"
 
 ## Overview
 
-Alpine is a small, security-minded distribution built on musl libc and BusyBox instead of the usual glibc and GNU tools. A base container image is only a few megabytes, which made Alpine the default base for Docker images. It uses its own package manager, apk, and OpenRC instead of systemd. Natanael Copa started it in 2005 for routers and firewalls.
+Alpine is a small, security-minded distribution. It is built on musl libc and BusyBox instead of the usual glibc and GNU tools, manages packages with its own apk, and runs OpenRC instead of systemd. Natanael Copa started it in 2005 for routers and firewalls. Its base container image is only a few megabytes, which later made it the default base for Docker images.
 
 ## Development model
 
@@ -21,15 +21,15 @@ Alpine is a small, security-minded distribution built on musl libc and BusyBox i
 {{ <model m={model} /> }}
 {{ <model_legend /> }}
 
-All changes land in **edge**, a rolling branch built from the aports git repository. Every May and November a **stable branch** (3.21, 3.22…) is cut from edge and released. Stable branches only receive security and bug fixes, published as point releases. Packages in the main repository are supported for two years; packages in the community repository only until the next stable release.
+All changes land in **edge**, a rolling branch built from the aports git repository. Every May and November, a **stable branch** (3.21, 3.22…) is cut from edge and released. From then on it receives only security and bug fixes, published as point releases. Packages in the main repository are supported for two years; those in the community repository, only until the next stable release.
 
 ## Governance
 
-Since 2021 a Technical Steering Committee makes technical decisions and an Alpine Council handles organization and finances. Most work is done by volunteers, with infrastructure donated by sponsors.
+Since 2021, a Technical Steering Committee has made the technical decisions, while an Alpine Council handles organization and finances. Volunteers do most of the work, and sponsors donate the infrastructure.
 
 ## Quality assurance
 
-Every merge request to aports is built and tested in CI for all supported architectures. Packages are compiled with hardening flags, and the small default install keeps the attack surface low.
+CI builds and tests every merge request to aports on all supported architectures. Packages are compiled with hardening flags, and the small default install leaves less to attack.
 
 ## History
 
@@ -46,9 +46,9 @@ Alpine began as a fork of LEAF, a router distribution, and grew from embedded de
 
 ## Compared with
 
-- **Debian:** both cut stable releases from a rolling branch, but Alpine does it every six months, not every two years.
-- **Fedora:** the same six-month rhythm, but Alpine's main packages are supported twice as long.
-- **Arch:** Alpine's edge rolls like Arch, but most users run the stable branches.
+- **Debian:** both cut stable releases from a rolling branch, but Alpine does so every six months, Debian about every two years.
+- **Fedora:** both release every six months, but Alpine supports its main packages about twice as long.
+- **Arch:** Alpine's edge rolls as Arch does, but most Alpine users run the stable branches.
 
 ## Personality
 

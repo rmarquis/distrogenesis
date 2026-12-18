@@ -1,6 +1,6 @@
 +++
 title = "Linux From Scratch"
-description = "The ultimate educational journey into Linux system construction."
+description = "A book that teaches how a Linux system works by having you build one from source."
 [extra]
 logo = "linux-from-scratch.svg"
 logo_alt = "Linux From Scratch logo"
@@ -13,7 +13,7 @@ lineage = "Independent; sister books BLFS, ALFS"
 
 ## Overview
 
-Linux From Scratch is not a distribution but a book. It explains, step by step, how to compile a complete Linux system from source code, starting from a temporary toolchain and ending with a bootable system. There is no package manager and no installer: the reader types every command. Gerard Beekmans wrote the first version in 1999; it has taught generations of distribution builders how a Linux system fits together.
+Linux From Scratch is not a distribution but a book. It explains, step by step, how to compile a complete Linux system from source code, beginning with a temporary toolchain and ending with a system that boots. There is no package manager and no installer: the reader types every command. Gerard Beekmans wrote the first version in 1999, and the book has since taught generations of distribution builders how a Linux system fits together.
 
 ## Development model
 
@@ -21,19 +21,19 @@ Linux From Scratch is not a distribution but a book. It explains, step by step, 
 {{ <model m={model} /> }}
 {{ <model_legend /> }}
 
-The editors update the **development book** continuously as upstream projects release new versions; it is published in two variants, one with SysV init and one with systemd. Twice a year the book is frozen, built end to end, and released as a numbered version. The companion **Beyond LFS** book adds desktops, servers and applications. There are no updates to install: when you want newer software, you rebuild it yourself.
+The editors update the **development book** continuously as upstream projects release new versions. They publish it in two variants, one with SysV init and one with systemd. Twice a year, they freeze the book, build it end to end, and release it as a numbered version. A companion book, **Beyond LFS**, adds desktops, servers, and applications. There are no updates to install: when you want newer software, you rebuild it yourself.
 
 ## Governance
 
-A small group of editors maintains the books, led by Bruce Dubbs. Discussion and support happen on the project's mailing lists.
+A small group of editors, led by Bruce Dubbs, maintains the books. Discussion and support happen on the project's mailing lists.
 
 ## Quality assurance
 
-Before each release, the editors build the whole book from start to finish, largely automated with the ALFS tool jhalfs. Each package version is checked to compile and pass its own test suite.
+Before each release, the editors build the whole book from start to finish, largely automating the work with the ALFS tool jhalfs. They check that each package version compiles and passes its own test suite.
 
 ## History
 
-Gerard Beekmans built his own system by hand after finding existing distributions hard to understand, and wrote down the steps for others.
+Gerard Beekmans found existing distributions hard to understand, so he built his own system by hand and wrote down the steps for others.
 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">1999</span> Gerard Beekmans publishes the first LFS book.</div>
@@ -44,9 +44,9 @@ Gerard Beekmans built his own system by hand after finding existing distribution
 
 ## Compared with
 
-- **Gentoo:** both compile everything, but Gentoo automates it with Portage; LFS has you do it by hand.
-- **Arch:** Arch's minimal install teaches the system; LFS goes further and has you build the system itself.
-- **Slackware:** both are simple and traditional, but Slackware ships binaries and security updates.
+- **Gentoo:** both compile everything, but Gentoo automates the work with Portage, while LFS has you do it by hand.
+- **Arch:** Arch's minimal install teaches you the system; LFS goes further and has you build the system itself.
+- **Slackware:** both are simple and traditional, but Slackware gives you binaries and security updates.
 
 ## Personality
 

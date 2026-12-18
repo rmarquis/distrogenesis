@@ -5,7 +5,7 @@
 
 start = 1992
 end = 2027
-caption = "Where each distribution came from. Dashed lines are earlier names; vertical links are branches, forks or bases."
+caption = "Where each distribution came from. Dashed lines show earlier names; vertical links show branches, forks, or bases."
 
 [[lanes]]
 name = "Slackware"

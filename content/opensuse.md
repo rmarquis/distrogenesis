@@ -1,6 +1,6 @@
 +++
 title = "openSUSE"
-description = "The community Linux distribution built around openQA, rolling Tumbleweed releases, and the stable Leap series."
+description = "The community Linux distribution behind openQA, the rolling Tumbleweed, and the stable Leap series."
 [extra]
 logo = "opensuse.svg"
 logo_alt = "openSUSE logo"
@@ -13,7 +13,7 @@ lineage = "Slackware → SUSE → shares its codebase with SLE"
 
 ## Overview
 
-openSUSE is the community project sponsored by SUSE. It ships two distributions from one development pipeline: **Tumbleweed**, a tested rolling release, and **Leap**, a stable release that shares its core with SUSE Linux Enterprise. Its tools are used far beyond openSUSE: the Open Build Service builds packages for many distributions, and openQA tests Fedora and Debian as well.
+openSUSE is the community project sponsored by SUSE. From one development pipeline it ships two distributions: **Tumbleweed**, a tested rolling release, and **Leap**, a stable release that shares its core with SUSE Linux Enterprise. Its tools are used far beyond openSUSE: the Open Build Service builds packages for many distributions, and openQA also tests Fedora and Debian.
 
 ## Development model
 
@@ -21,19 +21,19 @@ openSUSE is the community project sponsored by SUSE. It ships two distributions 
 {{ <model m={model} focus="opensuse" /> }}
 {{ <model_legend /> }}
 
-All development goes into **Factory**. Changes are grouped in staging projects, built on the Open Build Service, and tested by openQA; only snapshots that pass are published as **Tumbleweed**, several times a week. Every few years SUSE takes a Factory snapshot as the base of a new **SUSE Linux Enterprise** major version. **Leap** is built from that same SLE base, using the identical binary packages, plus thousands of community packages on top. Leap 16 follows SLES 16, with a new minor release each year.
+All development goes into **Factory**. Changes are grouped in staging projects, built on the Open Build Service, and tested by openQA. Only the snapshots that pass are published as **Tumbleweed**, several times a week. Every few years, SUSE takes a Factory snapshot as the base of a new major version of **SUSE Linux Enterprise**. **Leap** is built on that same SLE base, with identical binary packages, and adds thousands of community packages on top. Leap 16 follows SLES 16, with a new minor release each year.
 
 ## Governance
 
-The openSUSE Board, elected by project members, handles community matters; its chair is appointed by SUSE. Technical decisions are made by package maintainers and the release managers for Tumbleweed and Leap.
+The openSUSE Board handles community matters; project members elect it, and SUSE appoints its chair. Package maintainers and the release managers for Tumbleweed and Leap make the technical decisions.
 
 ## Quality assurance
 
-openQA installs and exercises every Tumbleweed snapshot in virtual machines, clicking through screens like a user would; failing snapshots never ship. Btrfs snapshots let users roll back a bad update from the boot menu.
+openQA installs every Tumbleweed snapshot in virtual machines and clicks through its screens as a user would; snapshots that fail never ship. If a bad update does get through, Btrfs snapshots let users roll it back from the boot menu.
 
 ## History
 
-SUSE began in 1992 in Nuremberg, selling a German edition of Slackware before building its own distribution. The community project opened in 2005.
+SUSE began in Nuremberg in 1992 and sold a German edition of Slackware before building its own distribution. The community project opened in 2005.
 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">1994</span> First S.u.S.E. Linux release, based on Slackware.</div>
@@ -46,9 +46,9 @@ SUSE began in 1992 in Nuremberg, selling a German edition of Slackware before bu
 
 ## Compared with
 
-- **Fedora:** both are corporate-sponsored community projects, but Fedora is *upstream* of RHEL, while Leap *shares* SLE's binaries.
+- **Fedora:** both are community projects with a corporate sponsor, but Fedora is *upstream* of RHEL, while Leap *shares* SLE's binaries.
 - **Arch:** both roll, but Tumbleweed is gated by openQA, not by maintainers alone.
-- **Debian:** Leap is stable like Debian, but takes its base from an enterprise product instead of freezing its own.
+- **Debian:** both offer a stable release, but Leap takes its base from an enterprise product, while Debian freezes its own.
 
 ## Personality
 

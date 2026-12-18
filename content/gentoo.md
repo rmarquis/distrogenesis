@@ -1,6 +1,6 @@
 +++
 title = "Gentoo Linux"
-description = "A source-based rolling distribution built on Portage, emphasizing complete user control, performance optimization, and hands-on system understanding."
+description = "A source-based rolling distribution built on Portage, for users who want full control, tuned performance, and a hands-on understanding of their system."
 [extra]
 logo = "gentoo.svg"
 logo_alt = "Gentoo Linux logo"
@@ -13,7 +13,7 @@ lineage = "Enoch → Gentoo → ChromeOS (Portage), Calculate, Pentoo"
 
 ## Overview
 
-Gentoo is a rolling distribution where software is normally compiled on the user's own machine by the Portage package manager. USE flags let each user enable or disable optional features for every package, so two Gentoo systems can be built quite differently from the same tree. Daniel Robbins created it in 1999; ChromeOS builds with Portage to this day. Prebuilt binary packages have been offered since 2023 for those who prefer not to compile.
+Gentoo is a rolling distribution whose users normally compile software on their own machines with the Portage package manager. Through USE flags, they enable or disable optional features in every package, so two Gentoo systems built from the same tree can differ widely. Daniel Robbins created the project in 1999, and ChromeOS still builds with Portage today. Since 2023, Gentoo has also offered prebuilt binary packages for those who prefer not to compile.
 
 ## Development model
 
@@ -21,19 +21,19 @@ Gentoo is a rolling distribution where software is normally compiled on the user
 {{ <model m={model} /> }}
 {{ <model_legend /> }}
 
-Every package is described by an **ebuild**, a build recipe in the shared Gentoo git repository. A new version first enters as **testing** (keyworded <code>~amd64</code>, <code>~arm64</code>…). After about 30 days without serious bugs, the maintainer asks the architecture team to mark it **stable**. Most users run stable and opt into testing for individual packages. There are no releases: install media are just fresh snapshots of the tree, and system-wide changes come as new profiles, such as the 23.0 profiles.
+Every package is described by an **ebuild**, a build recipe in the shared Gentoo git repository. A new version first enters as **testing** (keyworded <code>~amd64</code>, <code>~arm64</code>…). After about 30 days without serious bugs, the maintainer asks the architecture team to mark it **stable**. Most users run stable and opt into testing for individual packages. Gentoo has no releases: install media are just fresh snapshots of the tree, and system-wide changes arrive as new profiles, such as the 23.0 profiles.
 
 ## Governance
 
-A seven-member Council, elected every year by developers, makes technical decisions. Legal and financial matters are moving from the Gentoo Foundation to Software in the Public Interest (SPI).
+A seven-member Council, elected by the developers every year, makes technical decisions. Legal and financial matters are moving from the Gentoo Foundation to Software in the Public Interest (SPI).
 
 ## Quality assurance
 
-A QA team enforces packaging policy, automated tools (pkgcheck, CI on pull requests) scan the tree, and arch testers build and test packages before they are marked stable.
+A QA team enforces packaging policy, and automated tools (pkgcheck, CI on pull requests) scan the tree. Before a package is marked stable, arch testers build and test it.
 
 ## History
 
-Daniel Robbins began the project as Enoch Linux in 1999, renamed it after the gentoo penguin, and released 1.0 in 2002.
+Daniel Robbins began the project in 1999 as Enoch Linux, renamed it after the gentoo penguin, and released version 1.0 in 2002.
 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">1999</span> Daniel Robbins starts Enoch Linux.</div>
@@ -46,9 +46,9 @@ Daniel Robbins began the project as Enoch Linux in 1999, renamed it after the ge
 
 ## Compared with
 
-- **Arch:** both rolling; Arch ships binaries to everyone at once, Gentoo stabilizes package by package.
-- **NixOS:** both build from source descriptions, but NixOS makes builds reproducible and caches them for everyone.
-- **Linux From Scratch:** both compile everything; Gentoo automates the work that LFS teaches by hand.
+- **Arch:** both roll, but Arch ships binaries to everyone at once, while Gentoo stabilizes package by package.
+- **NixOS:** both build from source recipes, but NixOS makes builds reproducible and caches the results for everyone.
+- **Linux From Scratch:** both compile everything, but Gentoo automates the work that LFS teaches you to do by hand.
 
 ## Personality
 

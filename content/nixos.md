@@ -1,6 +1,6 @@
 +++
 title = "NixOS"
-description = "The first truly reproducible and declarative Linux distribution, built on pure functional programming principles."
+description = "The first truly reproducible and declarative Linux distribution, built on the principles of purely functional programming."
 [extra]
 logo = "nixos.svg"
 logo_alt = "NixOS logo"
@@ -13,7 +13,7 @@ lineage = "Independent; Nix also runs on other distros and macOS"
 
 ## Overview
 
-NixOS is built on the Nix package manager, which Eelco Dolstra designed during his PhD research at Utrecht University. The whole system, from packages to services and users, is described in a single configuration file and built from it. Every package lives in its own directory named by a hash of all its inputs, so versions never overwrite each other and any change can be rolled back from the boot menu.
+NixOS is built on the Nix package manager, which Eelco Dolstra designed during his PhD research at Utrecht University. A single configuration file describes the whole system, from packages to services and users, and Nix builds the system from it. Every package lives in its own directory, named by a hash of all its inputs, so versions never overwrite each other and you can roll back any change from the boot menu.
 
 ## Development model
 
@@ -21,19 +21,19 @@ NixOS is built on the Nix package manager, which Eelco Dolstra designed during h
 {{ <model m={model} /> }}
 {{ <model_legend /> }}
 
-All packages and system modules live in one large git repository, **nixpkgs**, where contributors open pull requests. The Hydra build farm builds master continuously; the **nixos-unstable** channel only moves forward when its tests pass. Twice a year, in May and November, a **stable branch** is created. It receives security and bug fixes for about seven months, so there is a one-month overlap to upgrade. Changes that rebuild many packages go through a separate staging branch first.
+All packages and system modules live in one large git repository, **nixpkgs**, where contributors open pull requests. Changes that rebuild many packages go through a separate staging branch first. The Hydra build farm builds master continuously, and the **nixos-unstable** channel moves forward only when its tests pass. Twice a year, in May and November, a **stable branch** is created. It receives security and bug fixes for about seven months, which leaves users a month to upgrade once the next release is out.
 
 ## Governance
 
-Since 2024 the project is led by an elected Steering Committee, under a community constitution. The NixOS Foundation, a Dutch non-profit, handles funding and infrastructure. Larger changes go through a public RFC process.
+Since 2024, an elected Steering Committee has led the project under a community constitution. The NixOS Foundation, a Dutch non-profit, handles funding and infrastructure. Larger changes go through a public RFC process.
 
 ## Quality assurance
 
-Hydra runs NixOS integration tests in virtual machines; a channel cannot advance if they fail. Builds are isolated from the network and the rest of the system, which makes many of them bit-for-bit reproducible.
+Hydra runs NixOS integration tests in virtual machines, and a channel cannot advance if they fail. Builds are isolated from the network and the rest of the system, which makes many of them bit-for-bit reproducible.
 
 ## History
 
-Nix began as research into reliable software deployment; NixOS followed as a student project to apply the same ideas to a whole operating system.
+Nix began as research into reliable software deployment. NixOS followed as a student project that applied the same ideas to a whole operating system.
 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">2003</span> Eelco Dolstra starts the Nix project at Utrecht University.</div>
@@ -46,9 +46,9 @@ Nix began as research into reliable software deployment; NixOS followed as a stu
 
 ## Compared with
 
-- **Gentoo:** both build from recipes, but NixOS caches binaries and every build is isolated and repeatable.
-- **Arch:** nixos-unstable is as current as Arch, but each update is atomic and can be rolled back.
-- **Alpine:** the same six-month release rhythm, but NixOS supports each release for months rather than years.
+- **Gentoo:** both build from recipes, but NixOS caches the binaries and makes every build isolated and repeatable.
+- **Arch:** nixos-unstable is as current as Arch, but it applies each update atomically and lets you roll it back.
+- **Alpine:** both release every six months, but NixOS supports each release for months rather than years.
 
 ## Personality
 

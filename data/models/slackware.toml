@@ -1,5 +1,5 @@
 # Slackware: x in months over a 6-year window.
-caption = "One development tree, -current, and a release only when it is ready: almost six years separated 14.2 and 15.0."
+caption = "One development tree, -current, becomes a release only when it is ready: almost six years separated 14.2 and 15.0."
 
 links = [
   { from = "current", to = "rel", x1 = 68, to_row = 1, label = "\"ready\"" },

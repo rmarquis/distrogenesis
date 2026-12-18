@@ -1,5 +1,5 @@
 # Linux From Scratch: x in months over a 6-year window.
-caption = "The development book rolls; a numbered edition is released every March and September. The system you build from it is yours to maintain."
+caption = "The development book rolls, and a numbered edition is released every March and September. The system you build from it is yours to maintain."
 
 links = [
   { from = "dev", to = "book", x1 = 3, label = "release" },

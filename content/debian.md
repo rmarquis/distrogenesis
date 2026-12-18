@@ -1,6 +1,6 @@
 +++
 title = "Debian"
-description = "The gold standard of community-driven Linux development, built on democratic governance and free software principles since 1993."
+description = "The model of community-driven Linux development, built on democratic governance and free software principles since 1993."
 [extra]
 logo = "debian.svg"
 logo_alt = "Debian logo"
@@ -13,7 +13,7 @@ lineage = "Independent → Ubuntu, Raspberry Pi OS, Kali"
 
 ## Overview
 
-Debian is a volunteer-run distribution founded by Ian Murdock in 1993, bound by its Social Contract and the Debian Free Software Guidelines. It created the .deb format and APT, supports more hardware architectures than almost any other distribution, and is the base of a large share of the Linux world. Its stable release is conservative by design: it changes as little as possible once published.
+Debian is a volunteer-run distribution that Ian Murdock founded in 1993. Two documents bind it: its Social Contract and the Debian Free Software Guidelines. The project created the .deb format and APT, supports more hardware architectures than almost any other distribution, and underlies a large share of the Linux world. Its stable release is conservative by design: once published, it changes as little as possible.
 
 ## Development model
 
@@ -21,15 +21,15 @@ Debian is a volunteer-run distribution founded by Ian Murdock in 1993, bound by 
 {{ <model m={model} /> }}
 {{ <model_legend /> }}
 
-Developers upload to **unstable**, nicknamed sid, which never releases. A package migrates automatically to **testing** after a few days if it builds on every release architecture, passes its automated tests, and has no new release-critical bugs. Roughly every two years testing is frozen in stages, bugs are fixed, and it becomes the new **stable**. Stable then receives only security and serious fixes, bundled in point releases (13.1, 13.2…) every couple of months. Uncertain work goes to **experimental** first.
+Developers upload packages to **unstable**, nicknamed sid, which is never released; uncertain work goes to **experimental** first. After a few days, a package migrates automatically from unstable to **testing** if it builds on every release architecture, passes its automated tests, and has no new release-critical bugs. Roughly every two years, testing is frozen in stages while developers fix bugs, and it then becomes the new **stable**. From then on, stable receives only security updates and fixes for serious bugs, bundled into point releases (13.1, 13.2…) every couple of months.
 
 ## Governance
 
-A Constitution (1998) defines the rules. Members elect a Project Leader every year, a Technical Committee settles technical disputes, and any developer can propose a General Resolution that all members vote on.
+A Constitution, adopted in 1998, sets the rules. Members elect a Project Leader every year, a Technical Committee settles technical disputes, and any developer can propose a General Resolution for all members to vote on.
 
 ## Quality assurance
 
-The release team's rule is simple: no release-critical bugs in testing. Automated package tests (autopkgtest), install and upgrade checks (piuparts), and the reproducible-builds effort back it up.
+The release team's rule is simple: no release-critical bugs in testing. Automated package tests (autopkgtest), install and upgrade checks (piuparts), and the reproducible-builds effort support it.
 
 ## History
 
@@ -46,9 +46,9 @@ Ian Murdock announced Debian as a distribution to be built "openly, in the spiri
 
 ## Compared with
 
-- **Ubuntu:** imports from the same sid, but releases on a fixed six-month calendar instead of "when it's ready".
-- **Fedora:** releases every six months and supports each for about a year; Debian supports each release for years.
-- **Arch:** sid looks like a rolling release, but it is a development branch, not something Debian supports.
+- **Ubuntu:** Ubuntu imports its packages from sid, but releases on a fixed six-month calendar instead of "when it's ready".
+- **Fedora:** Fedora releases every six months and supports each release for about a year; Debian supports each release for years.
+- **Arch:** sid rolls as Arch does, but it is a development branch, not a release that Debian supports.
 
 ## Personality
 

@@ -10,7 +10,7 @@
 # Label placement: ldx/ldy offset in pixels from the point, anchor start|end|middle.
 
 [cadence]
-caption = "Fast-moving releases are supported briefly; long support needs slow releases. RHEL and SLE get both by building on a fast community upstream."
+caption = "Distributions that release often support each release briefly; long support needs slow releases. RHEL and SLE get both by building on a fast community upstream."
 
 [[cadence.points]]
 name = "Arch"
@@ -146,7 +146,7 @@ label = "shared codebase"
 at = 0.55
 
 [compass]
-caption = "Our reading, not a measurement: who has the final say, and how much of the system a user is expected to assemble."
+caption = "Our reading, not a measurement: who has the final say, and how much of the system users are expected to assemble."
 
 [[compass.points]]
 name = "Ubuntu"

@@ -1,5 +1,5 @@
 # Gentoo: x in months over a 6-year window.
-caption = "A rolling tree with two speeds: each new package version enters testing, then is marked stable about 30 days later, one package at a time."
+caption = "A rolling tree with two speeds: each new package version enters testing and, about 30 days later, is marked stable, one package at a time."
 
 links = [
   { from = "up", to = "testing", x1 = 3, x2 = 3.2 },

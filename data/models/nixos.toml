@@ -1,5 +1,5 @@
 # NixOS: x in months over a 6-year window.
-caption = "The unstable channel only advances when Hydra's tests pass. A stable branch is cut every May and November and supported for about seven months."
+caption = "The unstable channel advances only when Hydra's tests pass. Every May and November, a stable branch is cut and supported for about seven months."
 
 links = [
   { from = "master", to = "unstable", x1 = 1, x2 = 1.4, label = "Hydra tests" },
