@@ -1,7 +1,12 @@
 {% extends "base.html" %}
 
 {% block content %}
+<div class="home-head">
+{{ <logo_mark size={72} /> }}
+<div>
 <h1>{{ section.title or config.title }}</h1>
 <p class="subtitle">{{ config.description }}</p>
+</div>
+</div>
 {{ section.content | safe }}
 {% endblock %}
