@@ -19,7 +19,7 @@ Debian is a volunteer-run distribution that Ian Murdock founded in 1993. Two doc
 
 {% set model = load_data(path="data/models/debian.toml") %}
 {{ <model m={model} /> }}
-{{ <model_legend /> }}
+{{ <model_legend m={model} /> }}
 
 Developers upload packages to **unstable**, nicknamed sid, which is never released; uncertain work goes to **experimental** first. After a few days, a package migrates automatically from unstable to **testing** if it builds on every release architecture, passes its automated tests, and has no new release-critical bugs. Roughly every two years, testing is frozen in stages while developers fix bugs, and it then becomes the new **stable**. From then on, stable receives only security updates and fixes for serious bugs, bundled into point releases (13.1, 13.2…) every couple of months.
 

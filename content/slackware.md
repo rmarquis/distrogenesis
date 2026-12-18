@@ -19,7 +19,7 @@ Slackware, which Patrick Volkerding first released in 1993, is the oldest Linux 
 
 {% set model = load_data(path="data/models/slackware.toml") %}
 {{ <model m={model} /> }}
-{{ <model_legend /> }}
+{{ <model_legend m={model} /> }}
 
 Development happens in **-current**, a public tree that Volkerding updates continuously and documents in a single changelog. There is no schedule: when -current feels finished, it is released. Almost six years passed between Slackware 14.2 (2016) and 15.0 (2022). Each release then receives security updates for many years, so several old releases are often patched at the same time.
 

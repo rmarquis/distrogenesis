@@ -19,7 +19,7 @@ Linux From Scratch is not a distribution but a book. It explains, step by step, 
 
 {% set model = load_data(path="data/models/linux-from-scratch.toml") %}
 {{ <model m={model} /> }}
-{{ <model_legend /> }}
+{{ <model_legend m={model} /> }}
 
 The editors update the **development book** continuously as upstream projects release new versions. They publish it in two variants, one with SysV init and one with systemd. Twice a year, they freeze the book, build it end to end, and release it as a numbered version. A companion book, **Beyond LFS**, adds desktops, servers, and applications. There are no updates to install: when you want newer software, you rebuild it yourself.
 

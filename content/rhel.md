@@ -19,7 +19,7 @@ RHEL is Red Hat's commercial distribution, sold as a subscription that includes 
 
 {% set model = load_data(path="data/models/fedora-rhel.toml") %}
 {{ <model m={model} focus="rhel" /> }}
-{{ <model_legend /> }}
+{{ <model_legend m={model} /> }}
 
 Every three years or so, Red Hat forks a Fedora release into a new major version of **CentOS Stream**: RHEL 10 came from Fedora 40. CentOS Stream is a continuously updated preview of the next **RHEL** minor release, and it is where Red Hat engineers and outside contributors land their changes. Every six months, Red Hat cuts a new minor release (N.1, N.2…) from it. Each major version gets five years of full support and five of maintenance; Extended Update Support lets customers stay on one minor release longer.
 

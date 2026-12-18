@@ -19,7 +19,7 @@ openSUSE is the community project sponsored by SUSE. From one development pipeli
 
 {% set model = load_data(path="data/models/opensuse-sle.toml") %}
 {{ <model m={model} focus="opensuse" /> }}
-{{ <model_legend /> }}
+{{ <model_legend m={model} /> }}
 
 All development goes into **Factory**. Changes are grouped in staging projects, built on the Open Build Service, and tested by openQA. Only the snapshots that pass are published as **Tumbleweed**, several times a week. Every few years, SUSE takes a Factory snapshot as the base of a new major version of **SUSE Linux Enterprise**. **Leap** is built on that same SLE base, with identical binary packages, and adds thousands of community packages on top. Leap 16 follows SLES 16, with a new minor release each year.
 
