@@ -1,0 +1,136 @@
+{% extends "base.html" %}
+
+{#
+  Map page: two scatter charts drawn from data/map.toml.
+
+  Chart 1 (cadence) is measured: months between releases against years of
+  support. The support axis is logarithmic between its ticks (6 months to
+  16 years); values of 0 (current packages only, or none) sit in a band
+  below it.
+
+  Chart 2 (compass) is editorial: who decides against how much the user
+  builds, both on a 0-10 scale.
+#}
+
+{% block content %}
+{%- set d = load_data(path="data/map.toml") -%}
+<h1>{{ page.title }}</h1>
+{{ page.content | safe }}
+
+{#- ---------- Chart 1: release cadence x support length ---------- -#}
+{%- set L = 74 -%}
+{%- set PW = 560 -%}
+{%- set XM = 72 -%}
+{%- set TOP = 14 -%}
+{%- set SEG = 52 -%}
+{%- set T = [0.5, 1, 2, 4, 8, 16] -%}
+{%- set TL = ["6 mo", "1 yr", "2 yr", "4 yr", "8 yr", "16 yr"] -%}
+{%- set XL = ["rolling", "1 yr", "2 yr", "3 yr", "4 yr", "5 yr", "6 yr"] -%}
+{%- set YB = TOP + 5 * SEG + 34 -%}
+{%- set YA = YB + 22 -%}
+{%- set c = d.cadence -%}
+
+{#- Precompute every point's position so links can find them. -#}
+{%- set_global xs = [] -%}
+{%- set_global ys = [] -%}
+{%- set_global es = [] -%}
+{%- for p in c.points -%}
+{%- set_global xs = [...xs, L + p.x * PW / XM] -%}
+{%- for v in [p.y, p.ext or 0] -%}
+{%- set_global pos = -1 -%}
+{%- for i in range(start = 0, end = 5) -%}
+{%- if v >= T[i] -%}
+{%- set_global pos = i + ((v - T[i]) / (T[i + 1] - T[i]) if v < T[i + 1] else 1) -%}
+{%- endif -%}
+{%- endfor -%}
+{%- set py = YB if pos < 0 else TOP + (5 - pos) * SEG -%}
+{%- if loop.first -%}{%- set_global ys = [...ys, py] -%}{%- else -%}{%- set_global es = [...es, py if v > 0 else -1] -%}{%- endif -%}
+{%- endfor -%}
+{%- endfor -%}
+
+<h2>Release cadence and support</h2>
+<figure class="map">
+<svg viewBox="0 0 {{ L + PW + 24 }} {{ YA + 40 }}" role="img" aria-label="{{ c.caption }}">
+<g class="grid">
+{%- for i in range(start = 0, end = 6) -%}
+{%- set gy = TOP + (5 - i) * SEG -%}
+<line x1="{{ L }}" y1="{{ gy }}" x2="{{ L + PW }}" y2="{{ gy }}"/>
+<text class="tick" x="{{ L - 8 }}" y="{{ gy + 4 }}" text-anchor="end">{{ TL[i] }}</text>
+{%- endfor -%}
+<rect class="band" x="{{ L }}" y="{{ YB - 12 }}" width="{{ PW }}" height="24"/>
+<text class="tick" x="{{ L - 8 }}" y="{{ YB + 4 }}" text-anchor="end">none</text>
+{%- for m in range(start = 0, end = XM + 1, step_by = 12) -%}
+{%- set gx = L + m * PW / XM -%}
+<line x1="{{ gx }}" y1="{{ TOP }}" x2="{{ gx }}" y2="{{ YA }}"/>
+<text class="tick" x="{{ gx }}" y="{{ YA + 14 }}" text-anchor="middle">{{ XL[loop.index0] }}</text>
+{%- endfor -%}
+</g>
+<text class="axis-title" x="{{ L + PW / 2 }}" y="{{ YA + 34 }}" text-anchor="middle">Time between releases</text>
+<text class="axis-title" transform="translate(12 {{ TOP + 5 * SEG / 2 }}) rotate(-90)" text-anchor="middle">Support per release</text>
+
+{%- for k in c.links -%}
+{%- set_global a = -1 -%}
+{%- set_global b = -1 -%}
+{%- set f = k.at or 0.5 -%}
+{%- for p in c.points -%}
+{%- if p.name == k.from -%}{%- set_global a = loop.index0 -%}{%- endif -%}
+{%- if p.name == k.to -%}{%- set_global b = loop.index0 -%}{%- endif -%}
+{%- endfor -%}
+<g class="link">
+<line x1="{{ xs[a] }}" y1="{{ ys[a] }}" x2="{{ xs[b] }}" y2="{{ ys[b] }}"/>
+<text x="{{ xs[a] + (xs[b] - xs[a]) * f + 6 }}" y="{{ ys[a] + (ys[b] - ys[a]) * f + 4 }}">{{ k.label }}</text>
+</g>
+{%- endfor -%}
+
+{%- for p in c.points -%}
+{%- set i = loop.index0 -%}
+{%- set pg = get_page(path = p.page) -%}
+<a href="{{ pg.permalink }}" class="pt{{ ' approx' if p.approx else '' }}">
+<title>{{ p.name }}</title>
+{%- if es[i] >= 0 -%}
+<line class="ext" x1="{{ xs[i] }}" y1="{{ ys[i] }}" x2="{{ xs[i] }}" y2="{{ es[i] }}"/>
+<line class="ext" x1="{{ xs[i] - 4 }}" y1="{{ es[i] }}" x2="{{ xs[i] + 4 }}" y2="{{ es[i] }}"/>
+{%- endif -%}
+<circle cx="{{ xs[i] }}" cy="{{ ys[i] }}" r="4.5"/>
+<text x="{{ xs[i] + (p.ldx or 8) }}" y="{{ ys[i] + (p.ldy or 4) }}" text-anchor="{{ p.anchor or 'start' }}">{{ p.name }}</text>
+</a>
+{%- endfor -%}
+</svg>
+<figcaption>{{ c.caption }} Whiskers show extended or paid support. Hollow points have no fixed schedule, so their position is approximate.</figcaption>
+</figure>
+
+{#- ---------- Chart 2: who decides x how much you build ---------- -#}
+{%- set q = d.compass -%}
+{%- set CL = 40 -%}
+{%- set CT = 24 -%}
+{%- set CW = 560 -%}
+{%- set CH = 420 -%}
+{%- set S = 22 -%}
+
+<h2>Who decides, and how much you build</h2>
+<figure class="map compass">
+<svg viewBox="0 0 {{ CL + CW + 40 }} {{ CT + CH + 44 }}" role="img" aria-label="{{ q.caption }}">
+<g class="grid">
+<rect class="frame" x="{{ CL }}" y="{{ CT }}" width="{{ CW }}" height="{{ CH }}"/>
+<line class="mid" x1="{{ CL + CW / 2 }}" y1="{{ CT }}" x2="{{ CL + CW / 2 }}" y2="{{ CT + CH }}"/>
+<line class="mid" x1="{{ CL }}" y1="{{ CT + CH / 2 }}" x2="{{ CL + CW }}" y2="{{ CT + CH / 2 }}"/>
+</g>
+<text class="axis-title" x="{{ CL }}" y="{{ CT + CH + 20 }}">&#8592; One person or company decides</text>
+<text class="axis-title" x="{{ CL + CW }}" y="{{ CT + CH + 20 }}" text-anchor="end">The community decides &#8594;</text>
+<text class="axis-title" transform="translate({{ CL - 12 }} {{ CT + CH }}) rotate(-90)">Turnkey</text>
+<text class="axis-title" transform="translate({{ CL - 12 }} {{ CT }}) rotate(-90)" text-anchor="end">Build it yourself &#8594;</text>
+{%- for p in q.points -%}
+{%- set pg = get_page(path = p.page) -%}
+{%- set px = CL + p.x * CW / 10 -%}
+{%- set py = CT + (10 - p.y) * CH / 10 -%}
+<a href="{{ pg.permalink }}" class="pt logo">
+<title>{{ p.name }}</title>
+<circle class="plate" cx="{{ px }}" cy="{{ py }}" r="{{ S / 2 + 4 }}"/>
+<image href="{{ get_url(path = 'logos/' ~ p.logo) }}" x="{{ px - S / 2 }}" y="{{ py - S / 2 }}" width="{{ S }}" height="{{ S }}"/>
+<text x="{{ px }}" y="{{ py + S / 2 + 12 }}" text-anchor="middle">{{ p.name }}</text>
+</a>
+{%- endfor -%}
+</svg>
+<figcaption>{{ q.caption }}</figcaption>
+</figure>
+{% endblock %}
