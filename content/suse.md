@@ -60,6 +60,8 @@ SUSE started in Nuremberg in 1992 and sold its first enterprise server product i
 
 ### Ingrid Hoffmann
 
+<p class="trait">Trusts procedure: nothing ships untested, everything is certified.</p>
+
 A 45-year-old engineering director from Germany: composed, exact, and never in a hurry. She raises one finger when she makes a point, and the room goes quiet. Ingrid signs off on nothing she hasn't seen tested, and once she signs, it stays supported for longer than most companies last.
 
   </div>

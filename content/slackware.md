@@ -60,6 +60,8 @@ Volkerding began Slackware to fix bugs in the Softlanding Linux System, then one
 
 ### Walter "Steady" Thompson
 
+<p class="trait">Loyal to what works, protective of it, and patient with change.</p>
+
 A 52-year-old veteran systems administrator with weathered hands and a slow, thoughtful frown. He still runs the server he set up twenty years ago, and it has never failed him. Walter distrusts anything new until he understands it, and he would rather wait a year than ship something half done.
 
   </div>
