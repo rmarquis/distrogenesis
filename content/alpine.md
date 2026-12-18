@@ -60,8 +60,6 @@ Alpine began as a fork of LEAF, a router distribution, and grew from embedded de
 
 ### River "Compact" Singh
 
-<p class="mbti"><strong>ISTJ</strong> Disciplined, minimal and by the rules: one nod, then on to the next thing.</p>
-
 A 27-year-old security engineer who lives in a 180-square-foot tiny house in the mountains and climbs on weekends. She owns nothing she doesn't use, answers with a single nod, and checks every exit when she walks into a room. For River, everything you add is something else to defend.
 
   </div>
