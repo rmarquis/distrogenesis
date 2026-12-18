@@ -199,41 +199,61 @@
 {% endcomponent logo_mark %}
 
 {#
-  Home page schematic: what every distribution does, and the two ways it
-  delivers changes. Uses the same visual language as the model diagrams.
+  Home page schematic: what every distribution does, then the three questions
+  that set them apart. Plain HTML around small SVGs, so it stacks on a phone.
 #}
 {% component schematic() %}
-<figure class="map schematic">
-<svg viewBox="0 0 690 200" role="img" aria-label="Upstream projects feed a distribution, which delivers to users either as a rolling line or as point releases.">
-{%- set boxes = [
-  {"x": 0, "t": "Upstream projects", "s": "kernel, toolchains, desktops"},
-  {"x": 260, "t": "Distribution", "s": "packages, tests, releases"},
-  {"x": 520, "t": "Users", "s": "install and update"},
-] -%}
-{%- for b in boxes -%}
-<rect class="box{{ ' main' if loop.index0 == 1 else '' }}" x="{{ b.x + 1 }}" y="6" width="168" height="54" rx="3"/>
-<text class="box-title" x="{{ b.x + 85 }}" y="29" text-anchor="middle">{{ b.t }}</text>
-<text class="tick" x="{{ b.x + 85 }}" y="46" text-anchor="middle">{{ b.s }}</text>
-{%- endfor -%}
-<g class="flow">
-<line x1="172" y1="33" x2="250" y2="33"/><polygon points="250,29 258,33 250,37"/>
-<line x1="432" y1="33" x2="510" y2="33"/><polygon points="510,29 518,33 510,37"/>
-</g>
-<text class="axis-title" x="345" y="92" text-anchor="middle">Two ways to deliver changes</text>
-<g class="lane-r">
-<text class="box-title" x="0" y="124">Rolling</text>
-<path class="wave" d="M0,150 q8,-9 16,0{%- for i in range(start = 0, end = 19) -%} t16,0{%- endfor -%}"/>
-<polygon class="head" points="320,145 329,150 320,155"/>
-<text class="tick" x="0" y="190">One continuous flow: updates reach users as they are ready.</text>
-</g>
-<g class="lane-p">
-<text class="box-title" x="380" y="124">Point release</text>
-{%- for r in [[380, 520, 136], [470, 610, 149], [560, 690, 162]] -%}
-<rect class="rel" x="{{ r[0] }}" y="{{ r[2] }}" width="{{ r[1] - r[0] }}" height="8"/>
-{%- endfor -%}
-<text class="tick" x="380" y="190">Frozen versions, each supported for a set time.</text>
-</g>
+<figure class="schematic">
+<div class="pipeline">
+<div class="stage"><strong>Upstream projects</strong><span>kernel, toolchains, desktops</span></div>
+<div class="stage main"><strong>Distribution</strong><span>packages, tests, releases</span></div>
+<div class="stage"><strong>Users</strong><span>install and update</span></div>
+</div>
+<div class="panels">
+<div class="panel">
+<p class="panel-title">Development model</p>
+<p class="panel-question">How do changes reach users?</p>
+<svg viewBox="0 0 210 108" role="img" aria-label="Either as one continuous rolling flow, or as a series of overlapping point releases.">
+<path class="line" d="M1,18 q6,-9 12,0{%- for i in range(start = 0, end = 15) -%} t12,0{%- endfor -%}"/>
+<polygon class="ink" points="193,13 202,18 193,23"/>
+<text x="0" y="43">rolling</text>
+<rect class="rel" x="0" y="62" width="90" height="7"/>
+<rect class="rel" x="60" y="72" width="90" height="7"/>
+<rect class="rel" x="120" y="82" width="90" height="7"/>
+<text x="0" y="104">point release</text>
 </svg>
-<figcaption>Every distribution sits between upstream projects and its users. What sets them apart is how changes flow: continuously, or in frozen releases.</figcaption>
+</div>
+<div class="panel">
+<p class="panel-title">Governance</p>
+<p class="panel-question">Who decides?</p>
+<svg viewBox="0 0 210 108" role="img" aria-label="One person, a company, or an elected community.">
+<g class="ink"><circle cx="30" cy="34" r="8"/><path d="M15,66 v-6 a15,15 0 0 1 30,0 v6 z"/></g>
+<path class="ink" fill-rule="evenodd" d="M88,22 h30 v44 h-30 z M94,29 v6 h6 v-6 z M106,29 v6 h6 v-6 z M94,41 v6 h6 v-6 z M106,41 v6 h6 v-6 z M99,54 v12 h8 v-12 z"/>
+{%- for p in [[162, 42], [194, 42], [178, 34]] -%}
+<g class="ink member"><circle cx="{{ p[0] }}" cy="{{ p[1] }}" r="6"/><path d="M{{ p[0] - 11 }},66 v{{ p[1] - 48 }} a11,11 0 0 1 22,0 v{{ 48 - p[1] }} z"/></g>
+{%- endfor -%}
+<text x="30" y="88" text-anchor="middle">one person</text>
+<text x="103" y="88" text-anchor="middle">a company</text>
+<text x="178" y="88" text-anchor="middle">a community</text>
+</svg>
+</div>
+<div class="panel">
+<p class="panel-title">Quality assurance</p>
+<p class="panel-question">When is it tested?</p>
+<svg viewBox="0 0 210 108" role="img" aria-label="At a gate that checks each update, during a freeze before a release, or both.">
+<line class="line" x1="0" y1="18" x2="194" y2="18"/>
+<polygon class="ink" points="193,13 202,18 193,23"/>
+{%- for x in [20, 50, 140, 170] -%}<circle class="update" cx="{{ x }}" cy="18" r="4"/>{%- endfor -%}
+<rect class="gate" x="84" y="7" width="22" height="22"/>
+<path class="check" d="M89,18 l4,5 l8,-10"/>
+<text x="0" y="43">gate: each update</text>
+<line class="line" x1="0" y1="75" x2="60" y2="75"/>
+<rect class="freeze" x="60" y="68" width="60" height="14"/>
+<rect class="rel" x="120" y="68" width="90" height="14"/>
+<text x="0" y="104">freeze: the whole release</text>
+</svg>
+</div>
+</div>
+<figcaption>Every distribution stands between upstream projects and its users. Its answers to these three questions set it apart. Many projects test both ways: a gate for each update, then a freeze before a release.</figcaption>
 </figure>
 {% endcomponent schematic %}
