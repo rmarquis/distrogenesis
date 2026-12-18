@@ -133,3 +133,55 @@
 <span><i class="lg-link"></i>Branch, fork or import</span>
 </div>
 {% endcomponent model_legend %}
+
+{#
+  Lineage strip (home page): one lane per distribution on a shared time axis,
+  with branches from parent lanes. Data: data/lineage.toml.
+#}
+{% component lineage(d) %}
+{%- set L = 14 -%}
+{%- set PX = 19 -%}
+{%- set ROW = 26 -%}
+{%- set TOP = 8 -%}
+{%- set S = 16 -%}
+{%- set XE = L + (d.end - d.start) * PX -%}
+{%- set AX = TOP + (d.lanes | length) * ROW + 4 -%}
+<figure class="map lineage">
+<svg viewBox="0 0 {{ XE + 16 }} {{ AX + 22 }}" role="img" aria-label="{{ d.caption }}">
+<g class="grid">
+{%- for y in range(start = 1995, end = d.end, step_by = 5) -%}
+{%- set gx = L + (y - d.start) * PX -%}
+<line x1="{{ gx }}" y1="{{ TOP }}" x2="{{ gx }}" y2="{{ AX }}"/>
+<text class="tick" x="{{ gx }}" y="{{ AX + 14 }}" text-anchor="middle">{{ y }}</text>
+{%- endfor -%}
+</g>
+{#- Branches first, so lanes and logos sit on top. -#}
+{%- for l in d.lanes -%}
+{%- if l.parent -%}
+{%- set_global pi = -1 -%}
+{%- for p in d.lanes -%}{%- if p.name == l.parent -%}{%- set_global pi = loop.index0 -%}{%- endif -%}{%- endfor -%}
+{%- set bx = L + ((l.pre_from or l.from) - d.start) * PX -%}
+<line class="branch" x1="{{ bx }}" y1="{{ TOP + pi * ROW + ROW - 6 }}" x2="{{ bx }}" y2="{{ TOP + loop.index0 * ROW + ROW - 6 }}"/>
+{%- endif -%}
+{%- endfor -%}
+{%- for l in d.lanes -%}
+{%- set y = TOP + loop.index0 * ROW + ROW - 6 -%}
+{%- set x0 = L + ((l.pre_from or l.from) - d.start) * PX -%}
+{%- set x1 = L + (l.from - d.start) * PX -%}
+<a href="{{ get_url(path = l.slug ~ '/') }}" class="pt">
+<title>{{ l.name }}</title>
+{%- if l.pre_from -%}
+<line class="pre" x1="{{ x0 }}" y1="{{ y }}" x2="{{ x1 }}" y2="{{ y }}"/>
+<text class="pre-label" x="{{ x0 + 12 }}" y="{{ y - 5 }}">{{ l.pre_label }}</text>
+{%- endif -%}
+<line class="life" x1="{{ x1 }}" y1="{{ y }}" x2="{{ XE }}" y2="{{ y }}"/>
+<polygon class="head" points="{{ XE }},{{ y - 3.5 }} {{ XE + 7 }},{{ y }} {{ XE }},{{ y + 3.5 }}"/>
+<text x="{{ (x1 + 12) if l.pre_from else (x0 + 12) }}" y="{{ y - 5 }}">{{ l.name }}</text>
+<circle class="plate" cx="{{ x0 }}" cy="{{ y }}" r="{{ S / 2 + 2 }}"/>
+<image href="{{ get_url(path = 'logos/' ~ l.logo) }}" x="{{ x0 - S / 2 }}" y="{{ y - S / 2 }}" width="{{ S }}" height="{{ S }}"/>
+</a>
+{%- endfor -%}
+</svg>
+<figcaption>{{ d.caption }}</figcaption>
+</figure>
+{% endcomponent lineage %}
