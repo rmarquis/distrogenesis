@@ -28,4 +28,4 @@ label = "[core-testing] / [extra-testing]"
 [[lanes]]
 id = "repo"
 label = "[core] / [extra]"
-strong = true
+wave = true

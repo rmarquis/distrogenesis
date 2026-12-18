@@ -3,12 +3,11 @@
 caption = "Factory feeds Tumbleweed continuously. A Factory snapshot becomes the SLE core, and Leap is built from the very same core binaries."
 
 links = [
-  { from = "factory", to = "tw", x1 = 2, x2 = 2.4 },
-  { from = "factory", to = "tw", x1 = 14, x2 = 14.4 },
-  { from = "factory", to = "tw", x1 = 26, x2 = 26.4, label = "openQA gate" },
-  { from = "factory", to = "tw", x1 = 38, x2 = 38.4 },
-  { from = "factory", to = "tw", x1 = 50, x2 = 50.4 },
-  { from = "factory", to = "tw", x1 = 62, x2 = 62.4 },
+  { from = "factory", to = "tw", x1 = 2, x2 = 2.4, gate = true },
+  { from = "factory", to = "tw", x1 = 16, x2 = 16.4, gate = true },
+  { from = "factory", to = "tw", x1 = 30, x2 = 30.4, label = "openQA", gate = true },
+  { from = "factory", to = "tw", x1 = 44, x2 = 44.4, gate = true },
+  { from = "factory", to = "tw", x1 = 58, x2 = 58.4, gate = true },
   { from = "factory", to = "sle", x1 = 5, x2 = 8, label = "snapshot" },
   { from = "sle", to = "leap", x1 = 10, to_row = 0, label = "same binaries" },
   { from = "sle", to = "leap", x1 = 22, to_row = 1 },
@@ -27,7 +26,7 @@ group = "opensuse"
 [[lanes]]
 id = "tw"
 label = "Tumbleweed"
-strong = true
+wave = true
 group = "opensuse"
 
 [[lanes]]
