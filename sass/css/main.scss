@@ -56,9 +56,9 @@ body {
 
     .container {
         display: flex;
-        align-items: baseline;
+        align-items: center;
         justify-content: space-between;
-        padding-block: 1.1rem 0.7rem;
+        padding-block: 0.9rem;
     }
 }
 
@@ -946,4 +946,103 @@ figure.map.lineage {
 
 .dark figure.map.lineage .plate {
     fill: var(--fg);
+}
+
+// Site mark
+.logo-mark {
+    flex-shrink: 0;
+
+    rect {
+        fill: var(--accent);
+    }
+
+    path {
+        fill: none;
+        stroke: var(--bg);
+        stroke-width: 2.6;
+        stroke-linecap: round;
+    }
+
+    circle {
+        fill: var(--bg);
+    }
+}
+
+.site-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.home-head {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin-bottom: 1rem;
+
+    h1 {
+        margin: 0;
+    }
+
+    .subtitle {
+        margin: 0.25rem 0 0;
+    }
+}
+
+// Home page schematic
+figure.map.schematic {
+    .box {
+        fill: var(--card);
+        stroke: var(--rule-strong);
+    }
+
+    .box.main {
+        stroke: var(--accent);
+        stroke-width: 1.5;
+    }
+
+    .box-title {
+        font-size: 12px;
+        font-weight: 600;
+        fill: var(--fg);
+    }
+
+    .flow line {
+        stroke: var(--fg);
+        stroke-width: 1.5;
+    }
+
+    .flow polygon,
+    .head {
+        fill: var(--fg);
+    }
+
+    .roll {
+        stroke: var(--fg);
+        stroke-width: 2.5;
+    }
+
+    .upd {
+        stroke: var(--fg);
+        stroke-width: 1;
+    }
+
+    .dev {
+        stroke: var(--muted);
+        stroke-width: 1.5;
+        stroke-dasharray: 5 4;
+    }
+
+    .dev-head {
+        fill: var(--muted);
+    }
+
+    .branch {
+        stroke: var(--muted);
+        stroke-width: 1;
+    }
+
+    .rel {
+        fill: var(--accent);
+    }
 }

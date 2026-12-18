@@ -6,6 +6,8 @@ Welcome to **Distrogenesis**, a guide to the Linux distributions that have shape
 
 Every page follows the same outline, so distributions can be compared side by side: how changes reach users (the **development model**), who decides (**governance**), how releases are tested (**quality assurance**), a short **history**, and a character who captures the project's **personality**. The [comparison page](compare/) puts all the development models side by side.
 
+{{ <schematic /> }}
+
 ## What Makes a Foundational Distribution?
 
 <div class="alert">

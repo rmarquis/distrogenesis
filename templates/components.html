@@ -185,3 +185,64 @@
 <figcaption>{{ d.caption }}</figcaption>
 </figure>
 {% endcomponent lineage %}
+
+{#
+  Site mark: a root branching into three lines. Same drawing as static/favicon.svg,
+  but coloured by CSS so it follows the light and dark palettes.
+#}
+{% component logo_mark(size = 24) %}
+<svg class="logo-mark" viewBox="0 0 32 32" width="{{ size }}" height="{{ size }}" aria-hidden="true">
+<rect width="32" height="32" rx="6"/>
+<path d="M16 27V16M16 16L8 8M16 16L24 8M16 16V6"/>
+<circle cx="16" cy="27" r="2.6"/><circle cx="8" cy="8" r="2.6"/><circle cx="24" cy="8" r="2.6"/><circle cx="16" cy="6" r="2.6"/>
+</svg>
+{% endcomponent logo_mark %}
+
+{#
+  Home page schematic: what every distribution does, and the two ways it
+  delivers changes. Uses the same visual language as the model diagrams.
+#}
+{% component schematic() %}
+<figure class="map schematic">
+<svg viewBox="0 0 690 230" role="img" aria-label="Upstream projects feed a distribution, which delivers to users either as a rolling line or as point releases.">
+{%- set boxes = [
+  {"x": 0, "t": "Upstream projects", "s": "kernel, toolchains, desktops"},
+  {"x": 260, "t": "Distribution", "s": "packages, tests, releases"},
+  {"x": 520, "t": "Users", "s": "install and update"},
+] -%}
+{%- for b in boxes -%}
+<rect class="box{{ ' main' if loop.index0 == 1 else '' }}" x="{{ b.x + 1 }}" y="6" width="168" height="54" rx="3"/>
+<text class="box-title" x="{{ b.x + 85 }}" y="29" text-anchor="middle">{{ b.t }}</text>
+<text class="tick" x="{{ b.x + 85 }}" y="46" text-anchor="middle">{{ b.s }}</text>
+{%- endfor -%}
+<g class="flow">
+<line x1="172" y1="33" x2="250" y2="33"/><polygon points="250,29 258,33 250,37"/>
+<line x1="432" y1="33" x2="510" y2="33"/><polygon points="510,29 518,33 510,37"/>
+</g>
+<text class="axis-title" x="345" y="92" text-anchor="middle">Two ways to deliver changes</text>
+<g class="lane-r">
+<text class="box-title" x="0" y="124">Rolling</text>
+<text class="tick" x="0" y="139">Arch, Gentoo, Tumbleweed</text>
+<line class="roll" x1="170" y1="128" x2="680" y2="128"/>
+<polygon class="head" points="680,124 688,128 680,132"/>
+{%- for x in range(start = 190, end = 680, step_by = 34) -%}
+<line class="upd" x1="{{ x }}" y1="118" x2="{{ x }}" y2="128"/>
+{%- endfor -%}
+</g>
+<g class="lane-p">
+<text class="box-title" x="0" y="184">Point release</text>
+<text class="tick" x="0" y="199">Debian, Fedora, Ubuntu, RHEL</text>
+<line class="dev" x1="170" y1="168" x2="680" y2="168"/>
+<polygon class="dev-head" points="680,164 688,168 680,172"/>
+{%- set rels = [[180, 360, 0], [320, 500, 1], [460, 640, 0], [600, 680, 1]] -%}
+{%- for r in rels -%}
+<line class="branch" x1="{{ r[0] }}" y1="168" x2="{{ r[0] }}" y2="{{ 184 + r[2] * 16 }}"/>
+{%- endfor -%}
+{%- for r in rels -%}
+<rect class="rel" x="{{ r[0] }}" y="{{ 179 + r[2] * 16 }}" width="{{ r[1] - r[0] }}" height="10"/>
+{%- endfor -%}
+</g>
+</svg>
+<figcaption>Every distribution sits between upstream projects and its users. What differs is how changes flow: continuously along one rolling line, or in frozen releases, each supported for a set time. The diagram on every page uses this language.</figcaption>
+</figure>
+{% endcomponent schematic %}
