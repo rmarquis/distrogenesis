@@ -1140,3 +1140,19 @@ figure.schematic {
         }
     }
 }
+
+// Site header on a phone: title on its own row, links and theme toggle below
+@media (max-width: 480px) {
+    .site-header .container {
+        flex-wrap: wrap;
+        row-gap: 0.5rem;
+    }
+
+    .site-title {
+        flex: 0 0 100%;
+    }
+
+    .site-nav {
+        margin-left: 0;
+    }
+}
