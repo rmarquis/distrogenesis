@@ -119,6 +119,12 @@ Derivatives that established independent infrastructure, governance, and a massi
 ### Honorable Mentions
 Projects that are not traditional general-purpose distributions but made exceptional contributions to the ecosystem: Linux From Scratch.
 
+## Near Misses
+Distributions that came close but did not make the final cut.
+
+- **Void Linux**. Built from scratch, with its own package manager (`xbps`) and build system (`xbps-src`), and it has kept going for well over a decade, even after its founder left in 2018. It misses on **systemic influence**. Its signature choices, runit and musl, came from elsewhere and are not widely copied, and few distributions are built on it. Its rolling model is already represented here by Arch.
+- **Mageia**. A community fork of Mandriva, the successor to Mandrake, one of the most influential desktop distributions of the early 2000s. It misses the **hard fork exception**. That influence belongs to Mandrake rather than to Mageia, the lineage is split with OpenMandriva, and Mageia has no large downstream tree of its own. Its development model, a fixed release cut from the rolling Cauldron branch, closely follows Fedora's.
+
 ## References
 
 - For a visual map of Linux distribution relationships and timelines, see the excellent [Linux Timeline project](https://github.com/FabioLolix/LinuxTimeline) by FabioLolix.
