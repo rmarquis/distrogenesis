@@ -3,7 +3,7 @@ base_url = "https://rmarquis.github.io/distrogenesis"
 
 # Site metadata
 title = "Distrogenesis"
-description = "Lineages, methodologies, and release cycles of foundational Linux distributions"
+description = "Development models of foundational Linux distributions, compared"
 
 # Whether to automatically compile all Sass files in the sass directory
 compile_sass = true

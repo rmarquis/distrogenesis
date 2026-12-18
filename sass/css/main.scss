@@ -251,10 +251,17 @@ hr {
     padding-block: 1.25rem 2rem;
     color: var(--muted);
     font-size: 0.9rem;
-    font-style: italic;
 
     p {
         margin: 0;
+    }
+
+    a {
+        color: var(--muted);
+
+        &:hover {
+            color: var(--accent);
+        }
     }
 }
 
@@ -774,4 +781,12 @@ figure.model {
         letter-spacing: 0.12em;
         color: var(--accent);
     }
+}
+
+// Home page tagline
+.subtitle {
+    margin-top: -0.5rem;
+    color: var(--muted);
+    font-size: 1.15rem;
+    font-style: italic;
 }

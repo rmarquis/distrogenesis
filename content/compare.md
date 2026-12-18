@@ -1,6 +1,6 @@
 +++
 title = "Compare development models"
-description = "How twelve foundational Linux distributions get changes from developers to users, side by side."
+description = "How foundational Linux distributions get changes from developers to users, side by side."
 template = "compare.html"
 +++
 
