@@ -905,11 +905,6 @@ figure.map {
             fill: var(--accent);
         }
 
-        .ext {
-            stroke: var(--accent);
-            stroke-width: 1.5;
-        }
-
         &.approx circle {
             fill: var(--bg);
             stroke: var(--accent);

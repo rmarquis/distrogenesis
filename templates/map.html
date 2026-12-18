@@ -37,19 +37,15 @@
 {#- Precompute every point's position so links can find them. -#}
 {%- set_global xs = [] -%}
 {%- set_global ys = [] -%}
-{%- set_global es = [] -%}
 {%- for p in c.points -%}
 {%- set_global xs = [...xs, L + p.x * PW / XM] -%}
-{%- for v in [p.y, p.ext or 0] -%}
 {%- set_global pos = -1 -%}
 {%- for i in range(start = 0, end = 5) -%}
-{%- if v >= T[i] -%}
-{%- set_global pos = i + ((v - T[i]) / (T[i + 1] - T[i]) if v < T[i + 1] else 1) -%}
+{%- if p.y >= T[i] -%}
+{%- set_global pos = i + ((p.y - T[i]) / (T[i + 1] - T[i]) if p.y < T[i + 1] else 1) -%}
 {%- endif -%}
 {%- endfor -%}
-{%- set py = YB if pos < 0 else TOP + (5 - pos) * SEG -%}
-{%- if loop.first -%}{%- set_global ys = [...ys, py] -%}{%- else -%}{%- set_global es = [...es, py if v > 0 else -1] -%}{%- endif -%}
-{%- endfor -%}
+{%- set_global ys = [...ys, YB if pos < 0 else TOP + (5 - pos) * SEG] -%}
 {%- endfor -%}
 
 <h2>Release cadence and support</h2>
@@ -91,16 +87,12 @@
 {%- set pg = get_page(path = p.page) -%}
 <a href="{{ pg.permalink }}" class="pt{{ ' approx' if p.approx else '' }}">
 <title>{{ p.name }}</title>
-{%- if es[i] >= 0 -%}
-<line class="ext" x1="{{ xs[i] }}" y1="{{ ys[i] }}" x2="{{ xs[i] }}" y2="{{ es[i] }}"/>
-<line class="ext" x1="{{ xs[i] - 4 }}" y1="{{ es[i] }}" x2="{{ xs[i] + 4 }}" y2="{{ es[i] }}"/>
-{%- endif -%}
 <circle cx="{{ xs[i] }}" cy="{{ ys[i] }}" r="4.5"/>
 <text x="{{ xs[i] + (p.ldx or 8) }}" y="{{ ys[i] + (p.ldy or 4) }}" text-anchor="{{ p.anchor or 'start' }}">{{ p.name }}</text>
 </a>
 {%- endfor -%}
 </svg>
-<figcaption>{{ c.caption }} The bar above Ubuntu LTS shows its extended support, up to 12 years; extended support elsewhere is not drawn. Hollow points have no fixed schedule, so their position is approximate.</figcaption>
+<figcaption>{{ c.caption }} Points show standard support; extended or paid support is not drawn. Hollow points have no fixed schedule, so their position is approximate.</figcaption>
 </figure>
 
 {#- ---------- Chart 2: who decides x how much you build ---------- -#}
