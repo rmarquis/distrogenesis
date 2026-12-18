@@ -424,15 +424,17 @@ hr {
     border-top: 1px solid var(--rule);
 
     .timeline-item {
-        display: grid;
-        grid-template-columns: 4rem 1fr;
-        gap: 1rem;
+        // Not a grid: inline markup in the text would become separate grid cells.
+        position: relative;
+        padding-left: 5rem;
         padding-block: 0.45rem;
         border-bottom: 1px solid var(--rule);
         font-size: 0.98rem;
     }
 
     .timeline-year {
+        position: absolute;
+        left: 0;
         font-family: $mono;
         font-size: 0.85rem;
         color: var(--accent);
