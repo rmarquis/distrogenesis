@@ -805,3 +805,107 @@ figure.model {
         }
     }
 }
+
+// Map page charts
+figure.map {
+    margin: 1.25rem 0 2rem;
+    padding: 0.9rem 0 0.4rem;
+    border-block: 1px solid var(--rule);
+    overflow-x: auto;
+
+    svg {
+        display: block;
+        width: 100%;
+        min-width: 36rem;
+        height: auto;
+        font-family: $sans;
+    }
+
+    figcaption {
+        margin-top: 0.5rem;
+        font-size: 0.88rem;
+        font-style: italic;
+        color: var(--muted);
+    }
+
+    .grid line {
+        stroke: var(--rule);
+        stroke-width: 1;
+    }
+
+    .grid .mid {
+        stroke-dasharray: 4 4;
+    }
+
+    .frame {
+        fill: none;
+        stroke: var(--rule-strong);
+    }
+
+    .band {
+        fill: var(--card);
+    }
+
+    .tick {
+        font-size: 10px;
+        fill: var(--muted);
+    }
+
+    .axis-title {
+        font-size: 10px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        fill: var(--muted);
+    }
+
+    .link {
+        line {
+            stroke: var(--muted);
+            stroke-width: 1.2;
+            stroke-dasharray: 4 3;
+        }
+
+        text {
+            font-size: 10px;
+            font-style: italic;
+            fill: var(--muted);
+        }
+    }
+
+    .pt {
+        text-decoration: none;
+
+        text {
+            font-size: 11px;
+            fill: var(--fg);
+        }
+
+        circle {
+            fill: var(--accent);
+        }
+
+        .ext {
+            stroke: var(--accent);
+            stroke-width: 1.5;
+        }
+
+        &.approx circle {
+            fill: var(--bg);
+            stroke: var(--accent);
+            stroke-width: 1.5;
+        }
+
+        &:hover text {
+            fill: var(--accent);
+        }
+    }
+}
+
+// Logos on the compass chart: a light plate in dark mode keeps dark logos visible
+figure.map .plate {
+    fill: transparent;
+}
+
+.dark figure.map .plate {
+    fill: var(--fg);
+}
