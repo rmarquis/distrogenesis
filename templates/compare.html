@@ -24,7 +24,7 @@
   {%- if path -%}
   {%- set p = get_page(path=path) -%}
   <tr>
-    <td><a href="{{ p.permalink }}">{{ p.title }}</a></td>
+    <td><span class="cmp-name"><img class="cmp-logo" src="{{ get_url(path='logos/' ~ p.extra.logo) }}" alt=""><a href="{{ p.permalink }}">{{ p.title }}</a></span></td>
     <td>{{ p.extra.model }}</td>
     <td>{{ p.extra.cadence }}</td>
     <td>{{ p.extra.support }}</td>
@@ -43,7 +43,14 @@
 {%- set p = get_page(path=r.file) -%}
 {%- set mm = load_data(path="data/models/" ~ r.data ~ ".toml") -%}
 <section class="cmp-item">
-  <h3><a href="{{ p.permalink }}">{{ r.name or p.title }}</a></h3>
+  <h3 class="cmp-name">
+    {%- for path in [r.file, r.also or ""] -%}
+    {%- if path -%}
+    {%- set lp = get_page(path=path) -%}
+    <img class="cmp-logo" src="{{ get_url(path='logos/' ~ lp.extra.logo) }}" alt="">
+    {%- endif -%}
+    {%- endfor -%}
+    <a href="{{ p.permalink }}">{{ r.name or p.title }}</a></h3>
   <p class="cmp-sub">{{ mm.caption }}</p>
   {{ <model m={mm} compact={true} /> }}
 </section>
