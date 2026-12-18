@@ -122,8 +122,28 @@ Projects that are not traditional general-purpose distributions but made excepti
 ## Near Misses
 Distributions that came close but did not make the final cut.
 
-- **Void Linux**. Built from scratch, with its own package manager (`xbps`) and build system (`xbps-src`), and it has kept going for well over a decade, even after its founder left in 2018. It misses on **systemic influence**. Its signature choices, runit and musl, came from elsewhere and are not widely copied, and few distributions are built on it. Its rolling model is already represented here by Arch.
-- **Mageia**. A community fork of Mandriva, the successor to Mandrake, one of the most influential desktop distributions of the early 2000s. It misses the **hard fork exception**. That influence belongs to Mandrake rather than to Mageia, the lineage is split with OpenMandriva, and Mageia has no large downstream tree of its own. Its development model, a fixed release cut from the rolling Cauldron branch, closely follows Fedora's.
+<div class="distro-grid near-miss">
+  <div class="distro-card">
+    <div class="distro-name">Void Linux</div>
+    <div class="distro-tag">Independent, rolling, built from scratch</div>
+    <span class="distro-category">Little influence beyond itself</span>
+  </div>
+  <div class="distro-card">
+    <div class="distro-name">Mageia</div>
+    <div class="distro-tag">Mandrake’s heir, run by its community</div>
+    <span class="distro-category">Mandrake’s influence, not its own</span>
+  </div>
+  <div class="distro-card">
+    <div class="distro-name">CRUX</div>
+    <div class="distro-tag">Minimal ports tree; Arch’s ancestor</div>
+    <span class="distro-category">Its legacy lives on through Arch</span>
+  </div>
+  <div class="distro-card">
+    <div class="distro-name">Guix System</div>
+    <div class="distro-tag">Nix’s idea, all free software, in Scheme</div>
+    <span class="distro-category">Paradigm already covered by NixOS</span>
+  </div>
+</div>
 
 ## References
 
