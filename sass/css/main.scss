@@ -288,12 +288,6 @@ hr {
     width: 2.5rem;
     height: 2.5rem;
     margin-bottom: 0.4rem;
-
-    img {
-        width: 100%;
-        height: 100%;
-        object-fit: contain;
-    }
 }
 
 .distro-name {
@@ -331,6 +325,40 @@ hr {
     }
 }
 
+// Distribution logos: one shape per file in static/logos, coloured here.
+// Brand colours, adjusted where needed for 3:1 contrast with the page background.
+.brand {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+// name: (light theme, dark theme)
+$brands: (
+    "alpine": (#0d597f, #3d9bc7),
+    "arch": (#1585c0, #1793d1),
+    "debian": (#a81d33, #e0506a),
+    "fedora": (#294172, #6b93d6),
+    "gentoo": (#54487a, #9a8ccb),
+    "linux-from-scratch": (#a87b00, #fcc624),
+    "nixos": (#5277c3, #6f93dc),
+    "opensuse": (#55901a, #73ba25),
+    "redhat": (#cc0000, #f04a4a),
+    "slackware": (#1c5ba8, #5a94dc),
+    "suse": (#0c322c, #30ba78),
+    "ubuntu": (#e95420, #e95420),
+);
+
+@each $name, $colors in $brands {
+    .brand-#{$name} {
+        fill: nth($colors, 1);
+    }
+
+    .dark .brand-#{$name} {
+        fill: nth($colors, 2);
+    }
+}
+
 // Distro page header
 
 .distro-header {
@@ -344,12 +372,6 @@ hr {
     width: 4rem;
     height: 4rem;
     flex-shrink: 0;
-
-    img {
-        width: 100%;
-        height: 100%;
-        object-fit: contain;
-    }
 }
 
 .distro-header-phrase {
@@ -765,23 +787,10 @@ figure.model {
     gap: 0.6rem;
 }
 
-.cmp-logo {
+.cmp-name .brand {
     width: 1.5rem;
     height: 1.5rem;
     flex-shrink: 0;
-    object-fit: contain;
-}
-
-// A light plate in dark mode keeps dark logos visible, as on the map
-.dark .cmp-logo {
-    padding: 0.15rem;
-    background: var(--fg);
-}
-
-.dark .distro-logo img,
-.dark .distro-header-logo img {
-    padding: 0.3rem;
-    background: var(--fg);
 }
 
 // On a phone, stack the logo above the name so the column stays narrow
@@ -790,8 +799,7 @@ figure.model {
         display: block;
     }
 
-    .cmp-table .cmp-logo {
-        display: block;
+    .cmp-table .brand {
         margin-bottom: 0.2rem;
     }
 }
@@ -942,13 +950,9 @@ figure.map {
     }
 }
 
-// Logos on the compass chart: a light plate in dark mode keeps dark logos visible
-figure.map .plate {
+// Invisible disc that widens the click area around each compass logo
+figure.map .pt .plate {
     fill: transparent;
-}
-
-.dark figure.map .plate {
-    fill: var(--fg);
 }
 
 // Lineage strip on the home page
@@ -981,10 +985,6 @@ figure.map.lineage {
     .plate {
         fill: var(--bg);
     }
-}
-
-.dark figure.map.lineage .plate {
-    fill: var(--fg);
 }
 
 // Site mark
