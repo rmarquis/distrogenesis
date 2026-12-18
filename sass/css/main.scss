@@ -990,65 +990,153 @@ figure.map.lineage {
 }
 
 // Home page schematic
-figure.map.schematic {
-    .box {
-        fill: var(--card);
-        stroke: var(--rule-strong);
+figure.schematic {
+    margin: 1.25rem 0 2rem;
+    padding: 1.1rem 0 0.6rem;
+    border-block: 1px solid var(--rule);
+    font-family: $sans;
+
+    .pipeline {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.5rem;
     }
 
-    .box.main {
-        stroke: var(--accent);
-        stroke-width: 1.5;
+    .stage {
+        position: relative;
+        padding: 0.5rem;
+        text-align: center;
+        line-height: 1.35;
+        background: var(--card);
+        border: 1px solid var(--rule-strong);
+
+        &.main {
+            border-color: var(--accent);
+        }
+
+        strong,
+        span {
+            display: block;
+        }
+
+        strong {
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        span {
+            font-size: 0.72rem;
+            color: var(--muted);
+        }
+
+        + .stage::before {
+            content: "→";
+            position: absolute;
+            right: 100%;
+            top: 50%;
+            width: 2.5rem;
+            transform: translateY(-50%);
+        }
     }
 
-    .box-title {
-        font-size: 12px;
+    .panels {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.5rem;
+        margin-top: 1.5rem;
+    }
+
+    .panel-title,
+    .panel-question {
+        margin: 0;
+        line-height: 1.35;
+    }
+
+    .panel-title {
+        font-size: 0.85rem;
         font-weight: 600;
-        fill: var(--fg);
     }
 
-    .flow line {
-        stroke: var(--fg);
-        stroke-width: 1.5;
+    .panel-question {
+        margin-bottom: 0.6rem;
+        font-size: 0.78rem;
+        color: var(--muted);
     }
 
-    .flow polygon,
-    .head {
-        fill: var(--fg);
+    svg {
+        display: block;
+        width: 100%;
+        max-width: 17rem;
+        height: auto;
     }
 
-    .roll {
-        stroke: var(--fg);
-        stroke-width: 2.5;
-    }
-
-    .upd {
-        stroke: var(--fg);
-        stroke-width: 1;
-    }
-
-    .dev {
-        stroke: var(--muted);
-        stroke-width: 1.5;
-        stroke-dasharray: 5 4;
-    }
-
-    .dev-head {
+    text {
+        font-size: 11px;
         fill: var(--muted);
     }
 
-    .branch {
-        stroke: var(--muted);
-        stroke-width: 1;
+    .line {
+        fill: none;
+        stroke: var(--fg);
+        stroke-width: 2;
+    }
+
+    .ink {
+        fill: var(--fg);
+    }
+
+    .member {
+        stroke: var(--bg);
+        stroke-width: 1.5;
     }
 
     .rel {
         fill: var(--accent);
     }
-}
 
-figure.map.schematic .wave {
-    fill: none;
-    stroke: var(--fg);
-    stroke-width: 2.5;
+    .update {
+        fill: var(--fg);
+    }
+
+    .gate,
+    .freeze {
+        fill: var(--bg);
+        stroke: var(--accent);
+        stroke-width: 1.5;
+    }
+
+    .freeze {
+        stroke-dasharray: 3 2;
+    }
+
+    .check {
+        fill: none;
+        stroke: var(--accent);
+        stroke-width: 2;
+    }
+
+    figcaption {
+        margin-top: 0.75rem;
+        font-family: $serif;
+        font-size: 0.88rem;
+        font-style: italic;
+        color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+        .pipeline,
+        .panels {
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .stage + .stage::before {
+            content: "↓";
+            right: 0;
+            top: auto;
+            bottom: 100%;
+            width: 100%;
+            transform: none;
+        }
+    }
 }
