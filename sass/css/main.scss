@@ -720,6 +720,9 @@ figure.model {
 .site-nav {
     margin-left: auto;
     margin-right: 1.5rem;
+    display: flex;
+    align-items: baseline;
+    gap: 1.25rem;
 
     a {
         font-family: $sans;
@@ -731,6 +734,12 @@ figure.model {
 
         &:hover {
             color: var(--accent);
+        }
+
+        svg {
+            width: 1rem;
+            height: 1rem;
+            vertical-align: -0.2em;
         }
     }
 }
