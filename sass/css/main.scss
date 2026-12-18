@@ -591,8 +591,8 @@ figure.model {
         fill: var(--fg);
     }
 
-    .strong .roll {
-        stroke-width: 4;
+    .wave {
+        fill: none;
     }
 
     .dev .roll {
@@ -627,8 +627,9 @@ figure.model {
 
     .bar.freeze {
         fill: var(--bg);
-        stroke: var(--fg);
+        stroke: var(--accent);
         stroke-width: 1;
+        stroke-dasharray: 3 2;
     }
 
     .bar-label {
@@ -665,6 +666,16 @@ figure.model {
 
         polygon {
             fill: var(--muted);
+        }
+
+        .gate {
+            fill: var(--bg);
+            stroke: var(--accent);
+        }
+
+        .check {
+            stroke: var(--accent);
+            stroke-width: 1.4;
         }
     }
 
@@ -711,6 +722,13 @@ figure.model {
         height: 0.55rem;
     }
 
+    .lg-wave,
+    .lg-gate {
+        fill: none;
+        stroke: var(--accent);
+    }
+
+    .lg-wave { stroke: var(--fg); stroke-width: 2; }
     .lg-roll { height: 0; border-top: 2px solid var(--fg); }
     .lg-dev { height: 0; border-top: 1.5px dashed var(--muted); }
     .lg-bar { background: var(--accent); }

@@ -2,12 +2,12 @@
 caption = "The unstable channel advances only when Hydra's tests pass. Every May and November, a stable branch is cut and supported for about seven months."
 
 links = [
-  { from = "master", to = "unstable", x1 = 1, x2 = 1.4, label = "Hydra tests" },
-  { from = "master", to = "unstable", x1 = 13, x2 = 13.4 },
-  { from = "master", to = "unstable", x1 = 25, x2 = 25.4 },
-  { from = "master", to = "unstable", x1 = 37, x2 = 37.4 },
-  { from = "master", to = "unstable", x1 = 49, x2 = 49.4 },
-  { from = "master", to = "unstable", x1 = 61, x2 = 61.4 },
+  { from = "master", to = "unstable", x1 = 1, x2 = 1.4, label = "Hydra tests", gate = true },
+  { from = "master", to = "unstable", x1 = 13, x2 = 13.4, gate = true },
+  { from = "master", to = "unstable", x1 = 25, x2 = 25.4, gate = true },
+  { from = "master", to = "unstable", x1 = 37, x2 = 37.4, gate = true },
+  { from = "master", to = "unstable", x1 = 49, x2 = 49.4, gate = true },
+  { from = "master", to = "unstable", x1 = 61, x2 = 61.4, gate = true },
   { from = "unstable", to = "stable", x1 = 5, to_row = 0, label = "branch" },
   { from = "unstable", to = "stable", x1 = 11, to_row = 1 },
   { from = "unstable", to = "stable", x1 = 17, to_row = 0 },
@@ -30,7 +30,7 @@ kind = "dev"
 [[lanes]]
 id = "unstable"
 label = "nixos-unstable"
-strong = true
+wave = true
 
 [[lanes]]
 id = "stable"

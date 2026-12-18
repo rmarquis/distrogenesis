@@ -34,4 +34,4 @@ label = "~arch (testing)"
 [[lanes]]
 id = "stable"
 label = "arch (stable)"
-strong = true
+wave = true

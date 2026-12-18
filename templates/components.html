@@ -5,6 +5,7 @@
   (x is in months, the window is 6 years), so diagrams can be compared:
 
     lane kind "rolling"  solid line: a branch that updates continuously
+    lane wave = true     wave: a rolling branch that users are meant to run
     lane kind "dev"      dashed line: development or external input
     lane kind "track"    no line: a row that only holds releases
     bar (default)        a supported release; its length is its support
@@ -13,6 +14,7 @@
     bar style "freeze"   a freeze on a rolling branch
     bar from == to       a single point release (diamond)
     link                 an arrow from one lane to another (branch, fork, import)
+    link gate = true     a checkbox: an automated check that blocks the change
 
   Data lives in data/models/<name>.toml. `focus` greys out every lane whose
   `group` differs, so two related pages can share one diagram.
@@ -39,12 +41,16 @@
 {%- set yc = top + ROW / 2 -%}
 {%- set kind = l.kind or "rolling" -%}
 {%- set dim = focus != "" and (l.group or "") != focus -%}
-<g class="lane {{ kind }}{{ ' strong' if l.strong else '' }}{{ ' dim' if dim else '' }}">
+<g class="lane {{ kind }}{{ ' dim' if dim else '' }}">
 <text class="lane-label" x="0" y="{{ yc + 4 }}">{{ l.label }}</text>
 {%- if kind != "track" -%}
 {%- set lx1 = X0 + (l.from or 0) * PX -%}
 {%- set lx2 = X0 + (l.to or W) * PX -%}
+{%- if l.wave -%}
+<path class="roll wave" d="M{{ lx1 }},{{ yc }} q{{ PX / 2 }},-6 {{ PX }},0{%- for i in range(start = (l.from or 0) + 1, end = l.to or W) -%} t{{ PX }},0{%- endfor -%}"/>
+{%- else -%}
 <line class="roll" x1="{{ lx1 }}" y1="{{ yc }}" x2="{{ lx2 }}" y2="{{ yc }}"/>
+{%- endif -%}
 {%- if (l.to or W) >= W -%}<polygon class="head" points="{{ lx2 }},{{ yc - 4 }} {{ lx2 + 8 }},{{ yc }} {{ lx2 }},{{ yc + 4 }}"/>{%- endif -%}
 {%- endif -%}
 {%- for b in l.bars or [] -%}
@@ -106,7 +112,12 @@
 <g class="link{{ ' dim' if dim1 and dim2 else '' }}">
 <path d="M{{ x1 }},{{ y1 }} L{{ x2 }},{{ y2 - 4 }}"/>
 <polygon points="{{ x2 - 3 }},{{ y2 - 5 }} {{ x2 + 3 }},{{ y2 - 5 }} {{ x2 }},{{ y2 }}"/>
-{%- if k.label -%}<text class="link-label" x="{{ X0 + k.lx * PX if k.lx else (x1 if x1 > x2 else x2) + 5 }}" y="{{ y1 + 7 }}">{{ k.label }}</text>{%- endif -%}
+{%- if k.gate -%}
+{%- set gx = (x1 + x2) / 2 -%}
+<rect class="gate" x="{{ gx - 4.5 }}" y="{{ y1 - 1 }}" width="9" height="9"/>
+<path class="check" d="M{{ gx - 2.5 }},{{ y1 + 3.5 }} l2,2 l3.2,-4"/>
+{%- endif -%}
+{%- if k.label -%}<text class="link-label" x="{{ X0 + k.lx * PX if k.lx else (x1 if x1 > x2 else x2) + (8 if k.gate else 5) }}" y="{{ y1 + 7 }}">{{ k.label }}</text>{%- endif -%}
 </g>
 {%- endfor -%}
 <g class="axis">
@@ -125,12 +136,14 @@
 
 {% component model_legend() %}
 <div class="model-legend">
-<span><i class="lg-roll"></i>Rolling branch</span>
+<span><svg class="lg-wave" viewBox="0 0 24 8" width="24" height="8" aria-hidden="true"><path d="M0,4 q2,-6 4,0 t4,0 t4,0 t4,0 t4,0 t4,0"/></svg>Rolling, for users</span>
+<span><i class="lg-roll"></i>Continuous branch</span>
 <span><i class="lg-dev"></i>Development / external</span>
 <span><i class="lg-bar"></i>Supported release</span>
 <span><i class="lg-ext"></i>Extended support</span>
 <span><i class="lg-pre"></i>Pre-release / freeze</span>
 <span><i class="lg-link"></i>Branch, fork or import</span>
+<span><svg class="lg-gate" viewBox="0 0 11 11" width="11" height="11" aria-hidden="true"><rect x="1" y="1" width="9" height="9"/><path d="M3,5.5 l2,2 l3.2,-4"/></svg>Automated gate</span>
 </div>
 {% endcomponent model_legend %}
 
