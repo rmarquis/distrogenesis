@@ -775,6 +775,14 @@ figure.model {
     }
 }
 
+// Character one-line trait, under the name
+.trait {
+    margin: -0.2rem 0 0.8rem;
+    font-size: 0.95rem;
+    font-style: italic;
+    color: var(--muted);
+}
+
 // Home page tagline
 .subtitle {
     margin-top: -0.5rem;

@@ -60,6 +60,8 @@ SUSE began in 1992 in Nuremberg, selling a German edition of Slackware before bu
 
 ### Klaus "Gecko" Weber
 
+<p class="trait">An easygoing craftsman who cares how a tool feels in the hand.</p>
+
 A 31-year-old automation engineer from Bavaria who spends weekends in the Alps and weekdays making machines test other machines. He is friendly, unhurried, and hums folk tunes while he works. Klaus would rather automate a check than do it twice, and he shares every tool he builds.
 
   </div>

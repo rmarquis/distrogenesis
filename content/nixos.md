@@ -60,6 +60,8 @@ Nix began as research into reliable software deployment; NixOS followed as a stu
 
 ### Dr. Adelaide "Proof" Chen
 
+<p class="trait">Designs the whole system up front and wants it provably correct.</p>
+
 A 34-year-old mathematician turned infrastructure engineer whose whiteboards are covered in dependency graphs. She paces in exact three-step lines when she thinks. Adelaide doesn't believe a system works until she can prove it, and she wants to rebuild it from scratch and get the same result every time.
 
   </div>

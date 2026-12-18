@@ -60,6 +60,8 @@ Shuttleworth gathered a team of Debian developers in 2004 with the goal of shipp
 
 ### Olivia "Liv" Henderson
 
+<p class="trait">Makes everyone welcome and keeps everyone on schedule.</p>
+
 A 28-year-old community outreach coordinator with an easy laugh and a calendar that is always full. She explains things with open hands and never makes anyone feel slow for asking. Liv's rule is that a good thing nobody can use isn't good yet, and she keeps her promises on schedule.
 
   </div>
