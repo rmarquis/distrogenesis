@@ -229,3 +229,81 @@ page = "debian.md"
 logo = "debian.svg"
 x = 9.6
 y = 3.4
+
+# Values grid: one main priority (`first`) and at most two secondary ones (`also`),
+# each spelled as in `columns`. Rows are in the site's order.
+[values]
+caption = "Our reading, not a measurement: each distribution gets one main priority and at most two others. Simplicity means different things: traditional Unix for Slackware, few changes from upstream for Arch, a small footprint for Alpine."
+columns = ["Stability", "New technology", "Simplicity", "Control", "Ease of use", "Free software", "Automation"]
+
+[[values.rows]]
+name = "Slackware"
+page = "slackware.md"
+first = "Simplicity"
+also = ["Stability"]
+
+[[values.rows]]
+name = "Debian"
+page = "debian.md"
+first = "Free software"
+also = ["Stability"]
+
+[[values.rows]]
+name = "Ubuntu"
+page = "ubuntu.md"
+first = "Ease of use"
+also = ["Stability"]
+
+[[values.rows]]
+name = "openSUSE"
+page = "opensuse.md"
+first = "Automation"
+also = ["New technology", "Ease of use"]
+
+[[values.rows]]
+name = "SLE"
+page = "suse.md"
+first = "Stability"
+also = ["Automation"]
+
+[[values.rows]]
+name = "Fedora"
+page = "fedora.md"
+first = "New technology"
+also = ["Free software"]
+
+[[values.rows]]
+name = "RHEL"
+page = "rhel.md"
+first = "Stability"
+also = []
+
+[[values.rows]]
+name = "Gentoo"
+page = "gentoo.md"
+first = "Control"
+also = []
+
+[[values.rows]]
+name = "Arch"
+page = "arch.md"
+first = "Simplicity"
+also = ["New technology", "Control"]
+
+[[values.rows]]
+name = "NixOS"
+page = "nixos.md"
+first = "Automation"
+also = ["Control"]
+
+[[values.rows]]
+name = "Alpine"
+page = "alpine.md"
+first = "Simplicity"
+also = []
+
+[[values.rows]]
+name = "LFS"
+page = "linux-from-scratch.md"
+first = "Control"
+also = []

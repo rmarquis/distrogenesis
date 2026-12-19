@@ -987,6 +987,86 @@ figure.map.lineage {
     }
 }
 
+// Values grid on the map page
+figure.values {
+    margin: 1.25rem 0 2rem;
+
+    .values-scroll {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 44rem;
+        margin: 0;
+        table-layout: fixed;
+    }
+
+    th, td {
+        padding: 0.45rem 0.25rem;
+        text-align: center;
+        vertical-align: middle;
+    }
+
+    thead th {
+        font-size: 0.65rem;
+        letter-spacing: 0.04em;
+        line-height: 1.3;
+        vertical-align: bottom;
+    }
+
+    // Stays in view when the grid scrolls sideways on a phone
+    th:first-child {
+        position: sticky;
+        left: 0;
+        width: 8.5rem;
+        padding-left: 0;
+        text-align: left;
+        background-color: var(--bg);
+    }
+
+    tbody th {
+        font-family: $serif;
+        font-size: 0.95rem;
+        font-weight: 400;
+        letter-spacing: 0;
+        text-transform: none;
+        border-bottom-color: var(--rule);
+    }
+
+    .dot {
+        display: inline-block;
+        width: 0.8rem;
+        height: 0.8rem;
+        vertical-align: middle;
+        border: 1.5px solid var(--accent);
+        border-radius: 50%;
+    }
+
+    .dot.first {
+        background-color: var(--accent);
+    }
+
+    figcaption {
+        font-size: 0.88rem;
+        font-style: italic;
+        color: var(--muted);
+    }
+}
+
+.values-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 1.25rem;
+    margin: 0.8rem 0 0.4rem;
+    font-family: $sans;
+    font-size: 0.78rem;
+    color: var(--muted);
+
+    .dot {
+        margin-right: 0.4rem;
+    }
+}
+
 // Site mark
 .logo-mark {
     flex-shrink: 0;
