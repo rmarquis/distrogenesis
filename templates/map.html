@@ -76,7 +76,7 @@
 <title>{{ p.name }}</title>
 <circle class="plate" cx="{{ px }}" cy="{{ py }}" r="{{ S / 2 + 4 }}"/>
 <use class="brand-{{ p.logo | replace(from=".svg", to="") }}" href="{{ get_url(path = 'logos/' ~ p.logo) }}#logo" transform="translate({{ px - S / 2 }} {{ py - S / 2 }}) scale({{ S / 24 }})"/>
-<text x="{{ px }}" y="{{ py + S / 2 + 12 }}" text-anchor="middle">{{ p.name }}</text>
+<text x="{{ px + (p.ldx or 0) }}" y="{{ py + S / 2 + 12 }}" text-anchor="middle">{{ p.name }}</text>
 </a>
 {%- endfor -%}
 </svg>
@@ -92,8 +92,8 @@
 {%- set T = [0.5, 1, 2, 4, 8, 16] -%}
 {%- set TL = ["6 mo", "1 yr", "2 yr", "4 yr", "8 yr", "16 yr"] -%}
 {%- set XL = ["rolling", "1 yr", "2 yr", "3 yr", "4 yr", "5 yr", "6 yr"] -%}
-{%- set YB = TOP + 5 * SEG + 34 -%}
-{%- set YA = YB + 22 -%}
+{%- set YB = TOP + 5 * SEG + 36 -%}
+{%- set YA = YB + 28 -%}
 {%- set c = d.cadence -%}
 
 {#- Precompute every point's position so links can find them. -#}
@@ -107,7 +107,7 @@
 {%- set_global pos = i + ((p.y - T[i]) / (T[i + 1] - T[i]) if p.y < T[i + 1] else 1) -%}
 {%- endif -%}
 {%- endfor -%}
-{%- set_global ys = [...ys, YB if pos < 0 else TOP + (5 - pos) * SEG] -%}
+{%- set_global ys = [...ys, YB - 10 + (p.row or 0) * 20 if pos < 0 else TOP + (5 - pos) * SEG] -%}
 {%- endfor -%}
 
 <h2>Release cadence and support</h2>
@@ -120,7 +120,7 @@
 <line x1="{{ L }}" y1="{{ gy }}" x2="{{ L + PW }}" y2="{{ gy }}"/>
 <text class="tick" x="{{ L - 8 }}" y="{{ gy + 4 }}" text-anchor="end">{{ TL[i] }}</text>
 {%- endfor -%}
-<rect class="band" x="{{ L }}" y="{{ YB - 12 }}" width="{{ PW }}" height="24"/>
+<rect class="band" x="{{ L }}" y="{{ YB - 22 }}" width="{{ PW }}" height="44"/>
 <text class="tick" x="{{ L - 8 }}" y="{{ YB + 4 }}" text-anchor="end">none</text>
 {%- for m in range(start = 0, end = XM + 1, step_by = 12) -%}
 {%- set gx = L + m * PW / XM -%}
@@ -141,18 +141,23 @@
 {%- endfor -%}
 <g class="link">
 <line x1="{{ xs[a] }}" y1="{{ ys[a] }}" x2="{{ xs[b] }}" y2="{{ ys[b] }}"/>
-<text x="{{ xs[a] + (xs[b] - xs[a]) * f + 6 }}" y="{{ ys[a] + (ys[b] - ys[a]) * f + 4 }}">{{ k.label }}</text>
+<text x="{{ xs[a] + (xs[b] - xs[a]) * f + 6 }}" y="{{ ys[a] + (ys[b] - ys[a]) * f + 12 }}">{{ k.label }}</text>
 </g>
 {%- endfor -%}
 
 {%- for p in c.points -%}
 {%- set i = loop.index0 -%}
 {%- set pg = get_page(path = p.page) -%}
+{%- if p.also -%}
+<circle class="shared" cx="{{ xs[i] }}" cy="{{ ys[i] }}" r="4.5"/>
+<text class="shared" x="{{ xs[i] + 8 }}" y="{{ ys[i] + 4 }}"><a href="{{ pg.permalink }}">{{ p.name }}</a>{%- for o in p.also -%}{%- set opg = get_page(path = o.page) -%}, <a href="{{ opg.permalink }}">{{ o.name }}</a>{%- endfor -%}</text>
+{%- else -%}
 <a href="{{ pg.permalink }}" class="pt{{ ' approx' if p.approx else '' }}">
 <title>{{ p.name }}</title>
 <circle cx="{{ xs[i] }}" cy="{{ ys[i] }}" r="4.5"/>
 <text x="{{ xs[i] + (p.ldx or 8) }}" y="{{ ys[i] + (p.ldy or 4) }}" text-anchor="{{ p.anchor or 'start' }}">{{ p.name }}</text>
 </a>
+{%- endif -%}
 {%- endfor -%}
 </svg>
 <figcaption>{{ c.caption }} Points show standard support; extended or paid support is not drawn. Hollow points have no fixed schedule, so their position is approximate.</figcaption>

@@ -1039,6 +1039,33 @@ figure.map {
     }
 }
 
+// Clear the lines that pass behind a label
+figure.map.compass .pt text,
+figure.map .link text {
+    paint-order: stroke;
+    stroke: var(--bg);
+    stroke-width: 4px;
+    stroke-linejoin: round;
+}
+
+// One point, and one label, for several distributions
+figure.map .shared {
+    font-size: 13px;
+    fill: var(--fg);
+
+    a {
+        text-decoration: none;
+
+        &:hover {
+            fill: var(--accent);
+        }
+    }
+}
+
+figure.map circle.shared {
+    fill: var(--accent);
+}
+
 // Invisible disc that widens the click area around each compass logo
 figure.map .pt .plate {
     fill: transparent;
