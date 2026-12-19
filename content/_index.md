@@ -8,7 +8,7 @@ Some Linux distributions are *foundational*: whole lineages, philosophies, and c
 
 ## What sets them apart
 
-Every distribution stands between upstream projects and its users. Three questions set it apart, and each page here answers them in the same order.
+Every distribution stands between upstream projects and its users. Three questions set it apart, and each page here answers them in the same order, then ends with a character who embodies the distribution.
 
 {{ <schematic /> }}
 
