@@ -17,25 +17,27 @@ description = "The criteria used to choose the distributions in this guide, the 
 | **Major Hard Fork Exception** | It began as a derivative but established its own infrastructure, governance, and downstream empire. Its influence and governance must be comparable to those of the independent foundations. |
 | **Honorable Mention** | It is not a traditional general-purpose distribution, but it made an exceptional contribution through specialization, education, or a new paradigm. |
 
-## Notes on the criteria
-
-- **Independent foundations** may depend on upstream Linux sources. What they may not depend on is another *distribution's* packaging, release engineering, or governance.
-- **Major hard forks** such as Ubuntu are included deliberately: without them, the map would feel wrong to anyone who uses Linux. We label them clearly as derivative in origin but independent in practice.
-- **Enterprise branches** such as RHEL and SUSE Linux Enterprise are the commercial, stabilized products of community upstreams (Fedora and openSUSE). We list them separately because they have their own governance, support models, and market roles.
-
 ## Categories
 
 ### Independent Foundations
-Distributions that meet the four core criteria: Slackware, Debian, openSUSE, Fedora, Gentoo, Arch Linux, NixOS, Alpine Linux.
+Slackware, Debian, openSUSE, Fedora, Gentoo, Arch Linux, NixOS, Alpine Linux.
+
+They meet the four core criteria. They may depend on upstream Linux sources, but not on another *distribution's* packaging, release engineering, or governance.
 
 ### Enterprise Branches
-Commercial, stabilized products built from community upstreams: SUSE Linux Enterprise, Red Hat Enterprise Linux.
+SUSE Linux Enterprise, Red Hat Enterprise Linux.
+
+They are the commercial, stabilized products of community upstreams, openSUSE and Fedora. We list them separately because they have their own governance, support models, and market roles.
 
 ### Major Hard Forks
-Derivatives that established their own infrastructure, governance, and massive downstream tree: Ubuntu.
+Ubuntu.
+
+It began as a derivative, but now has its own infrastructure, governance, and a massive downstream tree. We include it deliberately: without it, the map would feel wrong to anyone who uses Linux.
 
 ### Honorable Mentions
-Projects that are not traditional general-purpose distributions but made exceptional contributions to the ecosystem: Linux From Scratch.
+Linux From Scratch.
+
+It is not a traditional general-purpose distribution, but it made an exceptional contribution to the ecosystem.
 
 ## Near Misses
 Distributions that came close but did not make the cut, and why.
