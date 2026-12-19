@@ -381,11 +381,14 @@ $brands: (
     color: var(--muted);
 }
 
-.distro-header-site {
-    display: inline-block;
+.distro-header-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.1rem 1.25rem;
     margin-top: 0.4rem;
     font-family: $sans;
     font-size: 0.85rem;
+    color: var(--muted);
 }
 
 // Personality
