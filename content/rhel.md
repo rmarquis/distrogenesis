@@ -10,6 +10,7 @@ first_release = "2002; built from Fedora"
 model = "Enterprise major + minor releases"
 cadence = "Major every ~3 years, minor every 6 months"
 support = "10 years per major, more with add-ons"
+reviewed = 2026-12-19
 +++
 
 ## Overview

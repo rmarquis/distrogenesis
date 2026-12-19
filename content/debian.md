@@ -10,6 +10,7 @@ first_release = "1993"
 model = "Point release, fed by rolling branches"
 cadence = "About every 2 years, \"when it's ready\""
 support = "~3 years, 5 with LTS"
+reviewed = 2026-12-19
 +++
 
 ## Overview

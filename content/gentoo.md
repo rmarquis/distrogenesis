@@ -10,6 +10,7 @@ first_release = "2002; Enoch: 1999"
 model = "Rolling release, source-based"
 cadence = "Continuous; weekly install tarballs"
 support = "Current packages only"
+reviewed = 2026-12-19
 +++
 
 ## Overview

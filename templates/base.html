@@ -38,6 +38,10 @@
 
     <main class="container">
         {% block content %}{% endblock %}
+        {%- set doc = page or section -%}
+        {%- if doc.extra.reviewed %}
+        <p class="reviewed">Last reviewed: {{ doc.extra.reviewed | date(format="%-d %B %Y") }}</p>
+        {%- endif %}
     </main>
 
     <script src="{{ get_url(path='js/theme.js') }}"></script>

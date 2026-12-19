@@ -1,6 +1,8 @@
 +++
 title = "What makes a foundational distribution?"
 description = "The criteria used to choose the distributions in this guide, the categories they fall into, and the near misses."
+[extra]
+reviewed = 2026-12-19
 +++
 
 Most distributions adapt an existing one: they change the desktop, the defaults, or the audience, but rely on its packages and releases. They can be excellent, but their development model is largely inherited, so this guide does not cover them.

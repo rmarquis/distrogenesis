@@ -10,6 +10,7 @@ first_release = "1993"
 model = "Point release, from rolling -current"
 cadence = "\"When it's ready\": years apart"
 support = "Security fixes for many years"
+reviewed = 2026-12-19
 +++
 
 ## Overview

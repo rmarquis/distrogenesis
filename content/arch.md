@@ -10,6 +10,7 @@ first_release = "2002"
 model = "Rolling release"
 cadence = "Continuous; monthly install image"
 support = "Current packages only"
+reviewed = 2026-12-19
 +++
 
 ## Overview
