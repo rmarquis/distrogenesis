@@ -48,7 +48,7 @@ Ian Murdock announced Debian as a distribution to be built "openly, in the spiri
 ## Lineage
 
 - **Comes from:** no other distribution; it was started from scratch in 1993.
-- **Led to:** Ubuntu, and through it Linux Mint and many others; Raspberry Pi OS, the official system of the Raspberry Pi; Kali, for security testing; Tails, for privacy; and Proxmox VE, for virtualization.
+- **Led to:** Ubuntu, Raspberry Pi OS, Kali (security testing), Tails (privacy), Proxmox VE (virtualization).
 
 ## Compared with
 

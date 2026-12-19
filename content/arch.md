@@ -48,7 +48,7 @@ Judd Vinet wanted a distribution as simple as CRUX but with a real binary packag
 ## Lineage
 
 - **Comes from:** no other distribution, though CRUX inspired its simplicity.
-- **Led to:** SteamOS, which runs the Steam Deck; Manjaro, which holds updates back for extra testing; EndeavourOS, which adds an easy installer; and CachyOS, which rebuilds packages for speed.
+- **Led to:** SteamOS (Steam Deck), Manjaro, EndeavourOS, CachyOS.
 
 ## Compared with
 

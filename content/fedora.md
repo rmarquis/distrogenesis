@@ -48,7 +48,7 @@ Fedora replaced the free Red Hat Linux in 2003, when Red Hat split its offering 
 ## Lineage
 
 - **Comes from:** Red Hat Linux, which it replaced in 2003.
-- **Led to:** CentOS Stream and, through it, RHEL; Amazon Linux 2023, which draws on several Fedora releases; Bazzite, for gaming; and Fedora Asahi Remix, for Macs with Apple chips.
+- **Led to:** CentOS Stream and RHEL, Amazon Linux 2023, Bazzite (gaming), Fedora Asahi Remix (Macs with Apple chips).
 
 ## Compared with
 

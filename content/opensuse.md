@@ -48,7 +48,7 @@ SUSE began in Nuremberg in 1992 and sold a German edition of Slackware before bu
 ## Lineage
 
 - **Comes from:** S.u.S.E. Linux, which began as a German edition of Slackware but soon became independent.
-- **Led to:** SUSE Linux Enterprise, which is built from Factory and shares its core with Leap; Aeon and Kalpa, desktops with a read-only base system; and GeckoLinux, a set of ready-to-use editions.
+- **Led to:** SUSE Linux Enterprise, Aeon and Kalpa (read-only desktops), GeckoLinux.
 
 ## Compared with
 

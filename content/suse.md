@@ -48,7 +48,7 @@ SUSE started in Nuremberg in 1992. It sold its first enterprise server product i
 ## Lineage
 
 - **Comes from:** openSUSE Factory, from which each major version is built.
-- **Led to:** openSUSE Leap, which reuses its binaries; and SUSE Linux Micro, a small, read-only system for containers and edge devices.
+- **Led to:** openSUSE Leap, which reuses its binaries, and SUSE Linux Micro (containers and edge devices).
 
 ## Compared with
 
