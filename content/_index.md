@@ -61,6 +61,12 @@ By family, oldest first.
     <div class="distro-tag">Fedora, stabilized for ten years</div>
     <span class="distro-category">Enterprise Branch</span>
   </a>
+  <a class="distro-card" href="linux-from-scratch/">
+    <div class="distro-logo"><svg class="brand brand-linux-from-scratch" viewBox="0 0 24 24" role="img" aria-label="Linux From Scratch logo"><use href="logos/linux-from-scratch.svg#logo"/></svg></div>
+    <div class="distro-name">Linux From Scratch</div>
+    <div class="distro-tag">A book: build your own Linux</div>
+    <span class="distro-category">Honorable Mention</span>
+  </a>
   <a class="distro-card" href="gentoo/">
     <div class="distro-logo"><svg class="brand brand-gentoo" viewBox="0 0 24 24" role="img" aria-label="Gentoo logo"><use href="logos/gentoo.svg#logo"/></svg></div>
     <div class="distro-name">Gentoo</div>
@@ -84,11 +90,5 @@ By family, oldest first.
     <div class="distro-name">Alpine Linux</div>
     <div class="distro-tag">Tiny and secure; popular in containers</div>
     <span class="distro-category">Independent Foundation</span>
-  </a>
-  <a class="distro-card" href="linux-from-scratch/">
-    <div class="distro-logo"><svg class="brand brand-linux-from-scratch" viewBox="0 0 24 24" role="img" aria-label="Linux From Scratch logo"><use href="logos/linux-from-scratch.svg#logo"/></svg></div>
-    <div class="distro-name">Linux From Scratch</div>
-    <div class="distro-tag">A book: build your own Linux</div>
-    <span class="distro-category">Honorable Mention</span>
   </a>
 </div>

@@ -266,6 +266,12 @@ first = "Stability"
 also = []
 
 [[values.rows]]
+name = "LFS"
+page = "linux-from-scratch.md"
+first = "Control"
+also = []
+
+[[values.rows]]
 name = "Gentoo"
 page = "gentoo.md"
 first = "Control"
@@ -287,10 +293,4 @@ also = ["Control"]
 name = "Alpine"
 page = "alpine.md"
 first = "Simplicity"
-also = []
-
-[[values.rows]]
-name = "LFS"
-page = "linux-from-scratch.md"
-first = "Control"
 also = []
