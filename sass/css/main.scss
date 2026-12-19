@@ -987,6 +987,26 @@ figure.map.lineage {
     }
 }
 
+// Distributions in each category on the criteria page
+.distro-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.5rem;
+    margin-block: 0.75rem;
+}
+
+.distro-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    .brand {
+        width: 1.75rem;
+        height: 1.75rem;
+        flex-shrink: 0;
+    }
+}
+
 // Values grid on the map page
 figure.values {
     margin: 1.25rem 0 2rem;

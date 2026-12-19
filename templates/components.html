@@ -232,6 +232,14 @@
 {% endcomponent brand_logo %}
 
 {#
+  Logo and name linking to a distribution's page. `logo` is only needed when
+  the logo file is not named after the page.
+#}
+{% component distro_link(slug, name, logo = "") %}
+<a class="distro-link" href="{{ get_url(path = slug ~ '/') }}">{{ <brand_logo file={(logo or slug) ~ ".svg"} /> }}{{ name }}</a>
+{% endcomponent distro_link %}
+
+{#
   Site mark: a root branching into three lines. Same drawing as static/favicon.svg,
   but coloured by CSS so it follows the light and dark palettes.
 #}

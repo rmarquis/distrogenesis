@@ -20,22 +20,42 @@ description = "The criteria used to choose the distributions in this guide, the 
 ## Categories
 
 ### Independent Foundations
-Slackware, Debian, openSUSE, Fedora, Gentoo, Arch Linux, NixOS, Alpine Linux.
+
+<div class="distro-links">
+{{ <distro_link slug="slackware" name="Slackware" /> }}
+{{ <distro_link slug="debian" name="Debian" /> }}
+{{ <distro_link slug="opensuse" name="openSUSE" /> }}
+{{ <distro_link slug="fedora" name="Fedora" /> }}
+{{ <distro_link slug="gentoo" name="Gentoo" /> }}
+{{ <distro_link slug="arch" name="Arch Linux" /> }}
+{{ <distro_link slug="nixos" name="NixOS" /> }}
+{{ <distro_link slug="alpine" name="Alpine Linux" /> }}
+</div>
 
 They meet the four core criteria. They may depend on upstream Linux sources, but not on another *distribution's* packaging, release engineering, or governance.
 
 ### Enterprise Branches
-SUSE Linux Enterprise, Red Hat Enterprise Linux.
+
+<div class="distro-links">
+{{ <distro_link slug="suse" name="SUSE Linux Enterprise" /> }}
+{{ <distro_link slug="rhel" name="Red Hat Enterprise Linux" logo="redhat" /> }}
+</div>
 
 They are the commercial, stabilized products of community upstreams, openSUSE and Fedora. We list them separately because they have their own governance, support models, and market roles.
 
 ### Major Hard Forks
-Ubuntu.
+
+<div class="distro-links">
+{{ <distro_link slug="ubuntu" name="Ubuntu" /> }}
+</div>
 
 It began as a derivative, but now has its own infrastructure, governance, and a massive downstream tree. We include it deliberately: without it, the map would feel wrong to anyone who uses Linux.
 
 ### Honorable Mentions
-Linux From Scratch.
+
+<div class="distro-links">
+{{ <distro_link slug="linux-from-scratch" name="Linux From Scratch" /> }}
+</div>
 
 It is not a traditional general-purpose distribution, but it made an exceptional contribution to the ecosystem.
 
