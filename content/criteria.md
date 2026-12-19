@@ -3,9 +3,11 @@ title = "What makes a foundational distribution?"
 description = "The criteria used to choose the distributions in this guide, the categories they fall into, and the near misses."
 +++
 
+Most distributions adapt an existing one: they change the desktop, the defaults, or the audience, but rely on its packages and releases. They can be excellent, but their development model is largely inherited, so this guide does not cover them.
+
 <div class="alert">
   
-  We include a distribution if it meets the four core criteria, or if it is a major hard fork with independent infrastructure and massive downstream influence.
+  We include a distribution if it meets the four core criteria, or if it is a major hard fork with independent infrastructure and massive downstream influence. We also include the enterprise branches of two foundations, and one honorable mention.
 </div>
 
 | Criterion | Description |
@@ -49,7 +51,7 @@ They are the commercial, stabilized products of community upstreams, openSUSE an
 {{ <distro_link slug="ubuntu" name="Ubuntu" /> }}
 </div>
 
-It began as a derivative, but now has its own infrastructure, governance, and a massive downstream tree. We include it deliberately: without it, the map would feel wrong to anyone who uses Linux.
+It began as a derivative, but now has its own infrastructure, governance, and a massive downstream tree. Its LTS releases serve enterprises too, but they are Ubuntu itself, not a separate product. We include it deliberately: without it, the map would feel wrong to anyone who uses Linux.
 
 ### Honorable Mentions
 
