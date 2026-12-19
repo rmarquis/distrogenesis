@@ -186,7 +186,7 @@
 {%- set AX = TOP + (d.lanes | length) * ROW + 4 -%}
 <figure class="map lineage">
 <p class="scroll-hint" aria-hidden="true">Scroll sideways to see the whole chart.</p>
-<svg viewBox="0 0 {{ XE + 16 }} {{ AX + 22 }}" role="img" aria-label="{{ d.caption }}">
+<svg viewBox="0 0 {{ XE + 16 }} {{ AX + 22 }}" role="group" aria-label="{{ d.caption }}">
 <g class="grid">
 {%- for y in range(start = 1995, end = d.end, step_by = 5) -%}
 {%- set gx = L + (y - d.start) * PX -%}
