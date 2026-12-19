@@ -5,7 +5,7 @@ description = "The criteria used to choose the distributions in this guide, the 
 reviewed = 2026-12-19
 +++
 
-Most distributions adapt an existing one: they change the desktop, the defaults, or the audience, but rely on its packages and releases. They can be excellent, but their development model is largely inherited, so this guide does not cover them.
+Most distributions adapt an existing one: they change the desktop, the defaults, or the audience, but rely on its packages and releases. They inherit most of their development model, so this guide leaves them out.
 
 <div class="alert">
   
@@ -18,7 +18,7 @@ Most distributions adapt an existing one: they change the desktop, the defaults,
 |-----------|-------------|
 | **Independent Origin** | It was created from scratch, or has become fully independent of its parent distribution, with its own package manager, build system, and release engineering. |
 | **Unique Ecosystem** | It built its own integrated tools for managing a system, above all a recognizable package manager and build system, and its community identifies with them. |
-| **Systemic Influence** | Others adopted its technology, philosophy, or development model, and the wider Linux ecosystem changed as a result. A large, active downstream tree is strong evidence. |
+| **Systemic Influence** | Others adopted its technology, philosophy, or development model, and Linux as a whole changed as a result. A large, active downstream tree is strong evidence. |
 | **Sustainable Governance** | A viable community, company, or foundation has actively developed it as a complete, general-purpose operating system for a decade or more. |
 | **Major Hard Fork Exception** | It began as a derivative but established its own infrastructure, governance, and large downstream tree. Its influence and governance must be comparable to those of the independent foundations. |
 | **Honorable Mention** | It is not a traditional general-purpose distribution, but it made a distinctive contribution through specialization, education, or a new paradigm. |
@@ -57,7 +57,7 @@ They are the commercial, stabilized products of community upstreams, openSUSE an
 {{ <distro_link slug="ubuntu" name="Ubuntu" /> }}
 </div>
 
-It began as a derivative, but now has its own infrastructure, governance, and a large downstream tree. Its LTS releases serve enterprises too, but they are Ubuntu itself, not a separate product. We include it deliberately: without it, the map would feel incomplete.
+It began as a derivative but now has its own infrastructure, its own governance, and a large downstream tree. Its LTS releases serve enterprises too, but they are Ubuntu itself, not a separate product. Without it, the map would be incomplete.
 
 ### Honorable Mentions
 
@@ -65,10 +65,10 @@ It began as a derivative, but now has its own infrastructure, governance, and a 
 {{ <distro_link slug="linux-from-scratch" name="Linux From Scratch" /> }}
 </div>
 
-It is not a traditional general-purpose distribution, but it made a distinctive contribution to the ecosystem.
+It is a book, not a traditional general-purpose distribution, but it made a distinctive contribution: it teaches how a Linux system works.
 
 ## Near Misses
-Distributions that came close but did not make the cut, and why.
+These distributions came close but fell short, each for the reason given.
 
 <div class="distro-grid near-miss">
   <div class="distro-card">

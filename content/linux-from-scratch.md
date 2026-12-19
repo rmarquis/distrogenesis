@@ -15,7 +15,7 @@ reviewed = 2026-12-19
 
 ## Overview
 
-Linux From Scratch is not a distribution but a book. It explains, step by step, how to compile a complete Linux system from source code, beginning with a temporary toolchain and ending with a system that boots. There is no package manager and no installer: the reader types every command. Gerard Beekmans wrote the first version in 1999, and the book has since taught many readers how a Linux system fits together.
+Linux From Scratch is not a distribution but a book. It explains, step by step, how to compile a complete Linux system from source code, beginning with a temporary toolchain and ending with a system that boots. It has no package manager and no installer: the reader types every command. Gerard Beekmans wrote the first version in 1999, and the book has since taught many readers how a Linux system fits together.
 
 ## Development model
 
@@ -52,7 +52,7 @@ Gerard Beekmans found existing distributions hard to understand, so he built his
 
 ## Compared with
 
-- **[Gentoo](@/gentoo.md):** both compile everything, but Gentoo automates the work with Portage, while LFS has you do it by hand.
+- **[Gentoo](@/gentoo.md):** both compile everything, but Gentoo automates the work with Portage; LFS has you do it by hand.
 - **[Arch](@/arch.md):** Arch's minimal install teaches you the system; LFS goes further and has you build the system itself.
 - **[Slackware](@/slackware.md):** both are simple and traditional, but Slackware gives you binaries and security updates.
 

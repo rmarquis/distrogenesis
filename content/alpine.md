@@ -15,7 +15,7 @@ reviewed = 2026-12-19
 
 ## Overview
 
-Alpine is a small, security-minded distribution. It is built on musl libc and BusyBox instead of the usual glibc and GNU tools, manages packages with its own apk, and runs OpenRC instead of systemd. Natanael Copa started it in 2005 for routers and firewalls. Its base container image is only a few megabytes, which later made it a popular base for Docker images.
+Alpine is a small, security-minded distribution. It builds on musl libc and BusyBox instead of the usual glibc and GNU tools, manages packages with its own apk, and runs OpenRC instead of systemd. Natanael Copa started it in 2005 for routers and firewalls. Its base container image is only a few megabytes, which later made it a popular base for Docker images.
 
 ## Development model
 
@@ -23,7 +23,7 @@ Alpine is a small, security-minded distribution. It is built on musl libc and Bu
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-All changes land in **edge**, a rolling branch built from the aports git repository. Every May and November, a **stable branch** (3.21, 3.22…) is cut from edge and released. From then on it receives only security and bug fixes, published as point releases. Packages in the main repository are supported for two years; those in the community repository, only until the next stable release.
+All changes land in **edge**, a rolling branch built from the aports git repository. Every May and November, the project cuts a **stable branch** (3.21, 3.22…) from edge and releases it. From then on it receives only security and bug fixes, published as point releases. Packages in the main repository are supported for two years; those in the community repository, only until the next stable release.
 
 ## Governance
 

@@ -1,6 +1,6 @@
 +++
 title = "Ubuntu"
-description = "A distribution that helped bring Linux to mainstream users and built its own ecosystem on top of Debian."
+description = "A distribution that helped bring Linux to mainstream users and built its own infrastructure and releases on top of Debian."
 [extra]
 logo = "ubuntu.svg"
 logo_alt = "Ubuntu logo"
@@ -15,7 +15,7 @@ reviewed = 2026-12-19
 
 ## Overview
 
-Mark Shuttleworth's company, Canonical, created Ubuntu in 2004 to make Debian easy to install and predictable to run. Ubuntu ships on a fixed calendar, names its releases by year and month (24.04 is April 2024), and is common on cloud servers and developer laptops, and is the default in Windows' WSL. It started as a Debian derivative but now runs its own infrastructure, archive, and release process.
+Mark Shuttleworth's company, Canonical, created Ubuntu in 2004 to make Debian easy to install and predictable to run. Ubuntu ships on a fixed calendar and names its releases by year and month (24.04 is April 2024). It is common on cloud servers and developer laptops, and it is the default in the Windows Subsystem for Linux (WSL). It started as a Debian derivative but now runs its own infrastructure, archive, and release process.
 
 ## Development model
 
@@ -27,7 +27,7 @@ Each cycle begins by importing packages from **Debian unstable**. Ubuntu develop
 
 ## Governance
 
-Canonical employs most core developers and has the final say; Mark Shuttleworth historically held a tie-breaking role. A Technical Board oversees technical policy, and a Community Council oversees the community.
+Canonical employs most core developers and has the final say; historically, Mark Shuttleworth held a tie-breaking role. A Technical Board oversees technical policy, and a Community Council oversees the community.
 
 ## Quality assurance
 
@@ -42,7 +42,7 @@ In 2004, Shuttleworth gathered a team of Debian developers to ship a desktop Lin
   <div class="timeline-item"><span class="timeline-year">2006</span> Ubuntu 6.06 is the first LTS release.</div>
   <div class="timeline-item"><span class="timeline-year">2011</span> Unity becomes the default desktop.</div>
   <div class="timeline-item"><span class="timeline-year">2016</span> Snap packages introduced; Ubuntu powers the first Windows Subsystem for Linux.</div>
-  <div class="timeline-item"><span class="timeline-year">2017</span> Unity is dropped and Ubuntu returns to GNOME.</div>
+  <div class="timeline-item"><span class="timeline-year">2017</span> Ubuntu drops Unity and returns to GNOME.</div>
   <div class="timeline-item"><span class="timeline-year">2023</span> Ubuntu Pro extends LTS support, free for personal use.</div>
 </div>
 

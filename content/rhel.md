@@ -1,6 +1,6 @@
 +++
 title = "Red Hat Enterprise Linux (RHEL)"
-description = "Red Hat's commercial Linux distribution, stabilized from Fedora for mission-critical workloads, long-term support, and certified ecosystems."
+description = "Red Hat's commercial Linux distribution, stabilized from Fedora, certified with hardware and software vendors, and supported for ten years."
 [extra]
 logo = "redhat.svg"
 logo_alt = "Red Hat Enterprise Linux logo"
@@ -42,7 +42,7 @@ Red Hat started selling boxed Linux in 1994. In 2003, it split its free distribu
   <div class="timeline-item"><span class="timeline-year">2002</span> First enterprise release, Red Hat Linux Advanced Server 2.1.</div>
   <div class="timeline-item"><span class="timeline-year">2003</span> Red Hat Linux ends; Fedora and RHEL take its place.</div>
   <div class="timeline-item"><span class="timeline-year">2019</span> IBM acquires Red Hat.</div>
-  <div class="timeline-item"><span class="timeline-year">2020</span> CentOS Linux is replaced by CentOS Stream, now upstream of RHEL.</div>
+  <div class="timeline-item"><span class="timeline-year">2020</span> CentOS Stream, now upstream of RHEL, replaces CentOS Linux.</div>
   <div class="timeline-item"><span class="timeline-year">2025</span> RHEL 10 released, based on CentOS Stream 10.</div>
 </div>
 
@@ -55,7 +55,7 @@ Red Hat started selling boxed Linux in 1994. In 2003, it split its free distribu
 
 - **[Fedora](@/fedora.md):** Fedora is the same code years earlier, released every six months and supported for about a year.
 - **[SUSE Linux Enterprise](@/suse.md):** both follow the same enterprise model, but SLE's community sibling, openSUSE Leap, ships the same binaries as SLE.
-- **[Debian](@/debian.md):** both promise stability, but Debian delivers it through volunteers and without a subscription.
+- **[Debian](@/debian.md):** both promise stability, but Debian delivers it through volunteers, without a subscription.
 
 ## Personality
 

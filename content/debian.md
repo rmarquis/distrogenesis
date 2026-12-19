@@ -31,7 +31,7 @@ A Constitution, adopted in 1998, sets the rules. Members elect a Project Leader 
 
 ## Quality assurance
 
-The release team's rule is simple: no release-critical bugs in testing. Automated package tests (autopkgtest), install and upgrade checks (piuparts), and the reproducible-builds effort support it.
+The release team has one rule: no release-critical bugs in testing. Automated package tests (autopkgtest), install and upgrade checks (piuparts), and the reproducible-builds effort support it.
 
 ## History
 
@@ -48,7 +48,7 @@ Ian Murdock announced Debian as a distribution to be built "openly, in the spiri
 
 ## Lineage
 
-- **Comes from:** no other distribution; it was started from scratch in 1993.
+- **Comes from:** no other distribution; Ian Murdock started it from scratch in 1993.
 - **Led to:** Ubuntu, Raspberry Pi OS, Kali (security testing), Tails (privacy), Proxmox VE (virtualization).
 
 ## Compared with

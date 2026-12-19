@@ -1,7 +1,7 @@
 # Fedora and RHEL share one diagram: Fedora is RHEL's upstream.
 # Groups: "fedora", "rhel" (pages pass focus to grey out the other).
 # Fedora release i starts at 4 + 6i on row (i + 2) % 3, so forks leave from the bottom row.
-caption = "Every six months, Fedora branches a release from Rawhide. Every three years or so, one of those releases is forked into CentOS Stream, which becomes the next RHEL."
+caption = "Every six months, Fedora branches a release from Rawhide. Every three years or so, Red Hat forks one of those releases into CentOS Stream, which becomes the next RHEL."
 
 links = [
   { from = "rawhide", to = "frel", x1 = 2, to_row = 2, label = "branch" },

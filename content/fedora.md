@@ -15,7 +15,7 @@ reviewed = 2026-12-19
 
 ## Overview
 
-Fedora is the community distribution sponsored by Red Hat, and often where new Linux technologies first reach users: systemd, Wayland by default, PipeWire, Btrfs by default on desktops. It ships free software, apart from some firmware, tracks upstream closely, and builds several editions (Workstation, Server, CoreOS, Atomic desktops) from the same packages. Every few years, a Fedora release becomes the seed of the next RHEL.
+Fedora is the community distribution sponsored by Red Hat, and often where new Linux technologies first reach users: systemd, Wayland by default, PipeWire, and Btrfs by default on desktops. It ships free software, apart from some firmware, tracks upstream closely, and builds several editions (Workstation, Server, CoreOS, Atomic desktops) from the same packages. Every few years, a Fedora release becomes the seed of the next RHEL.
 
 ## Development model
 
@@ -23,7 +23,7 @@ Fedora is the community distribution sponsored by Red Hat, and often where new L
 {{ <model m={model} focus="fedora" /> }}
 {{ <model_legend m={model} /> }}
 
-All development lands in **Rawhide**, a rolling branch that never stops. About two months before each release, a new branch is cut from Rawhide; it goes through a Beta and a final freeze, then ships as **Fedora N**. Each release receives updates until about a month after release N+2 ships, or roughly 13 months. Significant changes need an approved Change Proposal with an owner and a deadline. Every three years or so, a Fedora release is forked into **CentOS Stream**, which becomes the next **RHEL**. That makes Fedora RHEL's upstream.
+All development lands in **Rawhide**, a rolling branch. About two months before each release, a new branch is cut from Rawhide; it goes through a Beta and a final freeze, then ships as **Fedora N**. Each release receives updates until about a month after release N+2 ships, or roughly 13 months. Significant changes need an approved Change Proposal with an owner and a deadline. Every three years or so, a Fedora release is forked into **CentOS Stream**, which becomes the next **RHEL**. That makes Fedora RHEL's upstream.
 
 ## Governance
 
@@ -41,7 +41,7 @@ Fedora replaced the free Red Hat Linux in 2003, when Red Hat split its offering 
   <div class="timeline-item"><span class="timeline-year">2003</span> Fedora Core 1 released.</div>
   <div class="timeline-item"><span class="timeline-year">2007</span> Fedora 7 merges Core and Extras into one community repository.</div>
   <div class="timeline-item"><span class="timeline-year">2011</span> Fedora 15 is among the first distributions to use systemd by default.</div>
-  <div class="timeline-item"><span class="timeline-year">2014</span> Fedora 21 introduces Workstation, Server and Cloud editions.</div>
+  <div class="timeline-item"><span class="timeline-year">2014</span> Fedora 21 introduces Workstation, Server, and Cloud editions.</div>
   <div class="timeline-item"><span class="timeline-year">2016</span> Fedora 25 makes Wayland the default session.</div>
   <div class="timeline-item"><span class="timeline-year">2024</span> Fedora 40 becomes the basis of CentOS Stream 10 and RHEL 10.</div>
 </div>
@@ -55,7 +55,7 @@ Fedora replaced the free Red Hat Linux in 2003, when Red Hat split its offering 
 
 - **[RHEL](@/rhel.md):** RHEL is Fedora code years later, frozen and supported for a decade.
 - **[Ubuntu](@/ubuntu.md):** both release every six months, but Ubuntu adds an LTS release every two years; Fedora has none.
-- **[Arch](@/arch.md):** both ship new software early, but Fedora batches it into versioned releases, while Arch delivers it continuously.
+- **[Arch](@/arch.md):** both ship new software early, but Fedora batches it into versioned releases; Arch delivers it continuously.
 
 ## Personality
 

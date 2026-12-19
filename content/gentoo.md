@@ -23,7 +23,7 @@ Gentoo is a rolling distribution whose users normally compile software on their 
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-Every package is described by an **ebuild**, a build recipe in the shared Gentoo git repository. A new version first enters as **testing** (keyworded <code>~amd64</code>, <code>~arm64</code>…). After about 30 days without serious bugs, the maintainer asks the architecture team to mark it **stable**. Most users run stable and opt into testing for individual packages. Gentoo has no releases: install media are just fresh snapshots of the tree, and system-wide changes arrive as new profiles, such as the 23.0 profiles.
+An **ebuild**, a build recipe in the shared Gentoo git repository, describes each package. A new version first enters as **testing** (keyworded <code>~amd64</code>, <code>~arm64</code>…). After about 30 days without serious bugs, the maintainer asks the architecture team to mark it **stable**. Most users run stable and opt into testing for individual packages. Gentoo has no releases: install media are fresh snapshots of the tree, and system-wide changes arrive as new profiles, such as the 23.0 profiles.
 
 ## Governance
 
@@ -53,7 +53,7 @@ Daniel Robbins began the project in 1999 as Enoch Linux, renamed it after the ge
 
 ## Compared with
 
-- **[Arch](@/arch.md):** both roll, but Arch ships binaries to everyone at once, while Gentoo stabilizes package by package.
+- **[Arch](@/arch.md):** both roll, but Arch ships binaries to everyone at once; Gentoo stabilizes package by package.
 - **[NixOS](@/nixos.md):** both build from source recipes, but NixOS makes builds reproducible and caches the results for everyone.
 - **[Linux From Scratch](@/linux-from-scratch.md):** both compile everything, but Gentoo automates the work that LFS teaches you to do by hand.
 

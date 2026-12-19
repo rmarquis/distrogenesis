@@ -1,10 +1,10 @@
 +++
-description = "A guide to the Linux distributions that shaped the ecosystem, and how they are built, governed, and tested."
+description = "A guide to the Linux distributions that shaped the others, and how they are built, governed, and tested."
 [extra]
 reviewed = 2026-12-19
 +++
 
-Hundreds of Linux distributions exist, but most of them build on a few *foundational* ones. This guide covers those few: twelve projects that shaped the rest.
+Hundreds of Linux distributions exist, but most build on a few *foundational* ones. This guide covers twelve projects that shaped the rest.
 
 {{ <logo_row /> }}
 

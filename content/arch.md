@@ -23,7 +23,7 @@ Arch is a minimal, binary, rolling-release distribution that Judd Vinet founded 
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-Arch has no releases. When upstream publishes a new version, a maintainer packages it and publishes it in the main repositories. Core packages, and updates that could cause problems, go through a testing repository first. For most packages, that takes days, not months. Large rebuilds, such as those for a new Python or toolchain, are prepared in a separate staging repository so that they land in one piece. Packages are built from plain shell recipes (PKGBUILDs), the same format that powers the user-run AUR. When an update needs manual action, the Arch news feed announces it.
+Arch has no releases. When upstream publishes a new version, a maintainer packages it and publishes it in the main repositories. Core packages, and updates that could cause problems, go through a testing repository first. For most packages, that takes days, not months. Maintainers prepare large rebuilds, such as those for a new Python or toolchain, in a separate staging repository so that they land in one piece. Packages are built from plain shell recipes (PKGBUILDs), the same format that powers the user-run AUR. When an update needs manual action, the Arch news feed announces it.
 
 ## Governance
 
@@ -54,8 +54,8 @@ Judd Vinet wanted a distribution as simple as CRUX but with a real binary packag
 ## Compared with
 
 - **[Debian](@/debian.md):** Debian holds software back for years to stabilize it; Arch ships it within days.
-- **[openSUSE Tumbleweed](@/opensuse.md):** both roll, but openQA gates every Tumbleweed snapshot, while Arch relies on its maintainers and users.
-- **[Gentoo](@/gentoo.md):** both roll, but Gentoo normally builds from source, while Arch ships binaries and keeps source builds optional.
+- **[openSUSE Tumbleweed](@/opensuse.md):** both roll, but openQA gates every Tumbleweed snapshot; Arch relies on its maintainers and users.
+- **[Gentoo](@/gentoo.md):** both roll, but Gentoo normally builds from source; Arch ships binaries and keeps source builds optional.
 
 ## Personality
 

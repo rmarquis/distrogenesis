@@ -15,7 +15,7 @@ reviewed = 2026-12-19
 
 ## Overview
 
-Slackware, which Patrick Volkerding first released in 1993, is the oldest Linux distribution still maintained. It stays close to traditional Unix: plain-text configuration, BSD-style init scripts, and packages that are simple tarballs, with no automatic dependency resolution. Slackware expects users to know what they install. In return, it changes very little from one release to the next.
+Slackware, which Patrick Volkerding first released in 1993, is the oldest Linux distribution still maintained. It stays close to traditional Unix: plain-text configuration, BSD-style init scripts, and packages that are simple tarballs, with no automatic dependency resolution. Slackware expects users to know what they install. In return, it changes little from one release to the next.
 
 ## Development model
 
@@ -23,7 +23,7 @@ Slackware, which Patrick Volkerding first released in 1993, is the oldest Linux 
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-Development happens in **-current**, a public tree that Volkerding updates continuously and documents in a single changelog. There is no schedule: when -current feels finished, it is released. Almost six years passed between Slackware 14.2 (2016) and 15.0 (2022). Each release then receives security updates for many years, so several old releases are often patched at the same time.
+Development happens in **-current**, a public tree that Volkerding updates continuously and documents in a single changelog. It follows no schedule: when -current feels finished, it is released. Almost six years passed between Slackware 14.2 (2016) and 15.0 (2022). Each release then receives security updates for many years, so several old releases are often patched at the same time.
 
 ## Governance
 
@@ -54,8 +54,8 @@ Volkerding began Slackware to fix bugs in the Softlanding Linux System, one of t
 ## Compared with
 
 - **[Debian](@/debian.md):** both release "when it's ready", but Debian relies on a release team and rules, Slackware on one person's judgment.
-- **[Arch](@/arch.md):** both value simplicity, but Arch ships updates daily, while Slackware freezes for years.
-- **[Gentoo](@/gentoo.md):** both expect users to understand their system, but Gentoo resolves dependencies automatically, while Slackware leaves them to you.
+- **[Arch](@/arch.md):** both value simplicity, but Arch ships updates daily; Slackware freezes for years.
+- **[Gentoo](@/gentoo.md):** both expect users to understand their system, but Gentoo resolves dependencies automatically; Slackware leaves them to you.
 
 ## Personality
 

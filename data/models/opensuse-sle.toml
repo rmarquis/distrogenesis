@@ -1,6 +1,6 @@
 # openSUSE and SUSE Linux Enterprise share one diagram: one pipeline, a shared core.
 # Groups: "opensuse", "sle".
-caption = "Factory feeds Tumbleweed continuously. A Factory snapshot becomes the SLE core, and Leap is built from the very same core binaries."
+caption = "Factory feeds Tumbleweed continuously. A Factory snapshot becomes the SLE core, and Leap is built from the same core binaries."
 
 links = [
   { from = "factory", to = "tw", x1 = 2, x2 = 2.4, gate = true },
