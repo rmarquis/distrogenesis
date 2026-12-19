@@ -809,14 +809,44 @@ figure.model {
     flex-shrink: 0;
 }
 
-// On a phone, stack the logo above the name so the column stays narrow
+// On a phone, each distribution becomes a block with labelled lines
 @media (max-width: 600px) {
-    .cmp-table .cmp-name {
-        display: block;
-    }
+    .cmp-table {
+        &, tbody, tr, td {
+            display: block;
+        }
 
-    .cmp-table .brand {
-        margin-bottom: 0.2rem;
+        thead {
+            display: none;
+        }
+
+        tr {
+            padding-block: 0.8rem;
+            border-bottom: 1px solid var(--rule);
+        }
+
+        td {
+            padding: 0.15rem 0;
+            border: 0;
+        }
+
+        td:first-child {
+            padding: 0 0 0.3rem;
+            font-size: 1.05rem;
+        }
+
+        td[data-label] {
+            display: grid;
+            grid-template-columns: 5rem 1fr;
+        }
+
+        td[data-label]::before {
+            content: attr(data-label);
+            font-family: $sans;
+            font-size: 0.8rem;
+            line-height: 1.9;
+            color: var(--muted);
+        }
     }
 }
 
