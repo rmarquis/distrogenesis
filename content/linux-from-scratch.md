@@ -55,6 +55,17 @@ Gerard Beekmans found existing distributions hard to understand, so he built his
 - **Arch:** Arch's minimal install teaches you the system; LFS goes further and has you build the system itself.
 - **Slackware:** both are simple and traditional, but Slackware gives you binaries and security updates.
 
+## Sources
+
+Official documentation:
+
+- [About LFS](https://www.linuxfromscratch.org/lfs/)
+- [The book](https://www.linuxfromscratch.org/lfs/view/stable-systemd/)
+- [Foreword: how LFS began](https://www.linuxfromscratch.org/lfs/view/stable/prologue/foreword.html)
+- [Release news](https://www.linuxfromscratch.org/news.html)
+- [Beyond LFS](https://www.linuxfromscratch.org/blfs/)
+- [Automated LFS and jhalfs](https://www.linuxfromscratch.org/alfs/)
+
 ## Personality
 
 {{ <character slug="linux-from-scratch" /> }}

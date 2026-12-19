@@ -56,6 +56,19 @@ Fedora replaced the free Red Hat Linux in 2003, when Red Hat split its offering 
 - **Ubuntu:** both release every six months, but Ubuntu adds an LTS release every two years; Fedora has none.
 - **Arch:** both ship new software early, but Fedora batches it into versioned releases, while Arch delivers it continuously.
 
+## Sources
+
+Official documentation:
+
+- [Release life cycle](https://docs.fedoraproject.org/en-US/releases/lifecycle/)
+- [Submitting a Change](https://docs.fedoraproject.org/en-US/program_management/changes_guide/)
+- [Updates policy](https://docs.fedoraproject.org/en-US/fesco/Updates_Policy/)
+- [Release criteria](https://fedoraproject.org/wiki/Fedora_Release_Criteria)
+- [Go/No-Go meeting](https://fedoraproject.org/wiki/Go_No_Go_Meeting)
+- [Fedora Council](https://docs.fedoraproject.org/en-US/council/)
+- [FESCo](https://docs.fedoraproject.org/en-US/fesco/)
+- [Past release schedules](https://fedoraproject.org/wiki/Releases/HistoricalSchedules)
+
 ## Personality
 
 {{ <character slug="fedora" /> }}

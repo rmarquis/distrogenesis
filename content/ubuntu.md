@@ -56,6 +56,16 @@ In 2004, Shuttleworth gathered a team of Debian developers to ship a desktop Lin
 - **Fedora:** both release every six months, but Fedora has no long-term releases.
 - **RHEL:** both promise about ten years of support, but the first five years of Ubuntu LTS updates are free for everyone.
 
+## Sources
+
+Official documentation:
+
+- [Release cycle and support](https://ubuntu.com/about/release-cycle)
+- [How a release is made](https://ubuntu.com/project/docs/release-team/release-cycle/)
+- [Proposed migration](https://ubuntu.com/project/docs/how-ubuntu-is-made/processes/proposed-migration/)
+- [Stable Release Updates](https://ubuntu.com/project/docs/SRU/stable-release-updates/)
+- [Governance](https://ubuntu.com/community/docs/governance)
+
 ## Personality
 
 {{ <character slug="ubuntu" /> }}

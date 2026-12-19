@@ -56,6 +56,18 @@ Daniel Robbins began the project in 1999 as Enoch Linux, renamed it after the ge
 - **NixOS:** both build from source recipes, but NixOS makes builds reproducible and caches the results for everyone.
 - **Linux From Scratch:** both compile everything, but Gentoo automates the work that LFS teaches you to do by hand.
 
+## Sources
+
+Official documentation:
+
+- [About Gentoo](https://www.gentoo.org/get-started/about/)
+- [USE flags](https://wiki.gentoo.org/wiki/USE_flag)
+- [Stable requests](https://wiki.gentoo.org/wiki/Stable_request)
+- [Council (GLEP 39)](https://www.gentoo.org/glep/glep-0039.html)
+- [Quality Assurance project](https://wiki.gentoo.org/wiki/Project:Quality_Assurance)
+- [Gentoo and SPI](https://www.gentoo.org/news/2024/04/10/SPI-associated-project.html)
+- [Binary packages](https://www.gentoo.org/news/2023/12/29/Gentoo-binary.html)
+
 ## Personality
 
 {{ <character slug="gentoo" /> }}

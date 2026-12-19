@@ -56,6 +56,19 @@ Nix began as research into reliable software deployment. NixOS followed as a stu
 - **Arch:** nixos-unstable is as current as Arch, but it applies each update atomically and lets you roll it back.
 - **Alpine:** both release every six months, but NixOS supports each release for months rather than years.
 
+## Sources
+
+Official documentation:
+
+- [How Nix works](https://nixos.org/guides/how-nix-works/)
+- [NixOS manual](https://nixos.org/manual/nixos/stable/)
+- [Channel branches](https://wiki.nixos.org/wiki/Channel_branches)
+- [Community and governance](https://nixos.org/community/)
+- [Testing in virtual machines](https://nix.dev/tutorials/nixos/integration-testing-using-virtual-machines.html)
+- [Reproducible builds](https://reproducible.nixos.org/)
+- [Research](https://nixos.org/research/)
+- [NixOS 13.10 announcement](https://nixos.org/blog/announcements/2013/nixos-1310/)
+
 ## Personality
 
 {{ <character slug="nixos" /> }}
