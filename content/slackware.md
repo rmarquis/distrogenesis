@@ -53,9 +53,9 @@ Volkerding began Slackware to fix bugs in the Softlanding Linux System, one of t
 
 ## Compared with
 
-- **Debian:** both release "when it's ready", but Debian relies on a release team and rules, Slackware on one person's judgment.
-- **Arch:** both value simplicity, but Arch ships updates daily, while Slackware freezes for years.
-- **Gentoo:** both expect users to understand their system, but Gentoo resolves dependencies automatically, while Slackware leaves them to you.
+- **[Debian](@/debian.md):** both release "when it's ready", but Debian relies on a release team and rules, Slackware on one person's judgment.
+- **[Arch](@/arch.md):** both value simplicity, but Arch ships updates daily, while Slackware freezes for years.
+- **[Gentoo](@/gentoo.md):** both expect users to understand their system, but Gentoo resolves dependencies automatically, while Slackware leaves them to you.
 
 ## Personality
 

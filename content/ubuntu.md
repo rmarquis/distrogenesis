@@ -53,9 +53,9 @@ In 2004, Shuttleworth gathered a team of Debian developers to ship a desktop Lin
 
 ## Compared with
 
-- **Debian:** both use the same packages and tools, but Ubuntu releases on a fixed calendar, Debian "when it's ready".
-- **Fedora:** both release every six months, but Fedora has no long-term releases.
-- **RHEL:** both promise about ten years of support, but the first five years of Ubuntu LTS updates are free for everyone.
+- **[Debian](@/debian.md):** both use the same packages and tools, but Ubuntu releases on a fixed calendar, Debian "when it's ready".
+- **[Fedora](@/fedora.md):** both release every six months, but Fedora has no long-term releases.
+- **[RHEL](@/rhel.md):** both promise about ten years of support, but the first five years of Ubuntu LTS updates are free for everyone.
 
 ## Personality
 

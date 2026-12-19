@@ -53,9 +53,9 @@ Nix began as research into reliable software deployment. NixOS followed as a stu
 
 ## Compared with
 
-- **Gentoo:** both build from recipes, but NixOS caches the binaries and isolates each build to make it repeatable.
-- **Arch:** nixos-unstable is as current as Arch, but it applies each update atomically and lets you roll it back.
-- **Alpine:** both release every six months, but NixOS supports each release for months rather than years.
+- **[Gentoo](@/gentoo.md):** both build from recipes, but NixOS caches the binaries and isolates each build to make it repeatable.
+- **[Arch](@/arch.md):** nixos-unstable is as current as Arch, but it applies each update atomically and lets you roll it back.
+- **[Alpine](@/alpine.md):** both release every six months, but NixOS supports each release for months rather than years.
 
 ## Personality
 

@@ -52,9 +52,9 @@ Gerard Beekmans found existing distributions hard to understand, so he built his
 
 ## Compared with
 
-- **Gentoo:** both compile everything, but Gentoo automates the work with Portage, while LFS has you do it by hand.
-- **Arch:** Arch's minimal install teaches you the system; LFS goes further and has you build the system itself.
-- **Slackware:** both are simple and traditional, but Slackware gives you binaries and security updates.
+- **[Gentoo](@/gentoo.md):** both compile everything, but Gentoo automates the work with Portage, while LFS has you do it by hand.
+- **[Arch](@/arch.md):** Arch's minimal install teaches you the system; LFS goes further and has you build the system itself.
+- **[Slackware](@/slackware.md):** both are simple and traditional, but Slackware gives you binaries and security updates.
 
 ## Personality
 
