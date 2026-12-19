@@ -7,6 +7,12 @@
   <div class="distro-header-logo">{{ <brand_logo file={page.extra.logo} label={page.extra.logo_alt} /> }}</div>
   <div>
     <div class="distro-header-phrase">“{{ page.extra.motto }}”</div>
+    {%- set d = load_data(path="data/characters.toml") -%}
+    {%- for c in d.characters -%}
+    {%- if c.slug == page.slug %}
+    <div class="distro-header-by">— <a href="#personality">{{ c.name }}</a>, {{ page.title | split(pat=" (") | first }} if it were a person</div>
+    {%- endif -%}
+    {%- endfor %}
     <div class="distro-header-meta">
       {% if page.extra.website %}<div><a href="{{ page.extra.website }}" title="Official website">{{ page.extra.website | split(pat="/") | nth(n=2) }}</a></div>{% endif %}
     </div>
