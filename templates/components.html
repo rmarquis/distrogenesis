@@ -256,6 +256,7 @@
 {%- set d = load_data(path = "data/characters.toml") -%}
 {%- for c in d.characters -%}
 {%- if c.slug == slug -%}
+<p class="character-note">Fictional and AI-generated, like the quote at the top of the page. <a href="{{ get_url(path='characters/', trailing_slash=true) }}">About the characters</a></p>
 <div class="character-card">
 <div class="character-portrait"><a href="{{ get_url(path = 'pics/' ~ c.portrait) }}" title="Open the full-size portrait">{{ <portrait file={c.portrait} name={c.name} /> }}</a></div>
 <div class="character-description">
