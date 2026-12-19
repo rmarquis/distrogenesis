@@ -2,7 +2,7 @@
 caption = "The unstable channel advances only when Hydra's tests pass. Every May and November, a stable branch is cut and supported for about seven months."
 
 links = [
-  { from = "master", to = "unstable", x1 = 1, x2 = 1.4, label = "Hydra tests", gate = true },
+  { from = "master", to = "unstable", x1 = 1, x2 = 1.4, label = "Hydra tests", short = "Hydra", gate = true },
   { from = "master", to = "unstable", x1 = 13, x2 = 13.4, gate = true },
   { from = "master", to = "unstable", x1 = 25, x2 = 25.4, gate = true },
   { from = "master", to = "unstable", x1 = 37, x2 = 37.4, gate = true },
@@ -38,7 +38,7 @@ label = "nixos-YY.05 / YY.11"
 kind = "track"
 rows = 2
 bars = [
-  { row = 0, from = 5, to = 12, label = "YY.05" }, { row = 1, from = 11, to = 18, label = "YY.11" },
+  { row = 0, from = 5, to = 12, label = "YY.05", short = ".05" }, { row = 1, from = 11, to = 18, label = "YY.11", short = ".11" },
   { row = 0, from = 17, to = 24 }, { row = 1, from = 23, to = 30 },
   { row = 0, from = 29, to = 36 }, { row = 1, from = 35, to = 42 },
   { row = 0, from = 41, to = 48 }, { row = 1, from = 47, to = 54 },

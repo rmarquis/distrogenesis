@@ -18,13 +18,31 @@
 
   Data lives in data/models/<name>.toml. `focus` greys out every lane whose
   `group` differs, so two related pages can share one diagram.
+
+  Each diagram is drawn twice, and main.scss shows the one that fits: the wide
+  drawing puts the lane labels on the left, the narrow one above the lanes.
+  A bar or link may set `short`, a shorter label for the narrow drawing;
+  a link may set `narrow_dy` to move its label down there (51 = one lane).
 #}
 {% component model(m, focus = "", caption = "", compact = false) %}
+{%- set cap = caption or m.caption -%}
+<figure class="model{{ ' compact' if compact else '' }}">
+{{ <model_svg m={m} focus={focus} cap={cap} /> }}
+{{ <model_svg m={m} focus={focus} cap={cap} narrow={true} /> }}
+{%- if not compact -%}
+<figcaption>{{ cap }}</figcaption>
+{%- endif -%}
+</figure>
+{% endcomponent model %}
+
+{% component model_svg(m, focus, cap, narrow = false) %}
 {%- set W = 72 -%}
-{%- set X0 = 150 -%}
-{%- set PX = 8 -%}
+{%- set X0 = 2 if narrow else 150 -%}
+{%- set PX = 4.7 if narrow else 8 -%}
 {%- set ROW = 20 -%}
-{%- set PAD = 12 -%}
+{%- set PAD = 31 if narrow else 12 -%}
+{%- set LEAD = 21 if narrow else 6 -%}
+{%- set XMAX = X0 + W * PX + (9 if narrow else 14) -%}
 {%- set_global tops = [] -%}
 {%- set_global acc = 4 -%}
 {%- for l in m.lanes -%}
@@ -33,17 +51,13 @@
 {%- endfor -%}
 {%- set AXIS = acc + 6 -%}
 {%- set H = AXIS + 20 -%}
-{%- set cap = caption or m.caption -%}
-<figure class="model{{ ' compact' if compact else '' }}">
-{%- if not compact -%}<p class="scroll-hint" aria-hidden="true">Scroll sideways to see all six years.</p>{%- endif -%}
-<svg viewBox="0 0 {{ X0 + W * PX + 14 }} {{ H }}" role="img" aria-label="{{ cap }}">
+<svg class="{{ 'narrow' if narrow else 'wide' }}" viewBox="0 0 {{ XMAX }} {{ H }}" role="img" aria-label="{{ cap }}">
 {%- for l in m.lanes -%}
-{%- set top = tops[loop.index0] + PAD / 2 -%}
+{%- set top = tops[loop.index0] + LEAD -%}
 {%- set yc = top + ROW / 2 -%}
 {%- set kind = l.kind or "rolling" -%}
 {%- set dim = focus != "" and (l.group or "") != focus -%}
 <g class="lane {{ kind }}{{ ' dim' if dim else '' }}">
-<text class="lane-label" x="0" y="{{ yc + 4 }}">{{ l.label }}</text>
 {%- if kind != "track" -%}
 {%- set lx1 = X0 + (l.from or 0) * PX -%}
 {%- set lx2 = X0 + (l.to or W) * PX -%}
@@ -58,24 +72,30 @@
 {%- set by = yc + (b.row or 0) * ROW -%}
 {%- set bx = X0 + b.from * PX -%}
 {%- set style = b.style or "" -%}
+{%- set blabel = b.short if narrow and b.short else (b.label or "") -%}
 {%- if b.to == b.from -%}
 <polygon class="bar point" points="{{ bx }},{{ by - 5 }} {{ bx + 5 }},{{ by }} {{ bx }},{{ by + 5 }} {{ bx - 5 }},{{ by }}"/>
-{%- if b.label -%}<text class="bar-label out" x="{{ bx + 8 }}" y="{{ by + 4 }}">{{ b.label }}</text>{%- endif -%}
+{%- if blabel -%}<text class="bar-label out" x="{{ bx + 8 }}" y="{{ by + 4 }}">{{ blabel }}</text>{%- endif -%}
 {%- else -%}
 {%- set bto = b.to if b.to < W else W -%}
 {%- set bw = (bto - b.from) * PX -%}
 {%- if style == "roll" -%}
 <line class="roll" x1="{{ bx }}" y1="{{ by }}" x2="{{ bx + bw }}" y2="{{ by }}"/>
 {%- if b.to >= W -%}<polygon class="head" points="{{ bx + bw }},{{ by - 4 }} {{ bx + bw + 8 }},{{ by }} {{ bx + bw }},{{ by + 4 }}"/>{%- endif -%}
-{%- if b.label -%}<text class="bar-label out" x="{{ bx + 2 }}" y="{{ by - 4 }}">{{ b.label }}</text>{%- endif -%}
+{#- Narrow: at the end of the line, clear of the lane label. -#}
+{%- if blabel -%}<text class="bar-label out" x="{{ bx + bw if narrow else bx + 2 }}" y="{{ by - 4 }}" text-anchor="{{ 'end' if narrow else 'start' }}">{{ blabel }}</text>{%- endif -%}
 {%- else -%}
 <rect class="bar {{ style }}" x="{{ bx }}" y="{{ by - 7 }}" width="{{ bw }}" height="14"/>
 {%- if b.to > W -%}<polygon class="bar-more {{ style }}" points="{{ bx + bw }},{{ by - 7 }} {{ bx + bw + 6 }},{{ by }} {{ bx + bw }},{{ by + 7 }}"/>{%- endif -%}
-{%- if b.label -%}
-{%- if bw >= (b.label | length) * 6.6 + 6 -%}
-<text class="bar-label in {{ style }}" x="{{ bx + 3 }}" y="{{ by + 4 }}">{{ b.label }}</text>
+{%- if blabel -%}
+{%- if bw >= (blabel | length) * 6.6 + 6 -%}
+<text class="bar-label in {{ style }}" x="{{ bx + 3 }}" y="{{ by + 4 }}">{{ blabel }}</text>
+{%- elif narrow and style == "freeze" -%}
+<text class="bar-label out" x="{{ bx }}" y="{{ by - 11 }}">{{ blabel }}</text>
+{%- elif narrow and bto >= W -%}
+<text class="bar-label out" x="{{ bx - 4 }}" y="{{ by + 4 }}" text-anchor="end">{{ blabel }}</text>
 {%- else -%}
-<text class="bar-label out" x="{{ bx + bw + 4 }}" y="{{ by + 4 }}">{{ b.label }}</text>
+<text class="bar-label out" x="{{ bx + bw + 4 }}" y="{{ by + 4 }}">{{ blabel }}</text>
 {%- endif -%}
 {%- endif -%}
 {%- endif -%}
@@ -88,10 +108,11 @@
 {%- endfor -%}
 {%- endfor -%}
 {%- for n in l.notes or [] -%}
-<text class="note" x="{{ X0 + n.x * PX }}" y="{{ yc - 6 + (n.row or 0) * ROW }}">{{ n.text }}</text>
+<text class="note" x="{{ XMAX if narrow else X0 + n.x * PX }}" y="{{ yc - 6 + (n.row or 0) * ROW }}" text-anchor="{{ 'end' if narrow else 'start' }}">{{ n.text }}</text>
 {%- endfor -%}
 </g>
 {%- endfor -%}
+{%- set_global linklabels = [] -%}
 {%- for k in m.links or [] -%}
 {%- set_global y1 = 0 -%}
 {%- set_global y2 = 0 -%}
@@ -99,11 +120,11 @@
 {%- set_global dim2 = false -%}
 {%- for l in m.lanes -%}
 {%- if l.id == k.from -%}
-{%- set_global y1 = tops[loop.index0] + PAD / 2 + ROW / 2 + (k.from_row or 0) * ROW + 7 -%}
+{%- set_global y1 = tops[loop.index0] + LEAD + ROW / 2 + (k.from_row or 0) * ROW + 7 -%}
 {%- set_global dim1 = focus != "" and (l.group or "") != focus -%}
 {%- endif -%}
 {%- if l.id == k.to -%}
-{%- set_global y2 = tops[loop.index0] + PAD / 2 + ROW / 2 + (k.to_row or 0) * ROW - 8 -%}
+{%- set_global y2 = tops[loop.index0] + LEAD + ROW / 2 + (k.to_row or 0) * ROW - 8 -%}
 {%- set_global dim2 = focus != "" and (l.group or "") != focus -%}
 {%- endif -%}
 {%- endfor -%}
@@ -118,22 +139,31 @@
 <rect class="gate" x="{{ gx - 4.5 }}" y="{{ y1 - 1 }}" width="9" height="9"/>
 <path class="check" d="M{{ gx - 2.5 }},{{ y1 + 3.5 }} l2,2 l3.2,-4"/>
 {%- endif -%}
-{%- if k.label -%}<text class="link-label" x="{{ X0 + k.lx * PX if k.lx else (x1 if x1 > x2 else x2) + (8 if k.gate else 5) }}" y="{{ y1 + (8 if k.gate else 11) }}">{{ k.label }}</text>{%- endif -%}
 </g>
+{%- if k.label -%}
+{%- set klabel = k.short if narrow and k.short else k.label -%}
+{%- set kx = X0 + k.lx * PX if k.lx else (x1 if x1 > x2 else x2) + (8 if k.gate else 5) -%}
+{%- set flip = narrow and kx + (klabel | length) * 6 > XMAX -%}
+{%- set_global linklabels = [...linklabels, {"text": klabel, "x": (x1 - 5) if flip else kx, "y": y1 + (8 if k.gate else 11) + ((k.narrow_dy or 0) if narrow else 0), "end": flip, "dim": dim1 and dim2}] -%}
+{%- endif -%}
+{%- endfor -%}
+{#- Labels last, so that arrows pass behind them. -#}
+{%- for t in linklabels -%}
+<text class="link-label{{ ' dim' if t.dim else '' }}" x="{{ t.x }}" y="{{ t.y }}" text-anchor="{{ 'end' if t.end else 'start' }}">{{ t.text }}</text>
+{%- endfor -%}
+{%- for l in m.lanes -%}
+{%- set yc = tops[loop.index0] + LEAD + ROW / 2 -%}
+<text class="lane-label{{ ' dim' if focus != "" and (l.group or "") != focus else '' }}" x="0" y="{{ yc - 15 if narrow else yc + 4 }}">{{ l.label }}</text>
 {%- endfor -%}
 <g class="axis">
 <line x1="{{ X0 }}" y1="{{ AXIS }}" x2="{{ X0 + W * PX }}" y2="{{ AXIS }}"/>
 {%- for yr in range(start = 0, end = 7) -%}
 <line x1="{{ X0 + yr * 12 * PX }}" y1="{{ AXIS }}" x2="{{ X0 + yr * 12 * PX }}" y2="{{ AXIS + 4 }}"/>
-<text x="{{ X0 + yr * 12 * PX }}" y="{{ AXIS + 15 }}" text-anchor="middle">{{ yr ~ ' yr' if yr > 0 else '0' }}</text>
+<text x="{{ X0 + yr * 12 * PX }}" y="{{ AXIS + 15 }}" text-anchor="{{ 'middle' if not narrow else ('start' if yr == 0 else ('end' if yr == 6 else 'middle')) }}">{{ yr ~ ' yr' if yr > 0 else '0' }}</text>
 {%- endfor -%}
 </g>
 </svg>
-{%- if not compact -%}
-<figcaption>{{ cap }}</figcaption>
-{%- endif -%}
-</figure>
-{% endcomponent model %}
+{% endcomponent model_svg %}
 
 {#
   Legend for the model diagrams. Given a model, it lists only the symbols that
@@ -174,19 +204,26 @@
 
 {#
   Lineage strip (home page): one lane per distribution on a shared time axis,
-  with branches from parent lanes. Data: data/lineage.toml.
+  with branches from parent lanes. Data: data/lineage.toml. Drawn twice, like
+  the model diagrams.
 #}
 {% component lineage(d) %}
-{%- set L = 14 -%}
-{%- set PX = 19 -%}
+<figure class="map lineage">
+{{ <lineage_svg d={d} /> }}
+{{ <lineage_svg d={d} narrow={true} /> }}
+<figcaption>{{ d.caption }}</figcaption>
+</figure>
+{% endcomponent lineage %}
+
+{% component lineage_svg(d, narrow = false) %}
+{%- set L = 11 if narrow else 14 -%}
+{%- set PX = 9.4 if narrow else 19 -%}
 {%- set ROW = 26 -%}
 {%- set TOP = 8 -%}
 {%- set S = 16 -%}
 {%- set XE = L + (d.end - d.start) * PX -%}
 {%- set AX = TOP + (d.lanes | length) * ROW + 4 -%}
-<figure class="map lineage">
-<p class="scroll-hint" aria-hidden="true">Scroll sideways to see the whole chart.</p>
-<svg viewBox="0 0 {{ XE + 16 }} {{ AX + 22 }}" role="group" aria-label="{{ d.caption }}">
+<svg class="{{ 'narrow' if narrow else 'wide' }}" viewBox="0 0 {{ XE + (9 if narrow else 16) }} {{ AX + 22 }}" role="group" aria-label="{{ d.caption }}">
 <g class="grid">
 {%- for y in range(start = 1995, end = d.end, step_by = 5) -%}
 {%- set gx = L + (y - d.start) * PX -%}
@@ -207,6 +244,9 @@
 {%- set y = TOP + loop.index0 * ROW + ROW - 6 -%}
 {%- set x0 = L + ((l.pre_from or l.from) - d.start) * PX -%}
 {%- set x1 = L + (l.from - d.start) * PX -%}
+{#- The name follows the earlier name when the dashed segment is too short for it. -#}
+{%- set xp = x0 + 18 + ((l.pre_label or "") | length) * 6.4 -%}
+{%- set xn = (xp if narrow and xp > x1 + 12 else x1 + 12) if l.pre_from else x0 + 12 -%}
 <a href="{{ get_url(path = l.slug ~ '/', trailing_slash = true) }}" class="pt">
 <title>{{ l.name }}</title>
 {%- if l.pre_from -%}
@@ -215,15 +255,13 @@
 {%- endif -%}
 <line class="life" x1="{{ x1 }}" y1="{{ y }}" x2="{{ XE }}" y2="{{ y }}"/>
 <polygon class="head" points="{{ XE }},{{ y - 3.5 }} {{ XE + 7 }},{{ y }} {{ XE }},{{ y + 3.5 }}"/>
-<text x="{{ (x1 + 12) if l.pre_from else (x0 + 12) }}" y="{{ y - 5 }}">{{ l.name }}</text>
+<text x="{{ xn }}" y="{{ y - 5 }}">{{ l.name }}</text>
 <circle class="plate" cx="{{ x0 }}" cy="{{ y }}" r="{{ S / 2 + 2 }}"/>
 <use class="brand-{{ l.logo | replace(from=".svg", to="") }}" href="{{ get_url(path = 'logos/' ~ l.logo) }}#logo" transform="translate({{ x0 - S / 2 }} {{ y - S / 2 }}) scale({{ S / 24 }})"/>
 </a>
 {%- endfor -%}
 </svg>
-<figcaption>{{ d.caption }}</figcaption>
-</figure>
-{% endcomponent lineage %}
+{% endcomponent lineage_svg %}
 
 {#
   Distribution logo, coloured by the .brand-* rules in main.scss so it follows

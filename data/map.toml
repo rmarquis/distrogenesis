@@ -8,6 +8,7 @@
 #          y = how much the user builds (0 = turnkey, 10 = everything from source).
 #
 # Label placement: ldx/ldy offset in pixels from the point, anchor start|end|middle.
+# `narrow` replaces these settings (and, in the cadence chart, the name) on small screens.
 
 [cadence]
 caption = "Distributions that release often support each release briefly; long support needs slow releases. RHEL and SLE get both by building on a fast community upstream."
@@ -28,6 +29,7 @@ page = "linux-from-scratch.md"
 x = 6
 y = 0
 row = 1
+ldx = 8
 
 [[cadence.points]]
 name = "NixOS"
@@ -42,9 +44,8 @@ name = "Ubuntu (interim)"
 page = "ubuntu.md"
 x = 6
 y = 0.75
-ldx = -8
+ldx = 8
 ldy = 4
-anchor = "end"
 
 [[cadence.points]]
 name = "Fedora"
@@ -59,17 +60,17 @@ name = "Alpine"
 page = "alpine.md"
 x = 6
 y = 2
-ldx = -8
-ldy = 4
-anchor = "end"
+ldx = 0
+ldy = -9
+anchor = "middle"
 
 [[cadence.points]]
 name = "openSUSE Leap"
 page = "opensuse.md"
 x = 12
 y = 2
-ldx = 16
-ldy = 22
+ldx = 8
+ldy = 16
 
 [[cadence.points]]
 name = "Debian"
@@ -105,6 +106,7 @@ approx = true
 ldx = -8
 ldy = -8
 anchor = "end"
+narrow = { name = "SLE", ldx = 0, ldy = -9, anchor = "middle" }
 
 [[cadence.points]]
 name = "Slackware"
@@ -145,6 +147,7 @@ page = "rhel.md"
 logo = "redhat.svg"
 x = 0.8
 y = 1.6
+narrow = { ldx = -4 }
 
 [[compass.points]]
 name = "SLE"
@@ -159,6 +162,7 @@ page = "slackware.md"
 logo = "slackware.svg"
 x = 0.6
 y = 5.5
+narrow = { ldx = 14 }
 
 [[compass.points]]
 name = "LFS"
@@ -216,6 +220,7 @@ logo = "debian.svg"
 x = 9.6
 y = 3.4
 ldx = -6
+narrow = { ldx = -13 }
 
 # Values grid: one main priority (`first`) and at most two secondary ones (`also`),
 # each spelled as in `columns`. Rows are in the site's order.

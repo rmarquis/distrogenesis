@@ -574,35 +574,28 @@ details.prompt {
     }
 }
 
-// Wide figures scroll sideways on small screens. A shaded edge shows that there
-// is more to see: the page-coloured layers move with the content and cover it
-// once that side is reached.
-@mixin scroll-edges {
-    overflow-x: auto;
-
-    @media (max-width: 48.4rem) {
-        background:
-            linear-gradient(to right, var(--bg) 40%, transparent) left / 2rem 100% no-repeat local,
-            linear-gradient(to left, var(--bg) 40%, transparent) right / 2rem 100% no-repeat local,
-            linear-gradient(to right, var(--rule), transparent) left / 0.9rem 100% no-repeat scroll,
-            linear-gradient(to left, var(--rule), transparent) right / 0.9rem 100% no-repeat scroll;
-    }
-}
-
-.scroll-hint {
+// Charts are drawn twice: a wide version, and a narrow one for small screens
+svg.narrow {
     display: none;
-    margin: 0 0 0.6rem;
-    font-family: $sans;
-    font-size: 0.8rem;
-    color: var(--muted);
 }
 
 @media (max-width: 48.4rem) {
-    .scroll-hint {
-        display: block;
-        position: sticky;
-        left: 0;
+    svg.wide {
+        display: none;
     }
+
+    svg.narrow {
+        display: block;
+        max-width: 30rem;
+    }
+}
+
+// Clear the lines that pass behind a label
+@mixin halo {
+    paint-order: stroke;
+    stroke: var(--bg);
+    stroke-width: 4px;
+    stroke-linejoin: round;
 }
 
 // Development-model diagrams (templates/components.html)
@@ -611,12 +604,9 @@ figure.model {
     margin: 1.5rem 0 1.25rem;
     padding: 0.9rem 0 0.4rem;
     border-block: 1px solid var(--rule);
-    @include scroll-edges;
 
     svg {
-        display: block;
         width: 100%;
-        min-width: 46rem;
         height: auto;
         font-family: $sans;
     }
@@ -626,8 +616,6 @@ figure.model {
         font-size: 0.88rem;
         font-style: italic;
         color: var(--muted);
-        position: sticky;
-        left: 0;
     }
 
     &.compact {
@@ -742,6 +730,21 @@ figure.model {
         font-size: 11.5px;
         font-style: italic;
         fill: var(--muted);
+    }
+
+    .narrow {
+        .lane-label,
+        .link-label,
+        .bar-label.out {
+            @include halo;
+        }
+
+        // Grey out the text only, so that its halo still hides the arrows
+        .lane-label.dim,
+        .link-label.dim {
+            opacity: 1;
+            fill-opacity: 0.3;
+        }
     }
 
     .dim {
@@ -958,12 +961,9 @@ figure.map {
     margin: 1.25rem 0 2rem;
     padding: 0.9rem 0 0.4rem;
     border-block: 1px solid var(--rule);
-    @include scroll-edges;
 
     svg {
-        display: block;
         width: 100%;
-        min-width: 42rem;
         height: auto;
         font-family: $sans;
     }
@@ -973,8 +973,6 @@ figure.map {
         font-size: 0.88rem;
         font-style: italic;
         color: var(--muted);
-        position: sticky;
-        left: 0;
     }
 
     .grid line {
@@ -1044,13 +1042,14 @@ figure.map {
     }
 }
 
-// Clear the lines that pass behind a label
 figure.map.compass .pt text,
+figure.map.cadence .pt text,
 figure.map .link text {
-    paint-order: stroke;
-    stroke: var(--bg);
-    stroke-width: 4px;
-    stroke-linejoin: round;
+    @include halo;
+}
+
+figure.map.cadence .in-band text {
+    stroke: var(--card);
 }
 
 // One point, and one label, for several distributions
@@ -1234,16 +1233,11 @@ figure.map.lineage {
     }
 }
 
-// Values grid on the map page
+// Values grid on the map page. On small screens the headers turn vertical.
 figure.values {
     margin: 1.25rem 0 2rem;
 
-    .values-scroll {
-        @include scroll-edges;
-    }
-
     table {
-        min-width: 44rem;
         margin: 0;
         table-layout: fixed;
     }
@@ -1261,14 +1255,10 @@ figure.values {
         vertical-align: bottom;
     }
 
-    // Stays in view when the grid scrolls sideways on a phone
     th:first-child {
-        position: sticky;
-        left: 0;
         width: 8.5rem;
         padding-left: 0;
         text-align: left;
-        background-color: var(--bg);
     }
 
     tbody th {
@@ -1297,6 +1287,21 @@ figure.values {
         font-size: 0.88rem;
         font-style: italic;
         color: var(--muted);
+    }
+}
+
+@media (max-width: 48.4rem) {
+    figure.values {
+        th:first-child {
+            width: 7.6rem;
+        }
+
+        thead th:not(:first-child) span {
+            display: inline-block;
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+            white-space: nowrap;
+        }
     }
 }
 

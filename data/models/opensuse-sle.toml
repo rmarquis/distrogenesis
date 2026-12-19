@@ -8,7 +8,7 @@ links = [
   { from = "factory", to = "tw", x1 = 30, x2 = 30.4, label = "openQA", gate = true },
   { from = "factory", to = "tw", x1 = 44, x2 = 44.4, gate = true },
   { from = "factory", to = "tw", x1 = 58, x2 = 58.4, gate = true },
-  { from = "factory", to = "sle", x1 = 5, x2 = 8, label = "snapshot" },
+  { from = "factory", to = "sle", x1 = 5, x2 = 8, label = "snapshot", narrow_dy = 51 },
   { from = "sle", to = "leap", x1 = 10, to_row = 0, label = "same binaries" },
   { from = "sle", to = "leap", x1 = 22, to_row = 1 },
   { from = "sle", to = "leap", x1 = 34, to_row = 0 },
