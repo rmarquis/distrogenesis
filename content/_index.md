@@ -81,16 +81,16 @@ By family, oldest first.
     <div class="distro-tag">Simple, rolling, do-it-yourself</div>
     <span class="distro-category">Independent Foundation</span>
   </a>
-  <a class="distro-card" href="nixos/">
-    <div class="distro-logo"><svg class="brand brand-nixos" viewBox="0 0 24 24" role="img" aria-label="NixOS logo"><use href="logos/nixos.svg#logo"/></svg></div>
-    <div class="distro-name">NixOS</div>
-    <div class="distro-tag">Declarative, reproducible systems</div>
-    <span class="distro-category">Independent Foundation</span>
-  </a>
   <a class="distro-card" href="alpine/">
     <div class="distro-logo"><svg class="brand brand-alpine" viewBox="0 0 24 24" role="img" aria-label="Alpine Linux logo"><use href="logos/alpine.svg#logo"/></svg></div>
     <div class="distro-name">Alpine Linux</div>
     <div class="distro-tag">Tiny and secure; popular in containers</div>
+    <span class="distro-category">Independent Foundation</span>
+  </a>
+  <a class="distro-card" href="nixos/">
+    <div class="distro-logo"><svg class="brand brand-nixos" viewBox="0 0 24 24" role="img" aria-label="NixOS logo"><use href="logos/nixos.svg#logo"/></svg></div>
+    <div class="distro-name">NixOS</div>
+    <div class="distro-tag">Declarative, reproducible systems</div>
     <span class="distro-category">Independent Foundation</span>
   </a>
 </div>

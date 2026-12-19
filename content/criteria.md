@@ -36,8 +36,8 @@ Most distributions adapt an existing one: they change the desktop, the defaults,
 {{ <distro_link slug="fedora" name="Fedora" /> }}
 {{ <distro_link slug="gentoo" name="Gentoo" /> }}
 {{ <distro_link slug="arch" name="Arch Linux" /> }}
-{{ <distro_link slug="nixos" name="NixOS" /> }}
 {{ <distro_link slug="alpine" name="Alpine Linux" /> }}
+{{ <distro_link slug="nixos" name="NixOS" /> }}
 </div>
 
 They meet the four core criteria. They may depend on upstream Linux sources, but not on another *distribution's* packaging, release engineering, or governance.

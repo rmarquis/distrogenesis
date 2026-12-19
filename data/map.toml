@@ -284,13 +284,13 @@ first = "Simplicity"
 also = ["New technology", "Control"]
 
 [[values.rows]]
-name = "NixOS"
-page = "nixos.md"
-first = "Automation"
-also = ["Control"]
-
-[[values.rows]]
 name = "Alpine"
 page = "alpine.md"
 first = "Simplicity"
 also = []
+
+[[values.rows]]
+name = "NixOS"
+page = "nixos.md"
+first = "Automation"
+also = ["Control"]

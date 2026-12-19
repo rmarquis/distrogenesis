@@ -78,15 +78,13 @@ logo = "arch.svg"
 from = 2002
 
 [[lanes]]
-name = "NixOS"
-slug = "nixos"
-logo = "nixos.svg"
-pre_from = 2003
-pre_label = "Nix"
-from = 2006
-
-[[lanes]]
 name = "Alpine Linux"
 slug = "alpine"
 logo = "alpine.svg"
 from = 2005
+
+[[lanes]]
+name = "NixOS"
+slug = "nixos"
+logo = "nixos.svg"
+from = 2006

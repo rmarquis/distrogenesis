@@ -74,15 +74,15 @@ trait = "Wants the whole model of the system, not the ceremony around it."
 bio = "A 26-year-old security researcher who wears only black and lives in a spare industrial loft. He reads the Arch Wiki the way other people read novels, and rebuilds his setup whenever he finds a cleaner idea. Zero would rather understand a system completely than have it just work, and most of his questions start with \"but why\"."
 
 [[characters]]
-slug = "nixos"
-name = "Dr. Adelaide \"Proof\" Chen"
-portrait = "nixos.png"
-trait = "Designs the whole system up front and wants it provably correct."
-bio = "A 34-year-old mathematician turned infrastructure engineer whose whiteboards are covered in dependency graphs. She paces in exact three-step lines when she thinks. Adelaide doesn't believe a system works until she can prove it, and she wants to rebuild it from scratch and get the same result every time."
-
-[[characters]]
 slug = "alpine"
 name = "River \"Compact\" Singh"
 portrait = "alpine.png"
 trait = "Disciplined, minimal and by the rules: one nod, then on to the next thing."
 bio = "A 27-year-old security engineer who lives in a 180-square-foot tiny house in the mountains and climbs on weekends. She owns nothing she doesn't use, answers with a single nod, and checks every exit when she walks into a room. For River, everything you add is something else to defend."
+
+[[characters]]
+slug = "nixos"
+name = "Dr. Adelaide \"Proof\" Chen"
+portrait = "nixos.png"
+trait = "Designs the whole system up front and wants it provably correct."
+bio = "A 34-year-old mathematician turned infrastructure engineer whose whiteboards are covered in dependency graphs. She paces in exact three-step lines when she thinks. Adelaide doesn't believe a system works until she can prove it, and she wants to rebuild it from scratch and get the same result every time."
