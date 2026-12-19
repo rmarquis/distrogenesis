@@ -244,6 +244,26 @@
 {% endcomponent logo_mark %}
 
 {#
+  Home page buttons to the three overview pages.
+#}
+{% component nav_cards() %}
+<nav class="nav-cards" aria-label="Overview pages">
+<a href="{{ get_url(path='compare/') }}">
+<svg viewBox="0 0 32 32" aria-hidden="true"><path class="bar" d="M3 6h14v5H3zM9 13.5h14v5H9zM15 21h14v5H15z"/></svg>
+<span><strong>Compare</strong><span>Development models, side by side</span></span>
+</a>
+<a href="{{ get_url(path='map/') }}">
+<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 4v23h23"/><circle cx="11" cy="20" r="2.4"/><circle cx="16" cy="11" r="2.4"/><circle cx="23" cy="16" r="2.4"/></svg>
+<span><strong>Map</strong><span>Lineage, release pace, control and values</span></span>
+</a>
+<a href="{{ get_url(path='criteria/') }}">
+<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 8l2.5 2.5L11 5.5M4 17l2.5 2.5L11 14.5M4 26l2.5 2.5L11 23.5M16 8h12M16 17h12M16 26h12"/></svg>
+<span><strong>Criteria</strong><span>Why these twelve, and not others</span></span>
+</a>
+</nav>
+{% endcomponent nav_cards %}
+
+{#
   Home page schematic: what every distribution does, then the three questions
   that set them apart. Plain HTML around small SVGs, so it stacks on a phone.
 #}

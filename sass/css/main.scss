@@ -1108,6 +1108,69 @@ figure.values {
     }
 }
 
+// Home page buttons to the overview pages
+.nav-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-block: 1.5rem;
+
+    a {
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
+        padding: 0.8rem 0.9rem;
+        border: 1px solid var(--rule-strong);
+        color: var(--fg);
+        text-decoration: none;
+
+        &:hover {
+            border-color: var(--accent);
+            background-color: var(--card);
+
+            strong {
+                color: var(--accent);
+            }
+        }
+    }
+
+    svg {
+        width: 2.2rem;
+        height: 2.2rem;
+        flex-shrink: 0;
+        fill: none;
+        stroke: var(--accent);
+        stroke-width: 2;
+    }
+
+    .bar, circle {
+        fill: var(--accent);
+        stroke: none;
+    }
+
+    strong {
+        display: block;
+        font-size: 1.15rem;
+        line-height: 1.2;
+    }
+
+    span span {
+        display: block;
+        margin-top: 0.15rem;
+        font-family: $sans;
+        font-size: 0.78rem;
+        line-height: 1.35;
+        color: var(--muted);
+    }
+}
+
+@media (max-width: 700px) {
+    .nav-cards {
+        grid-template-columns: 1fr;
+        gap: 0.6rem;
+    }
+}
+
 // Home page schematic
 figure.schematic {
     margin: 1.25rem 0 2rem;
