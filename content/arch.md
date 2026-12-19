@@ -57,17 +57,6 @@ Judd Vinet wanted a distribution as simple as CRUX but with a real binary packag
 - **openSUSE Tumbleweed:** both roll, but openQA gates every Tumbleweed snapshot, while Arch relies on its maintainers and users.
 - **Gentoo:** both roll, but Gentoo normally builds from source, while Arch ships binaries and keeps source builds optional.
 
-## Sources
-
-Official documentation:
-
-- [Arch Linux: principles and history](https://wiki.archlinux.org/title/Arch_Linux)
-- [Official repositories](https://wiki.archlinux.org/title/Official_repositories)
-- [Testing team](https://wiki.archlinux.org/title/Arch_Testing_Team)
-- [Project Leader](https://wiki.archlinux.org/title/DeveloperWiki:Project_Leader)
-- [2026 leader election](https://archlinux.org/news/arch-linux-2026-leader-election-results/)
-- [RFC process](https://rfc.archlinux.page/)
-
 ## Personality
 
 {{ <character slug="arch" /> }}
@@ -79,3 +68,14 @@ A 26-year-old Asian man with sharp angular jaw and high cheekbones casting subtl
 ```
 
 </details>
+
+## Sources
+
+Official documentation:
+
+- [Arch Linux: principles and history](https://wiki.archlinux.org/title/Arch_Linux)
+- [Official repositories](https://wiki.archlinux.org/title/Official_repositories)
+- [Testing team](https://wiki.archlinux.org/title/Arch_Testing_Team)
+- [Project Leader](https://wiki.archlinux.org/title/DeveloperWiki:Project_Leader)
+- [2026 leader election](https://archlinux.org/news/arch-linux-2026-leader-election-results/)
+- [RFC process](https://rfc.archlinux.page/)

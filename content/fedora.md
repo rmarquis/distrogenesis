@@ -57,6 +57,18 @@ Fedora replaced the free Red Hat Linux in 2003, when Red Hat split its offering 
 - **Ubuntu:** both release every six months, but Ubuntu adds an LTS release every two years; Fedora has none.
 - **Arch:** both ship new software early, but Fedora batches it into versioned releases, while Arch delivers it continuously.
 
+## Personality
+
+{{ <character slug="fedora" /> }}
+
+<details class="prompt"><summary>Image prompt</summary>
+
+```text
+A 25-year-old Latinx person with light olive skin and faint natural flush on high cheekbones, thick medium-length wavy brown hair slightly tousled with individual waves catching light, pushed back with a simple matte black hair clip, warm brown eyes wide and bright with idea-spark framed by dark lashes and slightly asymmetrical expressive eyebrows, narrow nose with slight bump, full mouth with a small gap between front teeth showing in a quick grin, lean wiry build with long fingers, faded acne scars across jaw, wearing a deep Fedora blue (#294172) technical mid-weight cotton-poly blend hoodie with smooth outer face and soft brushed interior, asymmetric matte gunmetal zipper angling from left shoulder to right hip, oversized structured hood brim, heather grey merino wool base layer visible at collar with fine ribbed texture, dark indigo raw selvedge denim jeans cuffed twice revealing charcoal wool socks with subtle geometric diamond patterns, charcoal knit running shoes with bright white soles and single electric blue accent line, simple black silicone smartwatch band with blank dark display showing abstract geometric data visualizations, standing in a trendy studio loft with polished concrete floors and natural tan woven jute rug, entire wall covered in whiteboards with overlapping architectural diagrams flowcharts and abstract schematic drawings in blue green and black marker shapes and connecting lines, matte black steel and reclaimed wood standing desk with ultrawide monitor, 3D-printed prototype drone frame in white PLA, breadboard with snaking wires, Raspberry Pi cluster in transparent acrylic case with blinking LEDs, cool blue-white LED ceiling strips mixed with warm adjustable architect's lamp, large industrial windows showing twilight campus scene outside with indigo sky, cartoonish but realistic digital illustration style, professional character design, clean lines, soft shading, Fedora blue (#294172) and white and electric blue color palette with charcoal and warm wood accents, high-contrast innovation mood
+```
+
+</details>
+
 ## Sources
 
 Official documentation:
@@ -69,15 +81,3 @@ Official documentation:
 - [Fedora Council](https://docs.fedoraproject.org/en-US/council/)
 - [FESCo](https://docs.fedoraproject.org/en-US/fesco/)
 - [Past release schedules](https://fedoraproject.org/wiki/Releases/HistoricalSchedules)
-
-## Personality
-
-{{ <character slug="fedora" /> }}
-
-<details class="prompt"><summary>Image prompt</summary>
-
-```text
-A 25-year-old Latinx person with light olive skin and faint natural flush on high cheekbones, thick medium-length wavy brown hair slightly tousled with individual waves catching light, pushed back with a simple matte black hair clip, warm brown eyes wide and bright with idea-spark framed by dark lashes and slightly asymmetrical expressive eyebrows, narrow nose with slight bump, full mouth with a small gap between front teeth showing in a quick grin, lean wiry build with long fingers, faded acne scars across jaw, wearing a deep Fedora blue (#294172) technical mid-weight cotton-poly blend hoodie with smooth outer face and soft brushed interior, asymmetric matte gunmetal zipper angling from left shoulder to right hip, oversized structured hood brim, heather grey merino wool base layer visible at collar with fine ribbed texture, dark indigo raw selvedge denim jeans cuffed twice revealing charcoal wool socks with subtle geometric diamond patterns, charcoal knit running shoes with bright white soles and single electric blue accent line, simple black silicone smartwatch band with blank dark display showing abstract geometric data visualizations, standing in a trendy studio loft with polished concrete floors and natural tan woven jute rug, entire wall covered in whiteboards with overlapping architectural diagrams flowcharts and abstract schematic drawings in blue green and black marker shapes and connecting lines, matte black steel and reclaimed wood standing desk with ultrawide monitor, 3D-printed prototype drone frame in white PLA, breadboard with snaking wires, Raspberry Pi cluster in transparent acrylic case with blinking LEDs, cool blue-white LED ceiling strips mixed with warm adjustable architect's lamp, large industrial windows showing twilight campus scene outside with indigo sky, cartoonish but realistic digital illustration style, professional character design, clean lines, soft shading, Fedora blue (#294172) and white and electric blue color palette with charcoal and warm wood accents, high-contrast innovation mood
-```
-
-</details>

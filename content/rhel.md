@@ -57,17 +57,6 @@ Red Hat started selling boxed Linux in 1994. In 2003, it split its free distribu
 - **SUSE Linux Enterprise:** both follow the same enterprise model, but SLE's community sibling, openSUSE Leap, ships the same binaries as SLE.
 - **Debian:** both promise stability, but Debian delivers it through volunteers and without a subscription.
 
-## Sources
-
-Official documentation:
-
-- [Life cycle](https://access.redhat.com/support/policy/updates/errata)
-- [Release dates](https://access.redhat.com/articles/3078)
-- [Application compatibility](https://access.redhat.com/articles/rhel10-abi-compatibility)
-- [Security certifications](https://access.redhat.com/articles/2918071)
-- [About CentOS Stream](https://docs.centos.org/centos-stream-docs/)
-- [CentOS Stream contributor's guide](https://docs.centos.org/centos-stream-docs/contributors-guide/)
-
 ## Personality
 
 {{ <character slug="rhel" /> }}
@@ -79,3 +68,14 @@ A 38-year-old Caucasian woman with symmetrical refined face and warm ivory skin 
 ```
 
 </details>
+
+## Sources
+
+Official documentation:
+
+- [Life cycle](https://access.redhat.com/support/policy/updates/errata)
+- [Release dates](https://access.redhat.com/articles/3078)
+- [Application compatibility](https://access.redhat.com/articles/rhel10-abi-compatibility)
+- [Security certifications](https://access.redhat.com/articles/2918071)
+- [About CentOS Stream](https://docs.centos.org/centos-stream-docs/)
+- [CentOS Stream contributor's guide](https://docs.centos.org/centos-stream-docs/contributors-guide/)

@@ -57,17 +57,6 @@ Alpine began as a fork of LEAF, a router distribution, and grew from embedded de
 - **Fedora:** both release every six months, but Alpine supports its main packages about twice as long.
 - **Arch:** Alpine's edge rolls as Arch does, but most Alpine users run the stable branches.
 
-## Sources
-
-Official documentation:
-
-- [About Alpine](https://alpinelinux.org/about/)
-- [Release branches](https://alpinelinux.org/releases/)
-- [Repositories](https://wiki.alpinelinux.org/wiki/Repositories)
-- [Alpine Council](https://docs.alpinelinux.org/governance/0.1b/Teams/council.html)
-- [Technical Steering Committee](https://docs.alpinelinux.org/governance/0.1b/Teams/tsc.html)
-- [Alpine 3.0 announcement](https://alpinelinux.org/posts/alpine-3.0.0-released/)
-
 ## Personality
 
 {{ <character slug="alpine" /> }}
@@ -79,3 +68,14 @@ A 27-year-old Indian woman with warm brown skin with golden undertone and faint 
 ```
 
 </details>
+
+## Sources
+
+Official documentation:
+
+- [About Alpine](https://alpinelinux.org/about/)
+- [Release branches](https://alpinelinux.org/releases/)
+- [Repositories](https://wiki.alpinelinux.org/wiki/Repositories)
+- [Alpine Council](https://docs.alpinelinux.org/governance/0.1b/Teams/council.html)
+- [Technical Steering Committee](https://docs.alpinelinux.org/governance/0.1b/Teams/tsc.html)
+- [Alpine 3.0 announcement](https://alpinelinux.org/posts/alpine-3.0.0-released/)
