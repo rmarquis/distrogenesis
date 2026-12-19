@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 
 {% block content %}
-<h1>{{ page.title }}</h1>
+<h1 class="icon-title">{{ <page_icon name="characters" /> }}{{ page.title }}</h1>
 {{ page.content | safe }}
 {%- set d = load_data(path="data/characters.toml") %}
 <div class="cast">
