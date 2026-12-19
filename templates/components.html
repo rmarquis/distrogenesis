@@ -23,8 +23,8 @@
 {%- set W = 72 -%}
 {%- set X0 = 150 -%}
 {%- set PX = 8 -%}
-{%- set ROW = 16 -%}
-{%- set PAD = 10 -%}
+{%- set ROW = 20 -%}
+{%- set PAD = 12 -%}
 {%- set_global tops = [] -%}
 {%- set_global acc = 4 -%}
 {%- for l in m.lanes -%}
@@ -35,6 +35,7 @@
 {%- set H = AXIS + 20 -%}
 {%- set cap = caption or m.caption -%}
 <figure class="model{{ ' compact' if compact else '' }}">
+{%- if not compact -%}<p class="scroll-hint" aria-hidden="true">Scroll sideways to see all six years.</p>{%- endif -%}
 <svg viewBox="0 0 {{ X0 + W * PX + 14 }} {{ H }}" role="img" aria-label="{{ cap }}">
 {%- for l in m.lanes -%}
 {%- set top = tops[loop.index0] + PAD / 2 -%}
@@ -59,7 +60,7 @@
 {%- set style = b.style or "" -%}
 {%- if b.to == b.from -%}
 <polygon class="bar point" points="{{ bx }},{{ by - 5 }} {{ bx + 5 }},{{ by }} {{ bx }},{{ by + 5 }} {{ bx - 5 }},{{ by }}"/>
-{%- if b.label -%}<text class="bar-label out" x="{{ bx + 8 }}" y="{{ by + 3.5 }}">{{ b.label }}</text>{%- endif -%}
+{%- if b.label -%}<text class="bar-label out" x="{{ bx + 8 }}" y="{{ by + 4 }}">{{ b.label }}</text>{%- endif -%}
 {%- else -%}
 {%- set bto = b.to if b.to < W else W -%}
 {%- set bw = (bto - b.from) * PX -%}
@@ -68,13 +69,13 @@
 {%- if b.to >= W -%}<polygon class="head" points="{{ bx + bw }},{{ by - 4 }} {{ bx + bw + 8 }},{{ by }} {{ bx + bw }},{{ by + 4 }}"/>{%- endif -%}
 {%- if b.label -%}<text class="bar-label out" x="{{ bx + 2 }}" y="{{ by - 4 }}">{{ b.label }}</text>{%- endif -%}
 {%- else -%}
-<rect class="bar {{ style }}" x="{{ bx }}" y="{{ by - 5 }}" width="{{ bw }}" height="10"/>
-{%- if b.to > W -%}<polygon class="bar-more {{ style }}" points="{{ bx + bw }},{{ by - 5 }} {{ bx + bw + 6 }},{{ by }} {{ bx + bw }},{{ by + 5 }}"/>{%- endif -%}
+<rect class="bar {{ style }}" x="{{ bx }}" y="{{ by - 7 }}" width="{{ bw }}" height="14"/>
+{%- if b.to > W -%}<polygon class="bar-more {{ style }}" points="{{ bx + bw }},{{ by - 7 }} {{ bx + bw + 6 }},{{ by }} {{ bx + bw }},{{ by + 7 }}"/>{%- endif -%}
 {%- if b.label -%}
-{%- if bw >= (b.label | length) * 5.6 + 8 -%}
-<text class="bar-label in {{ style }}" x="{{ bx + 3 }}" y="{{ by + 3.5 }}">{{ b.label }}</text>
+{%- if bw >= (b.label | length) * 6.6 + 6 -%}
+<text class="bar-label in {{ style }}" x="{{ bx + 3 }}" y="{{ by + 4 }}">{{ b.label }}</text>
 {%- else -%}
-<text class="bar-label out" x="{{ bx + bw + 4 }}" y="{{ by + 3.5 }}">{{ b.label }}</text>
+<text class="bar-label out" x="{{ bx + bw + 4 }}" y="{{ by + 4 }}">{{ b.label }}</text>
 {%- endif -%}
 {%- endif -%}
 {%- endif -%}
@@ -83,7 +84,7 @@
 {%- for t in l.ticks or [] -%}
 {%- set ty = yc + (t.row or 0) * ROW -%}
 {%- for x in range(start = t.from, end = t.to, step_by = t.every) -%}
-<line class="tick" x1="{{ X0 + x * PX }}" y1="{{ ty - 5 }}" x2="{{ X0 + x * PX }}" y2="{{ ty + 5 }}"/>
+<line class="tick" x1="{{ X0 + x * PX }}" y1="{{ ty - 7 }}" x2="{{ X0 + x * PX }}" y2="{{ ty + 7 }}"/>
 {%- endfor -%}
 {%- endfor -%}
 {%- for n in l.notes or [] -%}
@@ -98,11 +99,11 @@
 {%- set_global dim2 = false -%}
 {%- for l in m.lanes -%}
 {%- if l.id == k.from -%}
-{%- set_global y1 = tops[loop.index0] + PAD / 2 + ROW / 2 + (k.from_row or 0) * ROW + 5 -%}
+{%- set_global y1 = tops[loop.index0] + PAD / 2 + ROW / 2 + (k.from_row or 0) * ROW + 7 -%}
 {%- set_global dim1 = focus != "" and (l.group or "") != focus -%}
 {%- endif -%}
 {%- if l.id == k.to -%}
-{%- set_global y2 = tops[loop.index0] + PAD / 2 + ROW / 2 + (k.to_row or 0) * ROW - 6 -%}
+{%- set_global y2 = tops[loop.index0] + PAD / 2 + ROW / 2 + (k.to_row or 0) * ROW - 8 -%}
 {%- set_global dim2 = focus != "" and (l.group or "") != focus -%}
 {%- endif -%}
 {%- endfor -%}
@@ -117,7 +118,7 @@
 <rect class="gate" x="{{ gx - 4.5 }}" y="{{ y1 - 1 }}" width="9" height="9"/>
 <path class="check" d="M{{ gx - 2.5 }},{{ y1 + 3.5 }} l2,2 l3.2,-4"/>
 {%- endif -%}
-{%- if k.label -%}<text class="link-label" x="{{ X0 + k.lx * PX if k.lx else (x1 if x1 > x2 else x2) + (8 if k.gate else 5) }}" y="{{ y1 + 7 }}">{{ k.label }}</text>{%- endif -%}
+{%- if k.label -%}<text class="link-label" x="{{ X0 + k.lx * PX if k.lx else (x1 if x1 > x2 else x2) + (8 if k.gate else 5) }}" y="{{ y1 + (8 if k.gate else 11) }}">{{ k.label }}</text>{%- endif -%}
 </g>
 {%- endfor -%}
 <g class="axis">
@@ -184,6 +185,7 @@
 {%- set XE = L + (d.end - d.start) * PX -%}
 {%- set AX = TOP + (d.lanes | length) * ROW + 4 -%}
 <figure class="map lineage">
+<p class="scroll-hint" aria-hidden="true">Scroll sideways to see the whole chart.</p>
 <svg viewBox="0 0 {{ XE + 16 }} {{ AX + 22 }}" role="img" aria-label="{{ d.caption }}">
 <g class="grid">
 {%- for y in range(start = 1995, end = d.end, step_by = 5) -%}

@@ -574,18 +574,49 @@ details.prompt {
     }
 }
 
+// Wide figures scroll sideways on small screens. A shaded edge shows that there
+// is more to see: the page-coloured layers move with the content and cover it
+// once that side is reached.
+@mixin scroll-edges {
+    overflow-x: auto;
+
+    @media (max-width: 48.4rem) {
+        background:
+            linear-gradient(to right, var(--bg) 40%, transparent) left / 2rem 100% no-repeat local,
+            linear-gradient(to left, var(--bg) 40%, transparent) right / 2rem 100% no-repeat local,
+            linear-gradient(to right, var(--rule), transparent) left / 0.9rem 100% no-repeat scroll,
+            linear-gradient(to left, var(--rule), transparent) right / 0.9rem 100% no-repeat scroll;
+    }
+}
+
+.scroll-hint {
+    display: none;
+    margin: 0 0 0.6rem;
+    font-family: $sans;
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+@media (max-width: 48.4rem) {
+    .scroll-hint {
+        display: block;
+        position: sticky;
+        left: 0;
+    }
+}
+
 // Development-model diagrams (templates/components.html)
 
 figure.model {
     margin: 1.5rem 0 1.25rem;
     padding: 0.9rem 0 0.4rem;
     border-block: 1px solid var(--rule);
-    overflow-x: auto;
+    @include scroll-edges;
 
     svg {
         display: block;
         width: 100%;
-        min-width: 36rem;
+        min-width: 46rem;
         height: auto;
         font-family: $sans;
     }
@@ -595,6 +626,8 @@ figure.model {
         font-size: 0.88rem;
         font-style: italic;
         color: var(--muted);
+        position: sticky;
+        left: 0;
     }
 
     &.compact {
@@ -604,7 +637,7 @@ figure.model {
     }
 
     .lane-label {
-        font-size: 11px;
+        font-size: 12.5px;
         fill: var(--fg);
     }
 
@@ -659,7 +692,7 @@ figure.model {
     }
 
     .bar-label {
-        font-size: 9.5px;
+        font-size: 11.5px;
         font-weight: 600;
         fill: var(--accent-fg);
 
@@ -678,7 +711,7 @@ figure.model {
     }
 
     .note {
-        font-size: 9.5px;
+        font-size: 11.5px;
         font-style: italic;
         fill: var(--muted);
     }
@@ -706,7 +739,7 @@ figure.model {
     }
 
     .link-label {
-        font-size: 9.5px;
+        font-size: 11.5px;
         font-style: italic;
         fill: var(--muted);
     }
@@ -721,7 +754,7 @@ figure.model {
         }
 
         text {
-            font-size: 9px;
+            font-size: 11.5px;
             fill: var(--muted);
         }
     }
@@ -911,12 +944,12 @@ figure.map {
     margin: 1.25rem 0 2rem;
     padding: 0.9rem 0 0.4rem;
     border-block: 1px solid var(--rule);
-    overflow-x: auto;
+    @include scroll-edges;
 
     svg {
         display: block;
         width: 100%;
-        min-width: 36rem;
+        min-width: 42rem;
         height: auto;
         font-family: $sans;
     }
@@ -926,6 +959,8 @@ figure.map {
         font-size: 0.88rem;
         font-style: italic;
         color: var(--muted);
+        position: sticky;
+        left: 0;
     }
 
     .grid line {
@@ -947,14 +982,13 @@ figure.map {
     }
 
     .tick {
-        font-size: 10px;
+        font-size: 12px;
         fill: var(--muted);
     }
 
     .axis-title {
-        font-size: 10px;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
+        font-size: 12px;
+        letter-spacing: 0;
         fill: var(--muted);
     }
 
@@ -966,7 +1000,7 @@ figure.map {
         }
 
         text {
-            font-size: 10px;
+            font-size: 12px;
             font-style: italic;
             fill: var(--muted);
         }
@@ -976,7 +1010,7 @@ figure.map {
         text-decoration: none;
 
         text {
-            font-size: 11px;
+            font-size: 13px;
             fill: var(--fg);
         }
 
@@ -1166,7 +1200,7 @@ figure.values {
     margin: 1.25rem 0 2rem;
 
     .values-scroll {
-        overflow-x: auto;
+        @include scroll-edges;
     }
 
     table {
