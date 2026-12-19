@@ -1,5 +1,2 @@
 # Zola build output
 public/
-
-# Portraits that Zola shrinks at build time
-static/processed_images/
