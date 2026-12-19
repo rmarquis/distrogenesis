@@ -6,6 +6,8 @@ reviewed = 2026-12-19
 
 Hundreds of Linux distributions exist, but most of them build on a few *foundational* ones. This guide covers those few: twelve projects that shaped the rest.
 
+{{ <logo_row /> }}
+
 {{ <nav_cards /> }}
 
 ## What sets them apart
