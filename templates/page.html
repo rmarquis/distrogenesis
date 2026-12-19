@@ -9,7 +9,6 @@
     <div class="distro-header-phrase">“{{ page.extra.motto }}”</div>
     <div class="distro-header-meta">
       {% if page.extra.website %}<div><a href="{{ page.extra.website }}" title="Official website">{{ page.extra.website | split(pat="/") | nth(n=2) }}</a></div>{% endif %}
-      <div title="First release">{{ page.extra.first_release }}</div>
     </div>
   </div>
 </div>
@@ -17,7 +16,7 @@
   <div><dt>Model</dt><dd>{{ page.extra.model }}</dd></div>
   <div><dt>Cadence</dt><dd>{{ page.extra.cadence }}</dd></div>
   <div><dt>Support</dt><dd>{{ page.extra.support }}</dd></div>
-  <div><dt>Lineage</dt><dd>{{ page.extra.lineage }}</dd></div>
+  <div><dt>First release</dt><dd>{{ page.extra.first_release }}</dd></div>
 </dl>
 {% endif %}
 {{ page.content | safe }}

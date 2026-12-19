@@ -10,7 +10,6 @@ first_release = "2005; S.u.S.E. Linux: 1994"
 model = "Rolling (Tumbleweed) + point release (Leap)"
 cadence = "Daily snapshots; Leap minor yearly"
 support = "Tumbleweed: current only; Leap: ~2 years"
-lineage = "S.u.S.E. Linux (first based on Slackware) → openSUSE ↔ shares its codebase with SLE"
 +++
 
 ## Overview
@@ -45,6 +44,11 @@ SUSE began in Nuremberg in 1992 and sold a German edition of Slackware before bu
   <div class="timeline-item"><span class="timeline-year">2021</span> Leap 15.3 ships the exact same binaries as SLE 15 SP3.</div>
   <div class="timeline-item"><span class="timeline-year">2025</span> Leap 16.0 released, based on SLES 16.</div>
 </div>
+
+## Lineage
+
+- **Comes from:** S.u.S.E. Linux, which began as a German edition of Slackware but soon became independent.
+- **Led to:** SUSE Linux Enterprise, which is built from Factory and shares its core with Leap; Aeon and Kalpa, desktops with a read-only base system; and GeckoLinux, a set of ready-to-use editions.
 
 ## Compared with
 

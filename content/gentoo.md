@@ -10,7 +10,6 @@ first_release = "2002; Enoch: 1999"
 model = "Rolling release, source-based"
 cadence = "Continuous; weekly install tarballs"
 support = "Current packages only"
-lineage = "Enoch → Gentoo → ChromeOS (Portage), Calculate, Pentoo"
 +++
 
 ## Overview
@@ -45,6 +44,11 @@ Daniel Robbins began the project in 1999 as Enoch Linux, renamed it after the ge
   <div class="timeline-item"><span class="timeline-year">2015</span> The package tree moves from CVS to git.</div>
   <div class="timeline-item"><span class="timeline-year">2023</span> Official binary packages for amd64 and arm64.</div>
 </div>
+
+## Lineage
+
+- **Comes from:** Enoch Linux, its own earlier name.
+- **Led to:** ChromeOS, which Google builds with Portage; Flatcar Container Linux, a server system descended from ChromeOS through CoreOS; and Calculate Linux, which offers ready-made desktops and servers.
 
 ## Compared with
 

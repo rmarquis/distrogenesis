@@ -10,7 +10,6 @@ first_release = "1993"
 model = "Point release, fed by rolling branches"
 cadence = "About every 2 years, \"when it's ready\""
 support = "~3 years, 5 with LTS"
-lineage = "Independent → Ubuntu, Raspberry Pi OS, Kali"
 +++
 
 ## Overview
@@ -45,6 +44,11 @@ Ian Murdock announced Debian as a distribution to be built "openly, in the spiri
   <div class="timeline-item"><span class="timeline-year">2015</span> Debian 8 "jessie" switches to systemd.</div>
   <div class="timeline-item"><span class="timeline-year">2025</span> Debian 13 "trixie" released.</div>
 </div>
+
+## Lineage
+
+- **Comes from:** no other distribution; it was started from scratch in 1993.
+- **Led to:** Ubuntu, and through it Linux Mint and many others; Raspberry Pi OS, the official system of the Raspberry Pi; Kali, for security testing; Tails, for privacy; and Proxmox VE, for virtualization.
 
 ## Compared with
 

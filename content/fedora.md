@@ -10,7 +10,6 @@ first_release = "2003; Red Hat Linux: 1994"
 model = "Time-based release, from rolling Rawhide"
 cadence = "Every 6 months (April, October)"
 support = "~13 months per release"
-lineage = "Red Hat Linux → upstream of CentOS Stream and RHEL"
 +++
 
 ## Overview
@@ -45,6 +44,11 @@ Fedora replaced the free Red Hat Linux in 2003, when Red Hat split its offering 
   <div class="timeline-item"><span class="timeline-year">2016</span> Fedora 25 makes Wayland the default session.</div>
   <div class="timeline-item"><span class="timeline-year">2024</span> Fedora 40 becomes the basis of CentOS Stream 10 and RHEL 10.</div>
 </div>
+
+## Lineage
+
+- **Comes from:** Red Hat Linux, which it replaced in 2003.
+- **Led to:** CentOS Stream and, through it, RHEL; Amazon Linux 2023, which draws on several Fedora releases; Bazzite, for gaming; and Fedora Asahi Remix, for Macs with Apple chips.
 
 ## Compared with
 
