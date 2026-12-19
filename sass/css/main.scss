@@ -1230,6 +1230,30 @@ figure.values {
 }
 
 // Home page buttons to the overview pages
+.page-icon {
+    flex-shrink: 0;
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 2;
+
+    .bar, circle {
+        fill: var(--accent);
+        stroke: none;
+    }
+}
+
+// Title of an overview page, with the icon of its home page button
+.icon-title {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+
+    .page-icon {
+        width: 1em;
+        height: 1em;
+    }
+}
+
 .nav-cards {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -1258,15 +1282,6 @@ figure.values {
     svg {
         width: 2.2rem;
         height: 2.2rem;
-        flex-shrink: 0;
-        fill: none;
-        stroke: var(--accent);
-        stroke-width: 2;
-    }
-
-    .bar, circle {
-        fill: var(--accent);
-        stroke: none;
     }
 
     strong {

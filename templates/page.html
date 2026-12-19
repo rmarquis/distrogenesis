@@ -1,7 +1,11 @@
 {% extends "base.html" %}
 
 {% block content %}
+{% if page.slug == "criteria" -%}
+<h1 class="icon-title">{{ <page_icon name="criteria" /> }}{{ page.title }}</h1>
+{%- else -%}
 <h1>{{ page.title }}</h1>
+{%- endif %}
 {% if page.extra.logo %}
 <div class="distro-header">
   <div class="distro-header-logo">{{ <brand_logo file={page.extra.logo} label={page.extra.logo_alt} /> }}</div>
