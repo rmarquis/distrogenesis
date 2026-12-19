@@ -6,7 +6,7 @@ logo = "opensuse.svg"
 logo_alt = "openSUSE logo"
 website = "https://www.opensuse.org"
 motto = "Good tools should feel natural."
-first_release = "2005; S.u.S.E. Linux: 1994"
+first_release = "1994 as S.u.S.E. Linux; openSUSE since 2005"
 model = "Rolling (Tumbleweed) + point release (Leap)"
 cadence = "Daily snapshots; Leap minor yearly"
 support = "Tumbleweed: current only; Leap: ~2 years"
@@ -35,7 +35,7 @@ openQA installs every Tumbleweed snapshot in virtual machines and clicks through
 
 ## History
 
-SUSE began in Nuremberg in 1992 and sold a German edition of Slackware before building its own distribution. The community project opened in 2005.
+SUSE began in Nuremberg in 1992 and sold a German edition of Slackware, which grew into its own distribution. It was successively named S.u.S.E. Linux (1994), SuSE Linux (1998), SUSE Linux (2003), and openSUSE (2005), when the community project opened.
 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">1994</span> First S.u.S.E. Linux release, based on Slackware.</div>
