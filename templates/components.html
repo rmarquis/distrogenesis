@@ -205,7 +205,7 @@
 {%- set y = TOP + loop.index0 * ROW + ROW - 6 -%}
 {%- set x0 = L + ((l.pre_from or l.from) - d.start) * PX -%}
 {%- set x1 = L + (l.from - d.start) * PX -%}
-<a href="{{ get_url(path = l.slug ~ '/') }}" class="pt">
+<a href="{{ get_url(path = l.slug ~ '/', trailing_slash = true) }}" class="pt">
 <title>{{ l.name }}</title>
 {%- if l.pre_from -%}
 <line class="pre" x1="{{ x0 }}" y1="{{ y }}" x2="{{ x1 }}" y2="{{ y }}"/>
@@ -236,7 +236,7 @@
   the logo file is not named after the page.
 #}
 {% component distro_link(slug, name, logo = "") %}
-<a class="distro-link" href="{{ get_url(path = slug ~ '/') }}">{{ <brand_logo file={(logo or slug) ~ ".svg"} /> }}{{ name }}</a>
+<a class="distro-link" href="{{ get_url(path = slug ~ '/', trailing_slash = true) }}">{{ <brand_logo file={(logo or slug) ~ ".svg"} /> }}{{ name }}</a>
 {% endcomponent distro_link %}
 
 {#
@@ -256,15 +256,15 @@
 #}
 {% component nav_cards() %}
 <nav class="nav-cards" aria-label="Overview pages">
-<a href="{{ get_url(path='compare/') }}">
+<a href="{{ get_url(path='compare/', trailing_slash=true) }}">
 <svg viewBox="0 0 32 32" aria-hidden="true"><path class="bar" d="M3 6h14v5H3zM9 13.5h14v5H9zM15 21h14v5H15z"/></svg>
 <span><strong>Compare</strong><span>Development models, side by side</span></span>
 </a>
-<a href="{{ get_url(path='map/') }}">
+<a href="{{ get_url(path='map/', trailing_slash=true) }}">
 <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 4v23h23"/><circle cx="11" cy="20" r="2.4"/><circle cx="16" cy="11" r="2.4"/><circle cx="23" cy="16" r="2.4"/></svg>
 <span><strong>Map</strong><span>Lineage, release pace, control and values</span></span>
 </a>
-<a href="{{ get_url(path='criteria/') }}">
+<a href="{{ get_url(path='criteria/', trailing_slash=true) }}">
 <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 8l2.5 2.5L11 5.5M4 17l2.5 2.5L11 14.5M4 26l2.5 2.5L11 23.5M16 8h12M16 17h12M16 26h12"/></svg>
 <span><strong>Criteria</strong><span>Why these twelve, and not others</span></span>
 </a>
