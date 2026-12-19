@@ -240,11 +240,13 @@
 {% endcomponent distro_link %}
 
 {#
-  Character portrait, shrunk at build time: the originals are about 2.5 MB each.
+  Character portrait: the small version in static/pics/thumbs (480 px wide,
+  same name as the original, in WebP). The originals are about 2.5 MB each.
 #}
 {% component portrait(file, name) %}
-{%- set img = resize_image(path = "static/pics/" ~ file, width = 480, op = "fit_width", format = "webp", quality = 82) -%}
-<img src="{{ img.url }}" width="{{ img.width }}" height="{{ img.height }}" alt="{{ name }}" loading="lazy">
+{%- set thumb = "pics/thumbs/" ~ (file | replace(from=".png", to=".webp")) -%}
+{%- set img = get_image_metadata(path = "static/" ~ thumb) -%}
+<img src="{{ get_url(path = thumb) }}" width="{{ img.width }}" height="{{ img.height }}" alt="{{ name | replace(from='"', to='') }}" loading="lazy">
 {% endcomponent portrait %}
 
 {#
@@ -255,7 +257,7 @@
 {%- for c in d.characters -%}
 {%- if c.slug == slug -%}
 <div class="character-card">
-<div class="character-portrait">{{ <portrait file={c.portrait} name={c.name} /> }}</div>
+<div class="character-portrait"><a href="{{ get_url(path = 'pics/' ~ c.portrait) }}" title="Open the full-size portrait">{{ <portrait file={c.portrait} name={c.name} /> }}</a></div>
 <div class="character-description">
 <h3>{{ c.name }}</h3>
 <p class="trait">{{ c.trait }}</p>

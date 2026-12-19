@@ -1,6 +1,7 @@
 # The character who embodies each distribution, in the site's order. Used by the
 # Characters page and by the Personality section of each distribution page.
-# `slug` is the distribution's page; `portrait` is a file in static/pics.
+# `slug` is the distribution's page; `portrait` is a file in static/pics,
+# with a small version of the same name in static/pics/thumbs (.webp).
 
 [[characters]]
 slug = "slackware"
