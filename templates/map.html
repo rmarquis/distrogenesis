@@ -58,7 +58,7 @@
 <h2>Who decides, and how much you build</h2>
 <figure class="map compass">
 <p class="scroll-hint" aria-hidden="true">Scroll sideways to see the whole chart.</p>
-<svg viewBox="0 0 {{ CL + CW + 40 }} {{ CT + CH + 44 }}" role="img" aria-label="{{ q.caption }}">
+<svg viewBox="0 0 {{ CL + CW + 40 }} {{ CT + CH + 44 }}" role="group" aria-label="{{ q.caption }}">
 <g class="grid">
 <rect class="frame" x="{{ CL }}" y="{{ CT }}" width="{{ CW }}" height="{{ CH }}"/>
 <line class="mid" x1="{{ CL + CW / 2 }}" y1="{{ CT }}" x2="{{ CL + CW / 2 }}" y2="{{ CT + CH }}"/>
@@ -113,7 +113,7 @@
 <h2>Release cadence and support</h2>
 <figure class="map">
 <p class="scroll-hint" aria-hidden="true">Scroll sideways to see the whole chart.</p>
-<svg viewBox="0 0 {{ L + PW + 24 }} {{ YA + 40 }}" role="img" aria-label="{{ c.caption }}">
+<svg viewBox="0 0 {{ L + PW + 24 }} {{ YA + 40 }}" role="group" aria-label="{{ c.caption }}">
 <g class="grid">
 {%- for i in range(start = 0, end = 6) -%}
 {%- set gy = TOP + (5 - i) * SEG -%}
