@@ -1033,6 +1033,30 @@ figure.map.lineage {
     }
 }
 
+// On a phone, each criterion goes above its description
+@media (max-width: 600px) {
+    .criteria-table {
+        table, tbody, tr, td {
+            display: block;
+        }
+
+        thead {
+            display: none;
+        }
+
+        tr {
+            padding-block: 0.7rem;
+            border-bottom: 1px solid var(--rule);
+        }
+
+        td, td:first-child {
+            padding: 0;
+            border: 0;
+            white-space: normal;
+        }
+    }
+}
+
 // Distributions in each category on the criteria page
 .distro-links {
     display: flex;

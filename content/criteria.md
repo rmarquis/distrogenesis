@@ -12,6 +12,8 @@ Most distributions adapt an existing one: they change the desktop, the defaults,
   We include a distribution if it meets the four core criteria, or if it is a major hard fork with independent infrastructure and wide downstream influence. We also include the enterprise branches of two foundations, and one honorable mention.
 </div>
 
+<div class="criteria-table">
+
 | Criterion | Description |
 |-----------|-------------|
 | **Independent Origin** | It was created from scratch, or has become fully independent of its parent distribution, with its own package manager, build system, and release engineering. |
@@ -20,6 +22,8 @@ Most distributions adapt an existing one: they change the desktop, the defaults,
 | **Sustainable Governance** | A viable community, company, or foundation has actively developed it as a complete, general-purpose operating system for a decade or more. |
 | **Major Hard Fork Exception** | It began as a derivative but established its own infrastructure, governance, and large downstream tree. Its influence and governance must be comparable to those of the independent foundations. |
 | **Honorable Mention** | It is not a traditional general-purpose distribution, but it made a distinctive contribution through specialization, education, or a new paradigm. |
+
+</div>
 
 ## Categories
 
