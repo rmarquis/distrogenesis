@@ -8,8 +8,8 @@
   <div>
     <div class="distro-header-phrase">“{{ page.extra.motto }}”</div>
     <div class="distro-header-meta">
-      <span>First release: {{ page.extra.first_release }}</span>
-      {% if page.extra.website %}<a href="{{ page.extra.website }}" title="Official website">{{ page.extra.website | split(pat="/") | nth(n=2) }}</a>{% endif %}
+      {% if page.extra.website %}<div><a href="{{ page.extra.website }}" title="Official website">{{ page.extra.website | split(pat="/") | nth(n=2) }}</a></div>{% endif %}
+      <div title="First release">{{ page.extra.first_release }}</div>
     </div>
   </div>
 </div>
