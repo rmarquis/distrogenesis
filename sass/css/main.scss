@@ -946,6 +946,13 @@ figure.model {
             }
         }
     }
+    // A reason in words, not a category name
+    .distro-category {
+        font-size: 0.8rem;
+        font-weight: 400;
+        letter-spacing: 0;
+        text-transform: none;
+    }
 }
 
 // Map page charts
