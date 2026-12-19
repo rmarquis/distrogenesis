@@ -1,5 +1,5 @@
 # Arch Linux: x in months over a 6-year window.
-caption = "One rolling line, with no versions: packages move from upstream through testing to every user within days."
+caption = "Arch has no versions. Packages go from upstream, through testing, to every user within days."
 
 links = [
   { from = "up", to = "testing", x1 = 4, x2 = 4.3, label = "packaged" },

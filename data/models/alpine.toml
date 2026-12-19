@@ -1,5 +1,5 @@
 # Alpine: x in months over a 6-year window.
-caption = "Every May and November, a stable branch is cut from edge. All its packages get fixes for six months; those in the main repository, for two years."
+caption = "Every May and November, a stable branch is cut from edge. All its packages get fixes for six months, and those in the main repository for two years."
 
 links = [
   { from = "edge", to = "stable", x1 = 5, to_row = 0, label = "branch" },

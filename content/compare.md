@@ -6,6 +6,4 @@ template = "compare.html"
 reviewed = 2026-12-19
 +++
 
-We ask the same two questions of every distribution: how does a change get from a developer to a user, and how long is a release supported?
-
-By family, oldest first.
+How does a change get from a developer to a user, and how long is a release supported? Here are the answers for all twelve, by family, oldest first.

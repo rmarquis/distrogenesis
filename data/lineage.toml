@@ -6,7 +6,7 @@
 
 start = 1992
 end = 2027
-caption = "Where each distribution came from. Dashed lines show earlier names or predecessors; vertical links show branches, forks, or bases. S.u.S.E. Linux began as a German edition of Slackware, but soon became independent."
+caption = "Where each distribution came from. A dashed line is an earlier name or a predecessor, and a vertical link is a branch, a fork, or a base. S.u.S.E. Linux began as a German edition of Slackware and soon became independent."
 
 [[lanes]]
 name = "Slackware"

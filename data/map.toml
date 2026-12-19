@@ -11,7 +11,7 @@
 # `narrow` replaces these settings (and, in the cadence chart, the name) on small screens.
 
 [cadence]
-caption = "Distributions that release often support each release briefly; long support needs slow releases. RHEL and SLE get both by building on a fast community upstream."
+caption = "Frequent releases usually come with short support, and long support with slow releases. RHEL and SLE release slowly but build on a community project that moves fast."
 
 # Points without support sit in a band with two rows: row 0 (top) and row 1.
 # `also` lists distributions that share the point and its label.
@@ -132,7 +132,7 @@ label = "shared codebase"
 at = 0.55
 
 [compass]
-caption = "Our reading, not a measurement: who has the final say, and how much of the system users are expected to assemble."
+caption = "This is our opinion, not a measurement. It shows who has the final say, and how much of the system you are expected to put together."
 
 [[compass.points]]
 name = "Ubuntu"
@@ -225,7 +225,7 @@ narrow = { ldx = -13 }
 # Values grid: one main priority (`first`) and at most two secondary ones (`also`),
 # each spelled as in `columns`. Rows are in the site's order.
 [values]
-caption = "Our reading, not a measurement: each distribution gets one main priority and at most two others. Simplicity means different things: traditional Unix for Slackware, few changes from upstream for Arch, a small footprint for Alpine. Control does too: Gentoo offers it for daily use, LFS to teach how a system works."
+caption = "This is our opinion, not a measurement. Each distribution gets one main priority and at most two others. Simplicity can mean traditional Unix (Slackware), few changes from upstream (Arch), or a small footprint (Alpine). Gentoo gives you control for daily use, and LFS to teach you how a system works."
 columns = ["Stability", "New technology", "Simplicity", "Control", "Ease of use", "Free software", "Automation"]
 
 [[values.rows]]

@@ -5,23 +5,23 @@ description = "The criteria used to choose the distributions in this guide, the 
 reviewed = 2026-12-19
 +++
 
-Most distributions adapt an existing one: they change the desktop, the defaults, or the audience, but rely on its packages and releases. They inherit most of their development model, so this guide leaves them out.
+Most distributions start from an existing one and change the desktop, the defaults, or the audience. They still rely on its packages and releases, and so inherit most of its development model. This guide leaves them out.
 
 <div class="alert">
   
-  We include a distribution if it meets the four core criteria, or if it is a major hard fork with independent infrastructure and wide downstream influence. We also include the enterprise branches of two foundations, and one honorable mention.
+  To be included, a distribution must meet the four core criteria, or be a major hard fork with its own infrastructure and wide downstream influence. We made room for the enterprise branches of two foundations and for one honorable mention.
 </div>
 
 <div class="criteria-table">
 
 | Criterion | Description |
 |-----------|-------------|
-| **Independent Origin** | It was created from scratch, or has become fully independent of its parent distribution, with its own package manager, build system, and release engineering. |
-| **Unique Ecosystem** | It built its own integrated tools for managing a system, above all a recognizable package manager and build system, and its community identifies with them. |
-| **Systemic Influence** | Others adopted its technology, philosophy, or development model, and Linux as a whole changed as a result. A large, active downstream tree is strong evidence. |
+| **Independent Origin** | It was created from scratch or no longer depends on its parent distribution. It has its own package manager, build system, and release engineering. |
+| **Unique Ecosystem** | It built its own tools for managing a system, above all a recognizable package manager and build system, and its community identifies with them. |
+| **Systemic Influence** | Others adopted its technology, philosophy, or development model, and that changed Linux as a whole. A large, active downstream tree is strong evidence. |
 | **Sustainable Governance** | A viable community, company, or foundation has actively developed it as a complete, general-purpose operating system for a decade or more. |
 | **Major Hard Fork Exception** | It began as a derivative but established its own infrastructure, governance, and large downstream tree. Its influence and governance must be comparable to those of the independent foundations. |
-| **Honorable Mention** | It is not a traditional general-purpose distribution, but it made a distinctive contribution through specialization, education, or a new paradigm. |
+| **Honorable Mention** | It falls outside the traditional general-purpose distributions, but it contributed something of its own: a specialty, a way to learn, or a new paradigm. |
 
 </div>
 
@@ -40,7 +40,7 @@ Most distributions adapt an existing one: they change the desktop, the defaults,
 {{ <distro_link slug="nixos" name="NixOS" /> }}
 </div>
 
-They meet the four core criteria. They may depend on upstream Linux sources, but not on another *distribution's* packaging, release engineering, or governance.
+These meet the four core criteria. They use upstream Linux sources like everyone else, but they don't depend on another *distribution's* packaging, release engineering, or governance.
 
 ### Enterprise Branches
 
@@ -49,7 +49,7 @@ They meet the four core criteria. They may depend on upstream Linux sources, but
 {{ <distro_link slug="rhel" name="Red Hat Enterprise Linux" logo="redhat" /> }}
 </div>
 
-They are the commercial, stabilized products of community upstreams, openSUSE and Fedora. We list them separately because they have their own governance, support models, and market roles.
+These are the commercial products stabilized from two community projects, openSUSE and Fedora. They get their own pages because their governance, support, and role in the market are different.
 
 ### Major Hard Forks
 
@@ -57,7 +57,7 @@ They are the commercial, stabilized products of community upstreams, openSUSE an
 {{ <distro_link slug="ubuntu" name="Ubuntu" /> }}
 </div>
 
-It began as a derivative but now has its own infrastructure, its own governance, and a large downstream tree. Its LTS releases serve enterprises too, but they are Ubuntu itself, not a separate product. Without it, the map would be incomplete.
+Ubuntu began as a derivative of Debian. It now has its own infrastructure and governance, and a large downstream tree. Enterprises use its LTS releases too, but those are Ubuntu itself, so there is no separate enterprise branch to list.
 
 ### Honorable Mentions
 
@@ -65,30 +65,30 @@ It began as a derivative but now has its own infrastructure, its own governance,
 {{ <distro_link slug="linux-from-scratch" name="Linux From Scratch" /> }}
 </div>
 
-It is a book, not a traditional general-purpose distribution, but it made a distinctive contribution: it teaches how a Linux system works.
+This one is a book. We include it because it teaches how a Linux system works.
 
 ## Near Misses
-These distributions came close but fell short, each for the reason given.
+We considered these four and left them out, for the reasons given.
 
 <div class="distro-grid near-miss">
   <div class="distro-card">
     <div class="distro-name">Mageia</div>
-    <div class="distro-tag">Mandrake’s heir, run by its community</div>
-    <span class="distro-category">Mandrake’s influence, not its own</span>
+    <div class="distro-tag">Continues Mandrake, run by its community</div>
+    <span class="distro-category">The influence was Mandrake’s</span>
   </div>
   <div class="distro-card">
     <div class="distro-name">CRUX</div>
-    <div class="distro-tag">Minimal ports tree; Arch’s ancestor</div>
-    <span class="distro-category">Its legacy lives on through Arch</span>
+    <div class="distro-tag">A minimal system that inspired Arch</div>
+    <span class="distro-category">Best known today through Arch</span>
   </div>
   <div class="distro-card">
     <div class="distro-name">Void Linux</div>
-    <div class="distro-tag">Independent, rolling, built from scratch</div>
-    <span class="distro-category">Little influence beyond itself</span>
+    <div class="distro-tag">A rolling distribution written from scratch</div>
+    <span class="distro-category">Few others have built on it</span>
   </div>
   <div class="distro-card">
     <div class="distro-name">Guix System</div>
-    <div class="distro-tag">Nix’s idea, all free software, in Scheme</div>
-    <span class="distro-category">Paradigm already covered by NixOS</span>
+    <div class="distro-tag">Nix’s ideas in Scheme, with only free software</div>
+    <span class="distro-category">NixOS already covers the idea</span>
   </div>
 </div>

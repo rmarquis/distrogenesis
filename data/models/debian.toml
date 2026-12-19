@@ -1,5 +1,5 @@
 # Debian: x in months over a 6-year window.
-caption = "unstable (sid) and testing roll in parallel. Every two years or so, testing freezes and becomes stable, which is supported for about three years, plus about two of LTS."
+caption = "unstable (sid) and testing roll in parallel. Every two years or so, testing freezes and becomes the new stable. It is supported for about three years, then for about two more as LTS."
 
 [[lanes]]
 id = "exp"

@@ -6,4 +6,4 @@ template = "map.html"
 reviewed = 2026-12-19
 +++
 
-Four views of the same twelve distributions. The first two are our own reading; release cadence and lineage are drawn from each project's policy and history. Select a distribution to open its page.
+Here are the twelve distributions, seen four ways. The first two charts are our own opinion. The other two, release cadence and lineage, come from each project's policy and history. Select a distribution to open its page.
