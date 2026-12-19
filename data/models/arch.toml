@@ -23,9 +23,9 @@ kind = "dev"
 
 [[lanes]]
 id = "testing"
-label = "[core-testing] / [extra-testing]"
+label = "core / extra-testing"
 
 [[lanes]]
 id = "repo"
-label = "[core] / [extra]"
+label = "core / extra"
 wave = true

@@ -26,6 +26,7 @@
 <h2>What each one puts first</h2>
 <p>Looking for a distribution? Start from what matters most to you and read down the column. Many derivatives share the priorities of the distribution they build on.</p>
 <figure class="values">
+<p class="scroll-hint" aria-hidden="true">Scroll sideways to see all seven priorities.</p>
 <div class="values-scroll" tabindex="0" role="region" aria-label="What each distribution puts first">
 <table>
 <thead><tr><th scope="col">Distribution</th>{%- for c in v.columns -%}<th scope="col">{{ c }}</th>{%- endfor -%}</tr></thead>
@@ -56,6 +57,7 @@
 
 <h2>Who decides, and how much you build</h2>
 <figure class="map compass">
+<p class="scroll-hint" aria-hidden="true">Scroll sideways to see the whole chart.</p>
 <svg viewBox="0 0 {{ CL + CW + 40 }} {{ CT + CH + 44 }}" role="img" aria-label="{{ q.caption }}">
 <g class="grid">
 <rect class="frame" x="{{ CL }}" y="{{ CT }}" width="{{ CW }}" height="{{ CH }}"/>
@@ -110,6 +112,7 @@
 
 <h2>Release cadence and support</h2>
 <figure class="map">
+<p class="scroll-hint" aria-hidden="true">Scroll sideways to see the whole chart.</p>
 <svg viewBox="0 0 {{ L + PW + 24 }} {{ YA + 40 }}" role="img" aria-label="{{ c.caption }}">
 <g class="grid">
 {%- for i in range(start = 0, end = 6) -%}
