@@ -1,6 +1,6 @@
 +++
 title = "NixOS"
-description = "The first truly reproducible and declarative Linux distribution, built on the principles of purely functional programming."
+description = "A declarative Linux distribution designed for reproducible systems, built on the principles of purely functional programming."
 [extra]
 logo = "nixos.svg"
 logo_alt = "NixOS logo"
@@ -52,7 +52,7 @@ Nix began as research into reliable software deployment. NixOS followed as a stu
 
 ## Compared with
 
-- **Gentoo:** both build from recipes, but NixOS caches the binaries and makes every build isolated and repeatable.
+- **Gentoo:** both build from recipes, but NixOS caches the binaries and isolates each build to make it repeatable.
 - **Arch:** nixos-unstable is as current as Arch, but it applies each update atomically and lets you roll it back.
 - **Alpine:** both release every six months, but NixOS supports each release for months rather than years.
 

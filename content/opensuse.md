@@ -30,7 +30,7 @@ The openSUSE Board handles community matters; project members elect it, and SUSE
 
 ## Quality assurance
 
-openQA installs every Tumbleweed snapshot in virtual machines and clicks through its screens as a user would; snapshots that fail never ship. If a bad update does get through, Btrfs snapshots let users roll it back from the boot menu.
+openQA installs every Tumbleweed snapshot in virtual machines and clicks through its screens as a user would; snapshots that fail are not published. If a bad update does get through, Btrfs snapshots let users roll it back from the boot menu.
 
 ## History
 

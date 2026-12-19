@@ -14,7 +14,7 @@ support = "None: you maintain what you build"
 
 ## Overview
 
-Linux From Scratch is not a distribution but a book. It explains, step by step, how to compile a complete Linux system from source code, beginning with a temporary toolchain and ending with a system that boots. There is no package manager and no installer: the reader types every command. Gerard Beekmans wrote the first version in 1999, and the book has since taught generations of distribution builders how a Linux system fits together.
+Linux From Scratch is not a distribution but a book. It explains, step by step, how to compile a complete Linux system from source code, beginning with a temporary toolchain and ending with a system that boots. There is no package manager and no installer: the reader types every command. Gerard Beekmans wrote the first version in 1999, and the book has since taught many readers how a Linux system fits together.
 
 ## Development model
 

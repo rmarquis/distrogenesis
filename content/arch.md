@@ -14,7 +14,7 @@ support = "Current packages only"
 
 ## Overview
 
-Arch is a minimal, binary, rolling-release distribution that Judd Vinet founded in 2002. It ships software close to how upstream releases it, installs almost nothing by default, and expects users to build and understand their own system. In exchange, they get current packages, a simple packaging format, and the Arch Wiki, one of the most widely read Linux references.
+Arch is a minimal, binary, rolling-release distribution that Judd Vinet founded in 2002. It ships software close to how upstream releases it, installs almost nothing by default, and expects users to build and understand their own system. In exchange, they get current packages, a simple packaging format, and the Arch Wiki, a widely read Linux reference.
 
 ## Development model
 

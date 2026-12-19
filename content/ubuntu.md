@@ -1,6 +1,6 @@
 +++
 title = "Ubuntu"
-description = "The distribution that opened Linux to mainstream users and built an independent ecosystem to rival its parent, Debian."
+description = "A distribution that helped bring Linux to mainstream users and built its own ecosystem on top of Debian."
 [extra]
 logo = "ubuntu.svg"
 logo_alt = "Ubuntu logo"
@@ -14,7 +14,7 @@ support = "Interim 9 months; LTS 5 years, up to 15 with Pro"
 
 ## Overview
 
-Mark Shuttleworth's company, Canonical, created Ubuntu in 2004 to make Debian easy to install and predictable to run. Ubuntu ships on a fixed calendar, names its releases by year and month (24.04 is April 2024), and has become the default Linux on cloud servers, developer laptops, and Windows' WSL. It started as a Debian derivative but now runs its own infrastructure, archive, and release process.
+Mark Shuttleworth's company, Canonical, created Ubuntu in 2004 to make Debian easy to install and predictable to run. Ubuntu ships on a fixed calendar, names its releases by year and month (24.04 is April 2024), and is common on cloud servers and developer laptops, and is the default in Windows' WSL. It started as a Debian derivative but now runs its own infrastructure, archive, and release process.
 
 ## Development model
 

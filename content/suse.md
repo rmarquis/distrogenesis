@@ -1,6 +1,6 @@
 +++
 title = "SUSE Linux Enterprise"
-description = "SUSE's commercial Linux distribution, built from openSUSE Factory, rigorously tested, and supported for the long term."
+description = "SUSE's commercial Linux distribution, built from openSUSE Factory, tested, and supported for the long term."
 [extra]
 logo = "suse.svg"
 logo_alt = "SUSE Linux Enterprise logo"
@@ -14,7 +14,7 @@ support = "10+ years, extended with LTSS/LTS"
 
 ## Overview
 
-SUSE Linux Enterprise (SLE) is SUSE's commercial distribution; its main product is SUSE Linux Enterprise Server (SLES). It is strong in Europe, on mainframes (IBM Z), and as the reference platform for SAP. Unlike most enterprise distributions, SLE shares its base openly: openSUSE Leap is built from the same binary packages.
+SUSE Linux Enterprise (SLE) is SUSE's commercial distribution; its main product is SUSE Linux Enterprise Server (SLES). It is strong in Europe, on mainframes (IBM Z), and as a platform for SAP. Unlike most enterprise distributions, SLE shares its base openly: openSUSE Leap is built from the same binary packages.
 
 ## Development model
 

@@ -2,7 +2,7 @@
 description = "A guide to the Linux distributions that shaped the ecosystem, and how they are built, governed, and tested."
 +++
 
-Hundreds of Linux distributions exist, but nearly all of them build on a few *foundational* ones. This guide covers those few: twelve projects that shaped the rest.
+Hundreds of Linux distributions exist, but most of them build on a few *foundational* ones. This guide covers those few: twelve projects that shaped the rest.
 
 {{ <nav_cards /> }}
 
@@ -80,7 +80,7 @@ By family, oldest first.
   <a class="distro-card" href="alpine/">
     <div class="distro-logo"><svg class="brand brand-alpine" viewBox="0 0 24 24" role="img" aria-label="Alpine Linux logo"><use href="logos/alpine.svg#logo"/></svg></div>
     <div class="distro-name">Alpine Linux</div>
-    <div class="distro-tag">Tiny and secure; the container default</div>
+    <div class="distro-tag">Tiny and secure; popular in containers</div>
     <span class="distro-category">Independent Foundation</span>
   </a>
   <a class="distro-card" href="linux-from-scratch/">

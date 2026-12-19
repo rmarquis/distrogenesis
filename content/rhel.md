@@ -14,7 +14,7 @@ support = "10 years per major, more with add-ons"
 
 ## Overview
 
-RHEL is Red Hat's commercial distribution, sold as a subscription that includes support, certifications, and a decade of updates. Red Hat builds it from Fedora, freezes and hardens it, and keeps it compatible for its entire life: software certified on RHEL 9.0 still runs on RHEL 9.10. That predictability made RHEL the reference platform for enterprise software vendors.
+RHEL is Red Hat's commercial distribution, sold as a subscription that includes support, certifications, and a decade of updates. Red Hat builds it from Fedora, freezes and hardens it, and keeps it compatible for its entire life: software certified on RHEL 9.0 still runs on RHEL 9.10. That predictability made RHEL a reference platform for enterprise software vendors.
 
 ## Development model
 
@@ -34,7 +34,7 @@ Automated tests gate every change to CentOS Stream before it lands. Red Hat cert
 
 ## History
 
-Red Hat started selling boxed Linux in 1994. In 2003, it split its free distribution into the community-run Fedora and the paid RHEL, a model that most enterprise vendors later followed.
+Red Hat started selling boxed Linux in 1994. In 2003, it split its free distribution into the community-run Fedora and the paid RHEL, a model that other enterprise vendors also use.
 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">1995</span> Red Hat Linux introduces the RPM package format.</div>
