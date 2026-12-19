@@ -12,37 +12,22 @@
 [cadence]
 caption = "Distributions that release often support each release briefly; long support needs slow releases. RHEL and SLE get both by building on a fast community upstream."
 
+# Points without support sit in a band with two rows: row 0 (top) and row 1.
+# `also` lists distributions that share the point and its label.
 [[cadence.points]]
 name = "Arch"
 page = "arch.md"
 x = 0
 y = 0
-ldx = 8
-ldy = -14
-
-[[cadence.points]]
-name = "Gentoo"
-page = "gentoo.md"
-x = 0
-y = 0
-ldx = 40
-ldy = -14
-
-[[cadence.points]]
-name = "openSUSE Tumbleweed"
-page = "opensuse.md"
-x = 0
-y = 0
-ldx = 86
-ldy = -14
+row = 0
+also = [ { name = "Gentoo", page = "gentoo.md" }, { name = "openSUSE Tumbleweed", page = "opensuse.md" } ]
 
 [[cadence.points]]
 name = "Linux From Scratch"
 page = "linux-from-scratch.md"
 x = 6
 y = 0
-ldx = 8
-ldy = 4
+row = 1
 
 [[cadence.points]]
 name = "NixOS"
@@ -83,8 +68,8 @@ name = "openSUSE Leap"
 page = "opensuse.md"
 x = 12
 y = 2
-ldx = 8
-ldy = 14
+ldx = 16
+ldy = 22
 
 [[cadence.points]]
 name = "Debian"
@@ -99,8 +84,9 @@ name = "Ubuntu LTS"
 page = "ubuntu.md"
 x = 24
 y = 5
-ldx = 8
+ldx = -8
 ldy = 4
+anchor = "end"
 
 [[cadence.points]]
 name = "RHEL"
@@ -229,6 +215,7 @@ page = "debian.md"
 logo = "debian.svg"
 x = 9.6
 y = 3.4
+ldx = -6
 
 # Values grid: one main priority (`first`) and at most two secondary ones (`also`),
 # each spelled as in `columns`. Rows are in the site's order.
