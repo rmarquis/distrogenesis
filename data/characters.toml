@@ -53,6 +53,13 @@ trait = "Decides which ideas are ready, then stands behind them for ten years."
 bio = "A 38-year-old executive who walks into boardrooms as if she owns them, because some of them she does. She is polished, unhurried, and impossible to bluff. Vic doesn't invent things; she decides which inventions are ready, signs her name under them, and guarantees them for ten years."
 
 [[characters]]
+slug = "linux-from-scratch"
+name = "Professor Marcus \"Builder\" Okafor"
+portrait = "lfs.png"
+trait = "A born teacher who answers a question with a better question."
+bio = "A 48-year-old professor whose home office is a workshop full of half-assembled computers. He laughs easily, explains with open palms, and never gives the answer when a question will do. Marcus believes nobody really understands a machine until they have built one, and he has all the time in the world to show you how."
+
+[[characters]]
 slug = "gentoo"
 name = "Dmitri \"Engine\" Volkov"
 portrait = "gentoo.png"
@@ -79,10 +86,3 @@ name = "River \"Compact\" Singh"
 portrait = "alpine.png"
 trait = "Disciplined, minimal and by the rules: one nod, then on to the next thing."
 bio = "A 27-year-old security engineer who lives in a 180-square-foot tiny house in the mountains and climbs on weekends. She owns nothing she doesn't use, answers with a single nod, and checks every exit when she walks into a room. For River, everything you add is something else to defend."
-
-[[characters]]
-slug = "linux-from-scratch"
-name = "Professor Marcus \"Builder\" Okafor"
-portrait = "lfs.png"
-trait = "A born teacher who answers a question with a better question."
-bio = "A 48-year-old professor whose home office is a workshop full of half-assembled computers. He laughs easily, explains with open palms, and never gives the answer when a question will do. Marcus believes nobody really understands a machine until they have built one, and he has all the time in the world to show you how."
