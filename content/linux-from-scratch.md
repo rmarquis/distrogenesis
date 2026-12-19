@@ -22,7 +22,7 @@ Linux From Scratch is not a distribution but a book. It explains, step by step, 
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-The editors update the **development book** continuously as upstream projects release new versions. They publish it in two variants, one with SysV init and one with systemd. Twice a year, they freeze the book, build it end to end, and release it as a numbered version. A companion book, **Beyond LFS**, adds desktops, servers, and applications. There are no updates to install: when you want newer software, you rebuild it yourself.
+The editors update the **development book** continuously as upstream projects release new versions. Since version 13.0, it covers systemd only; the variant with SysV init remains at 12.4. Twice a year, they freeze the book, build it end to end, and release it as a numbered version. A companion book, **Beyond LFS**, adds desktops, servers, and applications. There are no updates to install: when you want newer software, you rebuild it yourself.
 
 ## Governance
 
@@ -41,6 +41,7 @@ Gerard Beekmans found existing distributions hard to understand, so he built his
   <div class="timeline-item"><span class="timeline-year">2002</span> Beyond Linux From Scratch (BLFS) begins.</div>
   <div class="timeline-item"><span class="timeline-year">2015</span> A systemd edition is published alongside the SysV book.</div>
   <div class="timeline-item"><span class="timeline-year">2023</span> LFS 12.0 released.</div>
+  <div class="timeline-item"><span class="timeline-year">2026</span> LFS 13.0 is published for systemd only.</div>
 </div>
 
 ## Lineage

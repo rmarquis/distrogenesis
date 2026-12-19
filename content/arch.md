@@ -22,15 +22,15 @@ Arch is a minimal, binary, rolling-release distribution that Judd Vinet founded 
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-Arch has no releases. When upstream publishes a new version, a maintainer packages it, pushes it to a testing repository, and moves it to the main repositories once it has been tried. For most packages, that takes days, not months. Large rebuilds, such as those for a new Python or toolchain, are prepared in a separate staging repository so that they land in one piece. Packages are built from plain shell recipes (PKGBUILDs), the same format that powers the user-run AUR. When an update needs manual action, the Arch news feed announces it.
+Arch has no releases. When upstream publishes a new version, a maintainer packages it and publishes it in the main repositories. Core packages, and updates that could cause problems, go through a testing repository first. For most packages, that takes days, not months. Large rebuilds, such as those for a new Python or toolchain, are prepared in a separate staging repository so that they land in one piece. Packages are built from plain shell recipes (PKGBUILDs), the same format that powers the user-run AUR. When an update needs manual action, the Arch news feed announces it.
 
 ## Governance
 
-The staff elect a Project Leader to coordinate the project; Levente Polyak has held the role since 2020. Volunteer developers and package maintainers look after the packages, and larger changes go through a public RFC process.
+The staff elect a Project Leader to coordinate the project; Levente Polyak has held the role since 2020 and was re-elected in 2026. Volunteer developers and package maintainers look after the packages, and larger changes go through a public RFC process.
 
 ## Quality assurance
 
-Before a core package leaves the testing repositories, other maintainers must sign off on it. Beyond that, Arch relies on fixing reported bugs quickly and on users reading the news before they upgrade.
+Before a core package leaves the testing repositories, other maintainers or volunteer testers must sign off on it. Beyond that, Arch relies on fixing reported bugs quickly and on users reading the news before they upgrade.
 
 ## History
 

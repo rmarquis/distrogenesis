@@ -26,7 +26,7 @@ All changes land in **edge**, a rolling branch built from the aports git reposit
 
 ## Governance
 
-Since 2021, a Technical Steering Committee has made the technical decisions, while an Alpine Council handles organization and finances. Volunteers do most of the work, and sponsors donate the infrastructure.
+In 2021, the project set up an Alpine Council, its highest authority, which handles organization and donors, and a Technical Steering Committee for day-to-day technical decisions. Volunteers do most of the work, and sponsors donate the infrastructure.
 
 ## Quality assurance
 
