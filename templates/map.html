@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 
 {#
-  Map page: two scatter charts drawn from data/map.toml.
+  Map page: two scatter charts and a grid drawn from data/map.toml.
 
   Chart 1 (cadence) is measured: months between releases against years of
   support. The support axis is logarithmic between its ticks (6 months to
@@ -10,6 +10,8 @@
 
   Chart 2 (compass) is editorial: who decides against how much the user
   builds, both on a 0-10 scale.
+
+  The values grid is editorial too: what each distribution puts first.
 #}
 
 {% block content %}
@@ -128,5 +130,29 @@
 {%- endfor -%}
 </svg>
 <figcaption>{{ q.caption }}</figcaption>
+</figure>
+
+{#- ---------- Grid: what each distribution puts first ---------- -#}
+{%- set v = d.values -%}
+<h2>What each one puts first</h2>
+<figure class="values">
+<div class="values-scroll" tabindex="0" role="region" aria-label="What each distribution puts first">
+<table>
+<thead><tr><th scope="col">Distribution</th>{%- for c in v.columns -%}<th scope="col">{{ c }}</th>{%- endfor -%}</tr></thead>
+<tbody>
+{%- for r in v.rows -%}
+{%- set pg = get_page(path = r.page) -%}
+<tr>
+<th scope="row"><span class="cmp-name">{{ <brand_logo file={pg.extra.logo} /> }}<a href="{{ pg.permalink }}">{{ r.name }}</a></span></th>
+{%- for c in v.columns -%}
+<td>{%- if c == r.first -%}<span class="dot first" role="img" aria-label="Main priority"></span>{%- elif c in r.also -%}<span class="dot" role="img" aria-label="Secondary priority"></span>{%- endif -%}</td>
+{%- endfor -%}
+</tr>
+{%- endfor -%}
+</tbody>
+</table>
+</div>
+<p class="values-legend" aria-hidden="true"><span><i class="dot first"></i>Main priority</span><span><i class="dot"></i>Secondary priority</span></p>
+<figcaption>{{ v.caption }}</figcaption>
 </figure>
 {% endblock %}
