@@ -53,9 +53,9 @@ Daniel Robbins began the project in 1999 as Enoch Linux, renamed it after the ge
 
 ## Compared with
 
-- **Arch:** both roll, but Arch ships binaries to everyone at once, while Gentoo stabilizes package by package.
-- **NixOS:** both build from source recipes, but NixOS makes builds reproducible and caches the results for everyone.
-- **Linux From Scratch:** both compile everything, but Gentoo automates the work that LFS teaches you to do by hand.
+- **[Arch](@/arch.md):** both roll, but Arch ships binaries to everyone at once, while Gentoo stabilizes package by package.
+- **[NixOS](@/nixos.md):** both build from source recipes, but NixOS makes builds reproducible and caches the results for everyone.
+- **[Linux From Scratch](@/linux-from-scratch.md):** both compile everything, but Gentoo automates the work that LFS teaches you to do by hand.
 
 ## Personality
 

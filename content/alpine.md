@@ -53,9 +53,9 @@ Alpine began as a fork of LEAF, a router distribution, and grew from embedded de
 
 ## Compared with
 
-- **Debian:** both cut stable releases from a rolling branch, but Alpine does so every six months, Debian about every two years.
-- **Fedora:** both release every six months, but Alpine supports its main packages about twice as long.
-- **Arch:** Alpine's edge rolls as Arch does, but most Alpine users run the stable branches.
+- **[Debian](@/debian.md):** both cut stable releases from a rolling branch, but Alpine does so every six months, Debian about every two years.
+- **[Fedora](@/fedora.md):** both release every six months, but Alpine supports its main packages about twice as long.
+- **[Arch](@/arch.md):** Alpine's edge rolls as Arch does, but most Alpine users run the stable branches.
 
 ## Personality
 

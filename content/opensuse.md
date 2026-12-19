@@ -53,9 +53,9 @@ SUSE began in Nuremberg in 1992 and sold a German edition of Slackware before bu
 
 ## Compared with
 
-- **Fedora:** both are community projects with a corporate sponsor, but Fedora is *upstream* of RHEL, while Leap *shares* SLE's binaries.
-- **Arch:** both roll, but Tumbleweed is gated by openQA, not by maintainers alone.
-- **Debian:** both offer a stable release, but Leap takes its base from an enterprise product, while Debian freezes its own.
+- **[Fedora](@/fedora.md):** both are community projects with a corporate sponsor, but Fedora is *upstream* of RHEL, while Leap *shares* SLE's binaries.
+- **[Arch](@/arch.md):** both roll, but Tumbleweed is gated by openQA, not by maintainers alone.
+- **[Debian](@/debian.md):** both offer a stable release, but Leap takes its base from an enterprise product, while Debian freezes its own.
 
 ## Personality
 

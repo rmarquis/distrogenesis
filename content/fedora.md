@@ -53,9 +53,9 @@ Fedora replaced the free Red Hat Linux in 2003, when Red Hat split its offering 
 
 ## Compared with
 
-- **RHEL:** RHEL is Fedora code years later, frozen and supported for a decade.
-- **Ubuntu:** both release every six months, but Ubuntu adds an LTS release every two years; Fedora has none.
-- **Arch:** both ship new software early, but Fedora batches it into versioned releases, while Arch delivers it continuously.
+- **[RHEL](@/rhel.md):** RHEL is Fedora code years later, frozen and supported for a decade.
+- **[Ubuntu](@/ubuntu.md):** both release every six months, but Ubuntu adds an LTS release every two years; Fedora has none.
+- **[Arch](@/arch.md):** both ship new software early, but Fedora batches it into versioned releases, while Arch delivers it continuously.
 
 ## Personality
 

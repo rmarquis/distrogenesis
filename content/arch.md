@@ -53,9 +53,9 @@ Judd Vinet wanted a distribution as simple as CRUX but with a real binary packag
 
 ## Compared with
 
-- **Debian:** Debian holds software back for years to stabilize it; Arch ships it within days.
-- **openSUSE Tumbleweed:** both roll, but openQA gates every Tumbleweed snapshot, while Arch relies on its maintainers and users.
-- **Gentoo:** both roll, but Gentoo normally builds from source, while Arch ships binaries and keeps source builds optional.
+- **[Debian](@/debian.md):** Debian holds software back for years to stabilize it; Arch ships it within days.
+- **[openSUSE Tumbleweed](@/opensuse.md):** both roll, but openQA gates every Tumbleweed snapshot, while Arch relies on its maintainers and users.
+- **[Gentoo](@/gentoo.md):** both roll, but Gentoo normally builds from source, while Arch ships binaries and keeps source builds optional.
 
 ## Personality
 

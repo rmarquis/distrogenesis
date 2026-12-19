@@ -53,9 +53,9 @@ SUSE started in Nuremberg in 1992. It sold its first enterprise server product i
 
 ## Compared with
 
-- **RHEL:** both follow the same enterprise model, but RHEL's free rebuilds come from outside companies, while SLE's free counterpart, Leap, comes from its own community.
-- **openSUSE Leap:** both use the same base binaries, but Leap is free and supported by its community.
-- **Ubuntu LTS:** both offer support for about ten years, but Ubuntu is built from Debian and releases on a fixed calendar.
+- **[RHEL](@/rhel.md):** both follow the same enterprise model, but RHEL's free rebuilds come from outside companies, while SLE's free counterpart, Leap, comes from its own community.
+- **[openSUSE Leap](@/opensuse.md):** both use the same base binaries, but Leap is free and supported by its community.
+- **[Ubuntu LTS](@/ubuntu.md):** both offer support for about ten years, but Ubuntu is built from Debian and releases on a fixed calendar.
 
 ## Personality
 

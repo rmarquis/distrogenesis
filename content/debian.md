@@ -53,9 +53,9 @@ Ian Murdock announced Debian as a distribution to be built "openly, in the spiri
 
 ## Compared with
 
-- **Ubuntu:** Ubuntu imports its packages from sid, but releases on a fixed six-month calendar instead of "when it's ready".
-- **Fedora:** Fedora releases every six months and supports each release for about a year; Debian supports each release for years.
-- **Arch:** sid rolls as Arch does, but it is a development branch, not a release that Debian supports.
+- **[Ubuntu](@/ubuntu.md):** Ubuntu imports its packages from sid, but releases on a fixed six-month calendar instead of "when it's ready".
+- **[Fedora](@/fedora.md):** Fedora releases every six months and supports each release for about a year; Debian supports each release for years.
+- **[Arch](@/arch.md):** sid rolls as Arch does, but it is a development branch, not a release that Debian supports.
 
 ## Personality
 

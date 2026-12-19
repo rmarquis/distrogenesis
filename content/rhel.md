@@ -53,9 +53,9 @@ Red Hat started selling boxed Linux in 1994. In 2003, it split its free distribu
 
 ## Compared with
 
-- **Fedora:** Fedora is the same code years earlier, released every six months and supported for about a year.
-- **SUSE Linux Enterprise:** both follow the same enterprise model, but SLE's community sibling, openSUSE Leap, ships the same binaries as SLE.
-- **Debian:** both promise stability, but Debian delivers it through volunteers and without a subscription.
+- **[Fedora](@/fedora.md):** Fedora is the same code years earlier, released every six months and supported for about a year.
+- **[SUSE Linux Enterprise](@/suse.md):** both follow the same enterprise model, but SLE's community sibling, openSUSE Leap, ships the same binaries as SLE.
+- **[Debian](@/debian.md):** both promise stability, but Debian delivers it through volunteers and without a subscription.
 
 ## Personality
 
