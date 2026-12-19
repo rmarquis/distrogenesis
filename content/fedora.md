@@ -58,20 +58,7 @@ Fedora replaced the free Red Hat Linux in 2003, when Red Hat split its offering 
 
 ## Personality
 
-<div class="character-card">
-  <div class="character-portrait">
-    <img src="../pics/fedora.png" alt="Alex Rivera">
-  </div>
-  <div class="character-description">
-
-### Alex Rivera
-
-<p class="trait">Prototypes every wild idea to see which ones survive.</p>
-
-A 25-year-old prototyper who can't sit still: pacing on calls, spinning in their chair, sprinting to the whiteboard when an idea lands. Their desk is covered in half-built experiments. Most fail, a few change everything, and Alex is fine with those odds. Whatever they build today, someone else will polish for a decade.
-
-  </div>
-</div>
+{{ <character slug="fedora" /> }}
 
 <details class="prompt"><summary>Image prompt</summary>
 

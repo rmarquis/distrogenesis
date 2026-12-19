@@ -58,20 +58,7 @@ Daniel Robbins began the project in 1999 as Enoch Linux, renamed it after the ge
 
 ## Personality
 
-<div class="character-card">
-  <div class="character-portrait">
-    <img src="../pics/gentoo.png" alt='Dmitri "Engine" Volkov'>
-  </div>
-  <div class="character-description">
-
-### Dmitri "Engine" Volkov
-
-<p class="trait">Learns a machine by tuning it by hand, one flag at a time.</p>
-
-A 29-year-old performance specialist who notices thermal throttling before the monitoring software does. He tunes everything he owns, from compiler flags to his bicycle, and keeps notes on every change. Dmitri doesn't trust what he hasn't built himself, and he is happy to wait for the compiler if it means knowing exactly what runs.
-
-  </div>
-</div>
+{{ <character slug="gentoo" /> }}
 
 <details class="prompt"><summary>Image prompt</summary>
 
