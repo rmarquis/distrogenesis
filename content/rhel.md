@@ -6,11 +6,10 @@ logo = "redhat.svg"
 logo_alt = "Red Hat Enterprise Linux logo"
 website = "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux"
 motto = "Innovation means nothing if it can't ship."
-first_release = "2002"
+first_release = "2002; built from Fedora"
 model = "Enterprise major + minor releases"
 cadence = "Major every ~3 years, minor every 6 months"
 support = "10 years per major, more with add-ons"
-lineage = "Fedora → CentOS Stream → RHEL → AlmaLinux, Rocky, Oracle Linux"
 +++
 
 ## Overview
@@ -45,6 +44,11 @@ Red Hat started selling boxed Linux in 1994. In 2003, it split its free distribu
   <div class="timeline-item"><span class="timeline-year">2020</span> CentOS Linux is replaced by CentOS Stream, now upstream of RHEL.</div>
   <div class="timeline-item"><span class="timeline-year">2025</span> RHEL 10 released, based on CentOS Stream 10.</div>
 </div>
+
+## Lineage
+
+- **Comes from:** Fedora, through CentOS Stream. The first versions were built from Red Hat Linux.
+- **Led to:** free rebuilds rather than new distributions: CentOS Linux, until Red Hat replaced it with CentOS Stream, then Rocky Linux and AlmaLinux. Rocky aims to match RHEL exactly; AlmaLinux aims only to run the same applications. Oracle Linux is a rebuild from another vendor.
 
 ## Compared with
 

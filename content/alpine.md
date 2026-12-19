@@ -10,7 +10,6 @@ first_release = "2005"
 model = "Point release, from rolling edge"
 cadence = "Every 6 months (May, November)"
 support = "2 years for main packages"
-lineage = "LEAF → Alpine → postmarketOS, most container images"
 +++
 
 ## Overview
@@ -45,6 +44,11 @@ Alpine began as a fork of LEAF, a router distribution, and grew from embedded de
   <div class="timeline-item"><span class="timeline-year">2017</span> postmarketOS builds a phone OS on Alpine.</div>
   <div class="timeline-item"><span class="timeline-year">2021</span> Technical Steering Committee and Council formed.</div>
 </div>
+
+## Lineage
+
+- **Comes from:** LEAF, a distribution for routers and firewalls.
+- **Led to:** postmarketOS, which brings Linux to phones; and a vast number of container images that use Alpine as their base.
 
 ## Compared with
 

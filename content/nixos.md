@@ -10,7 +10,6 @@ first_release = "2013; prototype: 2006"
 model = "Point release, from rolling unstable"
 cadence = "Every 6 months (YY.05, YY.11)"
 support = "~7 months per release"
-lineage = "Independent; Nix also runs on other distros and macOS"
 +++
 
 ## Overview
@@ -45,6 +44,11 @@ Nix began as research into reliable software deployment. NixOS followed as a stu
   <div class="timeline-item"><span class="timeline-year">2021</span> Nix 2.4 introduces flakes as an experimental feature.</div>
   <div class="timeline-item"><span class="timeline-year">2024</span> Community constitution and first elected Steering Committee.</div>
 </div>
+
+## Lineage
+
+- **Comes from:** no other distribution; it grew out of the Nix package manager.
+- **Led to:** ideas more than derivatives. Guix System applies the same model with its own language, Scheme, and its build daemon is a fork of Nix's. Nix itself also runs on other distributions and on macOS.
 
 ## Compared with
 

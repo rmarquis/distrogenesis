@@ -10,7 +10,6 @@ first_release = "2002"
 model = "Rolling release"
 cadence = "Continuous; monthly install image"
 support = "Current packages only"
-lineage = "Independent → Manjaro, EndeavourOS, SteamOS"
 +++
 
 ## Overview
@@ -45,6 +44,11 @@ Judd Vinet wanted a distribution as simple as CRUX but with a real binary packag
   <div class="timeline-item"><span class="timeline-year">2021</span> The guided <code>archinstall</code> script ships on the install image.</div>
   <div class="timeline-item"><span class="timeline-year">2024</span> Valve funds work on Arch's build service and infrastructure.</div>
 </div>
+
+## Lineage
+
+- **Comes from:** no other distribution, though CRUX inspired its simplicity.
+- **Led to:** SteamOS, which runs the Steam Deck; Manjaro, which holds updates back for extra testing; EndeavourOS, which adds an easy installer; and CachyOS, which rebuilds packages for speed.
 
 ## Compared with
 

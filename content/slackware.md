@@ -10,7 +10,6 @@ first_release = "1993"
 model = "Point release, from rolling -current"
 cadence = "\"When it's ready\": years apart"
 support = "Security fixes for many years"
-lineage = "Softlanding Linux System → Slackware → SUSE (originally), Salix"
 +++
 
 ## Overview
@@ -45,6 +44,11 @@ Volkerding began Slackware to fix bugs in the Softlanding Linux System, one of t
   <div class="timeline-item"><span class="timeline-year">2016</span> Slackware 14.2 released.</div>
   <div class="timeline-item"><span class="timeline-year">2022</span> Slackware 15.0, after almost six years of -current.</div>
 </div>
+
+## Lineage
+
+- **Comes from:** the Softlanding Linux System (SLS), which Slackware set out to fix.
+- **Led to:** the first S.u.S.E. Linux releases; Salix, which stays compatible with Slackware packages; Slax and Porteus, portable systems that run from a USB drive; and Unraid, a system for home servers.
 
 ## Compared with
 

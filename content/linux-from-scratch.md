@@ -10,7 +10,6 @@ first_release = "1999"
 model = "Versioned book, from a rolling development edition"
 cadence = "Twice a year (March, September)"
 support = "None: you maintain what you build"
-lineage = "Independent; sister books BLFS, ALFS"
 +++
 
 ## Overview
@@ -43,6 +42,11 @@ Gerard Beekmans found existing distributions hard to understand, so he built his
   <div class="timeline-item"><span class="timeline-year">2015</span> A systemd edition is published alongside the SysV book.</div>
   <div class="timeline-item"><span class="timeline-year">2023</span> LFS 12.0 released.</div>
 </div>
+
+## Lineage
+
+- **Comes from:** no distribution; Gerard Beekmans wrote down how he built his own system.
+- **Led to:** companion books rather than derivatives: Beyond Linux From Scratch (BLFS), which adds desktops and servers, and Automated Linux From Scratch (ALFS), which scripts the build.
 
 ## Compared with
 

@@ -6,11 +6,10 @@ logo = "ubuntu.svg"
 logo_alt = "Ubuntu logo"
 website = "https://www.ubuntu.com"
 motto = "Technology should serve everyone, not just the experts."
-first_release = "2004"
+first_release = "2004; built from Debian"
 model = "Time-based release, with LTS"
 cadence = "Every 6 months; LTS every 2 years"
 support = "Interim 9 months; LTS 5 years, up to 12 with Pro"
-lineage = "Debian → Ubuntu → Linux Mint, Pop!_OS, elementary OS"
 +++
 
 ## Overview
@@ -45,6 +44,11 @@ In 2004, Shuttleworth gathered a team of Debian developers to ship a desktop Lin
   <div class="timeline-item"><span class="timeline-year">2017</span> Unity is dropped and Ubuntu returns to GNOME.</div>
   <div class="timeline-item"><span class="timeline-year">2023</span> Ubuntu Pro extends LTS support, free for personal use.</div>
 </div>
+
+## Lineage
+
+- **Comes from:** Debian, whose unstable branch still supplies most of its packages.
+- **Led to:** Linux Mint, which keeps a traditional desktop; Pop!_OS, made by the computer maker System76; elementary OS, built around its own desktop; and official flavors such as Kubuntu and Xubuntu.
 
 ## Compared with
 
