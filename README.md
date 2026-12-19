@@ -31,4 +31,4 @@ Pushing to `main` deploys it to GitHub Pages.
 
 ## License
 
-See [LICENSE](LICENSE). The portraits are AI-generated; logos belong to their respective projects.
+See [LICENSE](LICENSE). The characters, including their quotes and portraits, are AI-generated; logos belong to their respective projects.
