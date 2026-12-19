@@ -17,7 +17,7 @@ reviewed = 2026-12-19
 
 Alpine is tiny: its base container image is only a few megabytes, which made it a popular base for Docker images. That came later, though. Natanael Copa started it in 2005 for routers and firewalls.
 
-It also leaves out some of the usual parts. Alpine uses musl libc and BusyBox instead of glibc and the GNU tools, and OpenRC instead of systemd. Its package manager, apk, is its own.
+It also leaves out some of the usual parts. Alpine uses musl libc and BusyBox instead of glibc and the GNU tools, and [OpenRC instead of systemd](@/glossary.md#init-system). Its [package manager](@/glossary.md#package-manager), apk, is its own.
 
 ## Development model
 
@@ -25,7 +25,7 @@ It also leaves out some of the usual parts. Alpine uses musl libc and BusyBox in
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-All changes land in **edge**, a rolling branch built from the aports git repository. Every May and November, the project cuts a **stable branch** (3.21, 3.22…) from edge and releases it. After that, the branch gets only security and bug fixes, published as point releases.
+All changes land in **edge**, a [rolling branch](@/glossary.md#rolling-release) built from the aports git repository. Every May and November, the project cuts a [**stable branch**](@/glossary.md#branch) (3.21, 3.22…) from edge and releases it. After that, the branch gets only security and bug fixes, published as [point releases](@/glossary.md#point-release).
 
 How long a package is supported depends on its repository. Those in main get two years. Those in community are supported only until the next stable release.
 

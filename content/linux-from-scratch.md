@@ -15,7 +15,7 @@ reviewed = 2026-12-19
 
 ## Overview
 
-Linux From Scratch is a book, not a distribution. It takes you through compiling a complete Linux system from source code, from a temporary toolchain to a system that boots. There is no installer and no package manager. You type every command yourself.
+Linux From Scratch is a book, not a distribution. It takes you through compiling a complete Linux system from [source code](@/glossary.md#building-from-source), from a temporary toolchain to a system that boots. There is no installer and no [package manager](@/glossary.md#package-manager). You type every command yourself.
 
 Gerard Beekmans wrote the first version in 1999, and many readers have since learned from it how a Linux system fits together.
 
@@ -25,7 +25,7 @@ Gerard Beekmans wrote the first version in 1999, and many readers have since lea
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-The editors keep the **development book** up to date as upstream projects release new versions. Twice a year, they freeze it, build it end to end, and release it as a numbered version. Since version 13.0, it covers systemd only; the variant with SysV init remains at 12.4.
+The editors keep the **development book** up to date as [upstream projects](@/glossary.md#upstream-and-downstream) release new versions. Twice a year, they [freeze it](@/glossary.md#freeze), build it end to end, and release it as a numbered version. Since version 13.0, it covers systemd only; the variant with [SysV init](@/glossary.md#init-system) remains at 12.4.
 
 A companion book, **Beyond LFS**, adds desktops, servers, and applications. Your finished system gets no updates. When you want newer software, you rebuild it.
 

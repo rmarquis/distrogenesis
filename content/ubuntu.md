@@ -17,7 +17,7 @@ reviewed = 2026-12-19
 
 Mark Shuttleworth's company, Canonical, created Ubuntu in 2004 to make Debian easy to install and predictable to run. Releases follow a fixed calendar and are named after their year and month, so 24.04 came out in April 2024.
 
-You will find it on cloud servers and developer laptops, and it is what the Windows Subsystem for Linux (WSL) installs by default. It began as a Debian derivative, but the infrastructure, the archive, and the release process are now its own.
+You will find it on cloud servers and developer laptops, and it is what the Windows Subsystem for Linux (WSL) installs by default. It began as a Debian [derivative](@/glossary.md#fork), but the infrastructure, the archive, and the release process are now its own.
 
 ## Development model
 
@@ -25,9 +25,9 @@ You will find it on cloud servers and developer laptops, and it is what the Wind
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-Each cycle begins by importing packages from **Debian unstable**. Ubuntu developers add their own changes until the Debian Import Freeze stops the flow, and feature, interface, and kernel freezes follow. The release then ships in April or October, even if some features have to wait. As in Debian, a package leaves the "proposed" pocket only after it passes automated tests.
+Each cycle begins by importing packages from **Debian unstable**. Ubuntu developers add their own changes until the Debian Import Freeze stops the flow, and feature, interface, and kernel [freezes follow](@/glossary.md#freeze). The release then ships in April or October, even if some features have to wait. As in Debian, a package leaves the "proposed" pocket only after it passes [automated tests](@/glossary.md#automated-gate).
 
-In even years, the April release is an **LTS**, with five years of standard support. Ubuntu Pro extends that to ten, and a paid add-on to fifteen. The interim releases last nine months.
+In even years, the April release is an [**LTS**](@/glossary.md#lts), with five years of standard support. Ubuntu Pro extends that to ten, and a paid add-on to fifteen. The interim releases last nine months.
 
 ## Governance
 

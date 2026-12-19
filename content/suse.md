@@ -27,15 +27,15 @@ Most enterprise distributions keep their base to themselves. SLE shares it: open
 
 A new major version starts from a snapshot of **openSUSE Factory**, the tree that also feeds Tumbleweed. SUSE stabilizes it into the **SLE core**, which then gets one feature update a year. In SLE 15, these updates were called service packs (SP1 to SP7). Since SLES 16, released in 2025, they are minor releases (16.0, 16.1…).
 
-SUSE supports each major version for a decade or more. Customers who need to stay on an older update level can pay for long-term support (LTSS, called LTS since SLES 16). **openSUSE Leap** uses the same core binaries, so a fix in SLE reaches Leap too.
+SUSE supports each major version for a decade or more. Customers who need to stay on an older update level can pay for [long-term support](@/glossary.md#lts) (LTSS, called LTS since SLES 16). **openSUSE Leap** uses the same core binaries, so a fix in SLE reaches Leap too.
 
 ## Governance
 
-SLE is a product, and SUSE's product managers and engineers decide what goes in. SUSE itself has belonged to the investment firm EQT since 2019. The community has its say earlier, in openSUSE Factory and in the upstream projects.
+SLE is a product, and SUSE's product managers and engineers decide what goes in. SUSE itself has belonged to the investment firm EQT since 2019. The community has its say earlier, in openSUSE Factory and in the [upstream projects](@/glossary.md#upstream-and-downstream).
 
 ## Quality assurance
 
-SUSE created openQA and uses it to test every build. Maintenance updates go through the same automated tests before they are released. Releases are also certified for SAP workloads, for major vendors' hardware, and against security standards such as Common Criteria and FIPS 140.
+SUSE created openQA and uses it to test every build. Maintenance updates go through the same [automated tests](@/glossary.md#automated-gate) before they are released. Releases are also certified for SAP workloads, for major vendors' hardware, and against security standards such as Common Criteria and FIPS 140.
 
 ## History
 

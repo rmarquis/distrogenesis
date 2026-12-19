@@ -25,9 +25,9 @@ Its stable release is conservative on purpose. Once published, it changes as lit
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-Developers upload packages to **unstable**, nicknamed sid, which is never released. Work they are unsure about goes to **experimental** first. After a few days, a package moves from unstable to **testing** on its own, provided it builds on every release architecture, passes its automated tests, and has no new release-critical bugs.
+Developers upload packages to **unstable**, nicknamed sid, which is never released. Work they are unsure about goes to **experimental** first. After a few days, a package moves from unstable to **testing** on its own, provided it builds on every release architecture, passes its [automated tests](@/glossary.md#automated-gate), and has no new release-critical bugs.
 
-Roughly every two years, testing is frozen in stages while developers fix bugs, and then it becomes the new **stable**. From that point, stable gets only security updates and fixes for serious bugs, collected into a point release (13.1, 13.2…) every couple of months.
+Roughly every two years, testing is [frozen](@/glossary.md#freeze) in stages while developers fix bugs, and then it becomes the new **stable**. From that point, stable gets only security updates and fixes for serious bugs, collected into a [point release](@/glossary.md#point-release) (13.1, 13.2…) every couple of months.
 
 ## Governance
 
@@ -35,7 +35,7 @@ Debian has had a Constitution since 1998. Members elect a Project Leader every y
 
 ## Quality assurance
 
-Testing must have no release-critical bugs: that is the release team's one rule. Several tools help to enforce it, including automated package tests (autopkgtest) and install and upgrade checks (piuparts). The reproducible-builds effort adds another check.
+Testing must have no release-critical bugs: that is the release team's one rule. Several tools help to enforce it, including automated package tests (autopkgtest) and install and upgrade checks (piuparts). The [reproducible-builds](@/glossary.md#reproducible-build) effort adds another check.
 
 ## History
 

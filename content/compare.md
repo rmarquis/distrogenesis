@@ -6,4 +6,4 @@ template = "compare.html"
 reviewed = 2026-12-19
 +++
 
-How does a change get from a developer to a user, and how long is a release supported? Here are the answers for all twelve, by family, oldest first.
+How does a change get from a developer to a user, and how long is a release supported? Here are the answers for all twelve, by family, oldest first. The [glossary](@/glossary.md) explains the terms.

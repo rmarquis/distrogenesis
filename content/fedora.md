@@ -15,9 +15,9 @@ reviewed = 2026-12-19
 
 ## Overview
 
-New Linux technology often reaches users through Fedora first. That was the case for systemd, Wayland by default, PipeWire, and Btrfs by default on desktops. Red Hat sponsors the project and, every few years, starts the next RHEL from a Fedora release.
+New Linux technology often reaches users through Fedora first. That was the case for [systemd](@/glossary.md#init-system), Wayland by default, PipeWire, and Btrfs by default on desktops. Red Hat sponsors the project and, every few years, starts the next RHEL from a Fedora release.
 
-Fedora follows upstream closely and ships free software, apart from some firmware. Its editions, including Workstation, Server, CoreOS, and the Atomic desktops, are all built from the same packages.
+Fedora follows [upstream](@/glossary.md#upstream-and-downstream) closely and ships free software, apart from some firmware. Its editions, including Workstation, Server, CoreOS, and the [Atomic desktops](@/glossary.md#atomic), are all built from the same packages.
 
 ## Development model
 
@@ -25,7 +25,7 @@ Fedora follows upstream closely and ships free software, apart from some firmwar
 {{ <model m={model} focus="fedora" /> }}
 {{ <model_legend m={model} /> }}
 
-All development lands in **Rawhide**, a branch that never stops rolling. About two months before a release, a new branch is cut from it. That branch goes through a Beta and a final freeze, then ships as **Fedora N**. It gets updates until about a month after release N+2, which works out to roughly 13 months.
+All development lands in **Rawhide**, a branch that never stops [rolling](@/glossary.md#rolling-release). About two months before a release, a [new branch](@/glossary.md#branch) is cut from it. That branch goes through a Beta and a [final freeze](@/glossary.md#freeze), then ships as **Fedora N**. It gets updates until about a month after release N+2, which works out to roughly 13 months.
 
 Anyone who wants to make a significant change has to file a Change Proposal, with an owner and a deadline, and get it approved.
 
@@ -37,7 +37,7 @@ The Fedora Council sets the direction. The Fedora Project Leader, who heads it, 
 
 ## Quality assurance
 
-Updates go through a system called Bodhi before they reach users. Testers try them and vote with "karma", while openQA and other automated tests check them too. For a whole release, the project works through a written list of criteria and then holds a public go/no-go meeting. If the answer is no-go, the release slips.
+Updates go through a system called Bodhi before they reach users. Testers try them and vote with "karma", while openQA and other [automated tests](@/glossary.md#automated-gate) check them too. For a whole release, the project works through a written list of criteria and then holds a public go/no-go meeting. If the answer is no-go, the release slips.
 
 ## History
 

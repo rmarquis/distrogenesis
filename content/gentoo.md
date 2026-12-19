@@ -15,7 +15,7 @@ reviewed = 2026-12-19
 
 ## Overview
 
-On Gentoo, you normally compile your software on your own machine. The Portage package manager does the work, and USE flags let you turn optional features on or off in every package. Two systems built from the same tree can end up very different. If you would rather not compile, Gentoo has also offered prebuilt binary packages since 2023.
+On Gentoo, you normally [compile your software](@/glossary.md#building-from-source) on your own machine. The Portage [package manager](@/glossary.md#package-manager) does the work, and USE flags let you turn optional features on or off in every package. Two systems built from the same tree can end up very different. If you would rather not compile, Gentoo has also offered prebuilt binary packages since 2023.
 
 Daniel Robbins created the project in 1999. ChromeOS still builds with Portage today.
 

@@ -9,16 +9,16 @@ Most distributions start from an existing one and change the desktop, the defaul
 
 <div class="alert">
   
-  To be included, a distribution must meet the four core criteria, or be a major hard fork with its own infrastructure and wide downstream influence. We made room for the enterprise branches of two foundations and for one honorable mention.
+  To be included, a distribution must meet the four core criteria, or be a major [hard fork](@/glossary.md#fork) with its own infrastructure and wide downstream influence. We made room for the enterprise branches of two foundations and for one honorable mention.
 </div>
 
 <div class="criteria-table">
 
 | Criterion | Description |
 |-----------|-------------|
-| **Independent Origin** | It was created from scratch or no longer depends on its parent distribution. It has its own package manager, build system, and release engineering. |
+| **Independent Origin** | It was created from scratch or no longer depends on its parent distribution. It has its own [package manager](@/glossary.md#package-manager), build system, and release engineering. |
 | **Unique Ecosystem** | It built its own tools for managing a system, above all a recognizable package manager and build system, and its community identifies with them. |
-| **Systemic Influence** | Others adopted its technology, philosophy, or development model, and that changed Linux as a whole. A large, active downstream tree is strong evidence. |
+| **Systemic Influence** | Others adopted its technology, philosophy, or development model, and that changed Linux as a whole. A large, active [downstream tree](@/glossary.md#upstream-and-downstream) is strong evidence. |
 | **Sustainable Governance** | A viable community, company, or foundation has actively developed it as a complete, general-purpose operating system for a decade or more. |
 | **Major Hard Fork Exception** | It began as a derivative but established its own infrastructure, governance, and large downstream tree. Its influence and governance must be comparable to those of the independent foundations. |
 | **Honorable Mention** | It falls outside the traditional general-purpose distributions, but it contributed something of its own: a specialty, a way to learn, or a new paradigm. |

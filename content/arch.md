@@ -15,7 +15,7 @@ reviewed = 2026-12-19
 
 ## Overview
 
-Arch installs almost nothing by default. You choose the rest, and you are expected to understand what you have built. Judd Vinet founded it in 2002 as a rolling, binary distribution that ships software close to how upstream releases it.
+Arch installs almost nothing by default. You choose the rest, and you are expected to understand what you have built. Judd Vinet founded it in 2002 as a [rolling](@/glossary.md#rolling-release), binary distribution that ships software close to how [upstream](@/glossary.md#upstream-and-downstream) releases it.
 
 What you get for the effort is current software, a simple packaging format, and the Arch Wiki, which people read well beyond Arch.
 
@@ -39,7 +39,7 @@ A core package leaves the testing repositories only after other maintainers or v
 
 ## History
 
-Judd Vinet wanted a distribution as simple as CRUX but with a real binary package manager, so he wrote pacman.
+Judd Vinet wanted a distribution as simple as CRUX but with a real [binary package manager](@/glossary.md#package-manager), so he wrote pacman.
 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">2002</span> Arch Linux 0.1 "Homer" released.</div>

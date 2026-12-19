@@ -23,7 +23,7 @@ RHEL is Red Hat's commercial distribution. The subscription pays for support, ce
 {{ <model m={model} focus="rhel" /> }}
 {{ <model_legend m={model} /> }}
 
-Every three years or so, Red Hat forks a Fedora release into a new major version of **CentOS Stream**. RHEL 10, for example, came from Fedora 40. CentOS Stream is where Red Hat engineers and outside contributors land their changes, and it works as a running preview of the next **RHEL** minor release. Red Hat cuts one of those (N.1, N.2…) every six months.
+Every three years or so, Red Hat [forks](@/glossary.md#fork) a Fedora release into a new major version of **CentOS Stream**. RHEL 10, for example, came from Fedora 40. CentOS Stream is where Red Hat engineers and outside contributors land their changes, and it works as a running preview of the next **RHEL** minor release. Red Hat cuts one of those (N.1, N.2…) every six months.
 
 Each major version gets five years of full support and five of maintenance. Customers who want to stay on certain minor releases for longer can add the Extended Life Cycle Premium.
 
@@ -33,7 +33,7 @@ Red Hat, owned by IBM since 2019, decides what goes into RHEL. It is a product, 
 
 ## Quality assurance
 
-No change lands in CentOS Stream until it passes automated tests. Red Hat certifies each release with hardware and software vendors, and against security standards such as FIPS 140 and Common Criteria. The kernel ABI and core libraries stay stable for the whole of a major version.
+No change lands in CentOS Stream until it passes [automated tests](@/glossary.md#automated-gate). Red Hat certifies each release with hardware and software vendors, and against security standards such as FIPS 140 and Common Criteria. The kernel ABI and core libraries stay stable for the whole of a major version.
 
 ## History
 

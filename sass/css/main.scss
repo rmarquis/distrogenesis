@@ -574,6 +574,16 @@ details.prompt {
     }
 }
 
+// Terms explained in the glossary: quieter than other links
+a[href*="/glossary/#"] {
+    color: inherit;
+    text-decoration: underline dotted var(--accent);
+
+    &:hover {
+        color: var(--accent);
+    }
+}
+
 // Charts are drawn twice: a wide version, and a narrow one for small screens
 svg.narrow {
     display: none;

@@ -15,7 +15,7 @@ reviewed = 2026-12-19
 
 ## Overview
 
-Patrick Volkerding released Slackware in 1993, and no Linux distribution still maintained is older. It has stayed close to traditional Unix: plain-text configuration, BSD-style init scripts, and packages that are simple tarballs. Nothing resolves dependencies for you, so you are expected to know what you install. In return, little changes from one release to the next.
+Patrick Volkerding released Slackware in 1993, and no Linux distribution still maintained is older. It has stayed close to traditional Unix: plain-text configuration, BSD-style [init scripts](@/glossary.md#init-system), and packages that are simple tarballs. Nothing [resolves dependencies](@/glossary.md#package-manager) for you, so you are expected to know what you install. In return, little changes from one release to the next.
 
 ## Development model
 

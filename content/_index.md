@@ -12,7 +12,7 @@ There are hundreds of Linux distributions, and most of them are built on a few *
 
 ## What sets them apart
 
-A distribution takes software from upstream projects and gets it to its users. How it does that comes down to three questions, and every page here answers them in the same order. Each page also has a [character](characters/), an imagined person who stands for the distribution.
+A distribution takes software from [upstream projects](@/glossary.md#upstream-and-downstream) and gets it to its users. How it does that comes down to three questions, and every page here answers them in the same order. Each page also has a [character](characters/), an imagined person who stands for the distribution. If a term is new to you, look it up in the [glossary](@/glossary.md).
 
 {{ <schematic /> }}
 

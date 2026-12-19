@@ -15,7 +15,7 @@ reviewed = 2026-12-19
 
 ## Overview
 
-SUSE sponsors openSUSE, a community project that ships two distributions from one development pipeline. **Tumbleweed** is a rolling release that is tested before it reaches you. **Leap** is the stable one, and it shares its core with SUSE Linux Enterprise.
+SUSE sponsors openSUSE, a community project that ships two distributions from one development pipeline. **Tumbleweed** is a [rolling release](@/glossary.md#rolling-release) that is tested before it reaches you. **Leap** is the stable one, and it shares its core with SUSE Linux Enterprise.
 
 Other projects use its tools too. The Open Build Service builds packages for many distributions, and openQA also tests Fedora and Debian.
 

@@ -15,9 +15,9 @@ reviewed = 2026-12-19
 
 ## Overview
 
-You describe a NixOS system in a configuration file: its packages, its services, its users. Nix then builds the system from that description. Every package lives in its own directory, named by a hash of all its inputs, so versions never overwrite each other. If a change goes wrong, you pick the previous version from the boot menu.
+NixOS is [declarative](@/glossary.md#declarative): you describe the system in a configuration file, with its packages, services, and users. Nix then builds the system from that description. Every package lives in its own directory, named by a hash of all its inputs, so versions never overwrite each other. If a change goes wrong, you pick the previous version from the boot menu.
 
-The Nix package manager came first. Eelco Dolstra designed it during his PhD research at Utrecht University.
+The Nix [package manager](@/glossary.md#package-manager) came first. Eelco Dolstra designed it during his PhD research at Utrecht University.
 
 ## Development model
 
@@ -27,7 +27,7 @@ The Nix package manager came first. Eelco Dolstra designed it during his PhD res
 
 All packages and system modules live in one large git repository, **nixpkgs**, where contributors open pull requests. Changes that rebuild many packages go through a separate staging branch first. The Hydra build farm builds master continuously, and the **nixos-unstable** channel moves forward only when its tests pass.
 
-Every May and November, the project creates a **stable branch**. It gets security and bug fixes for about seven months, so you have a month to upgrade once the next release is out.
+Every May and November, the project creates a [**stable branch**](@/glossary.md#branch). It gets security and bug fixes for about seven months, so you have a month to upgrade once the next release is out.
 
 ## Governance
 
@@ -35,7 +35,7 @@ An elected Steering Committee has led the project since 2024, under a community 
 
 ## Quality assurance
 
-Hydra runs NixOS integration tests in virtual machines, and a channel cannot advance if they fail. Builds are cut off from the network and the rest of the system. As a result, many of them are bit-for-bit reproducible.
+Hydra runs NixOS integration tests in virtual machines, and a channel cannot advance if they fail. Builds are cut off from the network and the rest of the system. As a result, many of them are [bit-for-bit reproducible](@/glossary.md#reproducible-build).
 
 ## History
 
