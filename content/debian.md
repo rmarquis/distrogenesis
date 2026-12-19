@@ -1,6 +1,6 @@
 +++
 title = "Debian"
-description = "A model of community-driven Linux development, built on democratic governance and free software principles since 1993."
+description = "The volunteer-run distribution behind much of the Linux world, governed by its own constitution since 1998."
 [extra]
 logo = "debian.svg"
 logo_alt = "Debian logo"
@@ -15,7 +15,9 @@ reviewed = 2026-12-19
 
 ## Overview
 
-Debian is a volunteer-run distribution that Ian Murdock founded in 1993. Two documents bind it: its Social Contract and the Debian Free Software Guidelines. The project created the .deb format and APT, supports many hardware architectures, and underlies a large share of the Linux world. Its stable release is conservative by design: once published, it changes as little as possible.
+Debian is run by volunteers. Ian Murdock founded it in 1993, and two documents still bind it: the Social Contract and the Debian Free Software Guidelines. The project created the .deb format and APT, supports many hardware architectures, and underlies a large share of the Linux world.
+
+Its stable release is conservative on purpose. Once published, it changes as little as possible.
 
 ## Development model
 
@@ -23,15 +25,17 @@ Debian is a volunteer-run distribution that Ian Murdock founded in 1993. Two doc
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-Developers upload packages to **unstable**, nicknamed sid, which is never released; uncertain work goes to **experimental** first. After a few days, a package migrates automatically from unstable to **testing** if it builds on every release architecture, passes its automated tests, and has no new release-critical bugs. Roughly every two years, testing is frozen in stages while developers fix bugs, and it then becomes the new **stable**. From then on, stable receives only security updates and fixes for serious bugs, bundled into point releases (13.1, 13.2…) every couple of months.
+Developers upload packages to **unstable**, nicknamed sid, which is never released. Work they are unsure about goes to **experimental** first. After a few days, a package moves from unstable to **testing** on its own, provided it builds on every release architecture, passes its automated tests, and has no new release-critical bugs.
+
+Roughly every two years, testing is frozen in stages while developers fix bugs, and then it becomes the new **stable**. From that point, stable gets only security updates and fixes for serious bugs, collected into a point release (13.1, 13.2…) every couple of months.
 
 ## Governance
 
-A Constitution, adopted in 1998, sets the rules. Members elect a Project Leader every year, a Technical Committee settles technical disputes, and any developer can propose a General Resolution for all members to vote on.
+Debian has had a Constitution since 1998. Members elect a Project Leader every year, and a Technical Committee settles technical disputes. Any developer can also propose a General Resolution, which goes to a vote of all members.
 
 ## Quality assurance
 
-The release team has one rule: no release-critical bugs in testing. Automated package tests (autopkgtest), install and upgrade checks (piuparts), and the reproducible-builds effort support it.
+Testing must have no release-critical bugs: that is the release team's one rule. Several tools help to enforce it, including automated package tests (autopkgtest) and install and upgrade checks (piuparts). The reproducible-builds effort adds another check.
 
 ## History
 
@@ -53,9 +57,9 @@ Ian Murdock announced Debian as a distribution to be built "openly, in the spiri
 
 ## Compared with
 
-- **[Ubuntu](@/ubuntu.md):** Ubuntu imports its packages from sid, but releases on a fixed six-month calendar instead of "when it's ready".
-- **[Fedora](@/fedora.md):** Fedora releases every six months and supports each release for about a year; Debian supports each release for years.
-- **[Arch](@/arch.md):** sid rolls as Arch does, but it is a development branch, not a release that Debian supports.
+- **[Ubuntu](@/ubuntu.md):** Ubuntu takes its packages from sid and releases them every six months, on a fixed date. Debian waits until testing is ready.
+- **[Fedora](@/fedora.md):** You would go through several Fedora releases in the lifetime of one Debian stable. Fedora's software is newer; Debian leaves you alone for longer.
+- **[Arch](@/arch.md):** sid rolls much like Arch, but it is where Debian does its development, not a release it supports.
 
 ## Personality
 

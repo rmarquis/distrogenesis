@@ -1,6 +1,6 @@
 +++
 title = "Arch Linux"
-description = "A lightweight, rolling-release Linux distribution that gives users simplicity, control, and current software."
+description = "A rolling distribution that installs almost nothing by default and leaves the rest to you."
 [extra]
 logo = "arch.svg"
 logo_alt = "Arch Linux logo"
@@ -15,7 +15,9 @@ reviewed = 2026-12-19
 
 ## Overview
 
-Arch is a minimal, binary, rolling-release distribution that Judd Vinet founded in 2002. It ships software close to how upstream releases it, installs almost nothing by default, and expects users to build and understand their own system. In exchange, they get current packages, a simple packaging format, and the Arch Wiki, a widely read Linux reference.
+Arch installs almost nothing by default. You choose the rest, and you are expected to understand what you have built. Judd Vinet founded it in 2002 as a rolling, binary distribution that ships software close to how upstream releases it.
+
+What you get for the effort is current software, a simple packaging format, and the Arch Wiki, which people read well beyond Arch.
 
 ## Development model
 
@@ -23,15 +25,17 @@ Arch is a minimal, binary, rolling-release distribution that Judd Vinet founded 
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-Arch has no releases. When upstream publishes a new version, a maintainer packages it and publishes it in the main repositories. Core packages, and updates that could cause problems, go through a testing repository first. For most packages, that takes days, not months. Maintainers prepare large rebuilds, such as those for a new Python or toolchain, in a separate staging repository so that they land in one piece. Packages are built from plain shell recipes (PKGBUILDs), the same format that powers the user-run AUR. When an update needs manual action, the Arch news feed announces it.
+Arch has no releases. When upstream publishes a new version, a maintainer packages it and puts it in the main repositories, usually within days. Core packages, and updates that could cause problems, go through a testing repository first. Large rebuilds, such as those for a new Python or toolchain, are prepared in a separate staging repository so that they land in one piece.
+
+Packages are built from plain shell recipes (PKGBUILDs), and the user-run AUR uses the same format. When an update needs you to do something by hand, the Arch news feed says so.
 
 ## Governance
 
-The staff elect a Project Leader to coordinate the project; Levente Polyak has held the role since 2020 and was re-elected in 2026. Volunteer developers and package maintainers look after the packages, and larger changes go through a public RFC process.
+The staff elect a Project Leader to coordinate the project. Levente Polyak has held the role since 2020 and was re-elected in 2026. Volunteer developers and package maintainers look after the packages, and larger changes go through a public RFC process.
 
 ## Quality assurance
 
-Before a core package leaves the testing repositories, other maintainers or volunteer testers must sign off on it. Beyond that, Arch relies on fixing reported bugs quickly and on users reading the news before they upgrade.
+A core package leaves the testing repositories only after other maintainers or volunteer testers sign off on it. Beyond that, Arch counts on fixing bugs quickly once they are reported, and on you reading the news before you upgrade.
 
 ## History
 
@@ -53,9 +57,9 @@ Judd Vinet wanted a distribution as simple as CRUX but with a real binary packag
 
 ## Compared with
 
-- **[Debian](@/debian.md):** Debian holds software back for years to stabilize it; Arch ships it within days.
-- **[openSUSE Tumbleweed](@/opensuse.md):** both roll, but openQA gates every Tumbleweed snapshot; Arch relies on its maintainers and users.
-- **[Gentoo](@/gentoo.md):** both roll, but Gentoo normally builds from source; Arch ships binaries and keeps source builds optional.
+- **[Debian](@/debian.md):** A new version can reach Arch within days. Debian stable may not have it for two years, but it won't change under you either.
+- **[openSUSE Tumbleweed](@/opensuse.md):** Tumbleweed rolls too, with a safety net: openQA tests each snapshot as a whole before anyone gets it. Arch depends on its maintainers and users to catch problems.
+- **[Gentoo](@/gentoo.md):** Choose Gentoo if you want to decide how your software is compiled. Arch gives you binaries, and building from source is optional.
 
 ## Personality
 

@@ -1,6 +1,6 @@
 +++
 title = "Ubuntu"
-description = "A distribution that helped bring Linux to mainstream users and built its own infrastructure and releases on top of Debian."
+description = "Debian's packages on a fixed calendar, with Canonical's own infrastructure, releases, and long-term support."
 [extra]
 logo = "ubuntu.svg"
 logo_alt = "Ubuntu logo"
@@ -15,7 +15,9 @@ reviewed = 2026-12-19
 
 ## Overview
 
-Mark Shuttleworth's company, Canonical, created Ubuntu in 2004 to make Debian easy to install and predictable to run. Ubuntu ships on a fixed calendar and names its releases by year and month (24.04 is April 2024). It is common on cloud servers and developer laptops, and it is the default in the Windows Subsystem for Linux (WSL). It started as a Debian derivative but now runs its own infrastructure, archive, and release process.
+Mark Shuttleworth's company, Canonical, created Ubuntu in 2004 to make Debian easy to install and predictable to run. Releases follow a fixed calendar and are named after their year and month, so 24.04 came out in April 2024.
+
+You will find it on cloud servers and developer laptops, and it is what the Windows Subsystem for Linux (WSL) installs by default. It began as a Debian derivative, but the infrastructure, the archive, and the release process are now its own.
 
 ## Development model
 
@@ -23,15 +25,17 @@ Mark Shuttleworth's company, Canonical, created Ubuntu in 2004 to make Debian ea
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-Each cycle begins by importing packages from **Debian unstable**. Ubuntu developers add their own changes and stop importing at the Debian Import Freeze; feature, interface, and kernel freezes follow. The release ships in April or October, whether or not every feature made it. As in Debian, automated tests act as a gate: a package moves from the "proposed" pocket to the release only after it passes them. The April release of every even year is an **LTS**, with five years of standard support. Ubuntu Pro extends it to ten, and a paid add-on to fifteen. Interim releases last nine months.
+Each cycle begins by importing packages from **Debian unstable**. Ubuntu developers add their own changes until the Debian Import Freeze stops the flow, and feature, interface, and kernel freezes follow. The release then ships in April or October, even if some features have to wait. As in Debian, a package leaves the "proposed" pocket only after it passes automated tests.
+
+In even years, the April release is an **LTS**, with five years of standard support. Ubuntu Pro extends that to ten, and a paid add-on to fifteen. The interim releases last nine months.
 
 ## Governance
 
-Canonical employs most core developers and has the final say; historically, Mark Shuttleworth held a tie-breaking role. A Technical Board oversees technical policy, and a Community Council oversees the community.
+Canonical employs most of the core developers and has the final say. Historically, Mark Shuttleworth held a tie-breaking role. A Technical Board oversees technical policy, and a Community Council looks after the community.
 
 ## Quality assurance
 
-Updates to released versions follow the Stable Release Update process: each fix needs a test case and must be verified before it is published. Updates are then phased: they reach a growing share of users, so that a bad one can be stopped early.
+Once a version is out, fixes follow the Stable Release Update process: each one needs a test case, and someone must verify it before it is published. Even then, it reaches only some users at first. The share grows over time, so a bad update can be stopped before everyone has it.
 
 ## History
 
@@ -53,9 +57,9 @@ In 2004, Shuttleworth gathered a team of Debian developers to ship a desktop Lin
 
 ## Compared with
 
-- **[Debian](@/debian.md):** both use the same packages and tools, but Ubuntu releases on a fixed calendar, Debian "when it's ready".
-- **[Fedora](@/fedora.md):** both release every six months, but Fedora has no long-term releases.
-- **[RHEL](@/rhel.md):** both promise about ten years of support, but the first five years of Ubuntu LTS updates are free for everyone.
+- **[Debian](@/debian.md):** The packages and tools will look familiar. What changes is the calendar: Ubuntu's release dates are fixed, and Debian's are not.
+- **[Fedora](@/fedora.md):** Fedora also releases every six months, but it has nothing like an LTS. Ubuntu lets you stay on one release for five years.
+- **[RHEL](@/rhel.md):** With either one, you can keep the same release for about ten years. RHEL sells that as a subscription; Ubuntu LTS gives everyone the first five years free.
 
 ## Personality
 

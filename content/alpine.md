@@ -1,6 +1,6 @@
 +++
 title = "Alpine Linux"
-description = "A minimalist, security-first Linux distribution widely used as a base for container images."
+description = "A small, security-minded distribution, best known as a base for container images."
 [extra]
 logo = "alpine.svg"
 logo_alt = "Alpine Linux logo"
@@ -15,7 +15,9 @@ reviewed = 2026-12-19
 
 ## Overview
 
-Alpine is a small, security-minded distribution. It builds on musl libc and BusyBox instead of the usual glibc and GNU tools, manages packages with its own apk, and runs OpenRC instead of systemd. Natanael Copa started it in 2005 for routers and firewalls. Its base container image is only a few megabytes, which later made it a popular base for Docker images.
+Alpine is tiny: its base container image is only a few megabytes, which made it a popular base for Docker images. That came later, though. Natanael Copa started it in 2005 for routers and firewalls.
+
+It also leaves out some of the usual parts. Alpine uses musl libc and BusyBox instead of glibc and the GNU tools, and OpenRC instead of systemd. Its package manager, apk, is its own.
 
 ## Development model
 
@@ -23,19 +25,21 @@ Alpine is a small, security-minded distribution. It builds on musl libc and Busy
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-All changes land in **edge**, a rolling branch built from the aports git repository. Every May and November, the project cuts a **stable branch** (3.21, 3.22…) from edge and releases it. From then on it receives only security and bug fixes, published as point releases. Packages in the main repository are supported for two years; those in the community repository, only until the next stable release.
+All changes land in **edge**, a rolling branch built from the aports git repository. Every May and November, the project cuts a **stable branch** (3.21, 3.22…) from edge and releases it. After that, the branch gets only security and bug fixes, published as point releases.
+
+How long a package is supported depends on its repository. Those in main get two years. Those in community are supported only until the next stable release.
 
 ## Governance
 
-In 2021, the project set up an Alpine Council, its highest authority, which handles organization and donors, and a Technical Steering Committee for day-to-day technical decisions. Volunteers do most of the work, and sponsors donate the infrastructure.
+The project set up two bodies in 2021. The Alpine Council is the highest authority and handles organization and donors. The Technical Steering Committee makes the day-to-day technical decisions. Volunteers do most of the work, and sponsors donate the infrastructure.
 
 ## Quality assurance
 
-CI builds and tests every merge request to aports on all supported architectures. Packages are compiled with hardening flags, and the small default install leaves less to attack.
+CI builds and tests every merge request to aports on all supported architectures. For security, packages are compiled with hardening flags, and the small default install leaves less to attack.
 
 ## History
 
-Alpine began as a fork of LEAF, a router distribution, and grew from embedded devices into a common base for containers.
+Alpine began as a fork of LEAF, a router distribution. From embedded devices, it grew into a common base for containers.
 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">2005</span> Natanael Copa starts Alpine as a fork of LEAF.</div>
@@ -53,9 +57,9 @@ Alpine began as a fork of LEAF, a router distribution, and grew from embedded de
 
 ## Compared with
 
-- **[Debian](@/debian.md):** both cut stable releases from a rolling branch, but Alpine does so every six months, Debian about every two years.
-- **[Fedora](@/fedora.md):** both release every six months, but Alpine supports its main packages about twice as long.
-- **[Arch](@/arch.md):** Alpine's edge rolls as Arch does, but most Alpine users run the stable branches.
+- **[Debian](@/debian.md):** Alpine cuts a stable release from its rolling branch every six months. Debian does it about every two years, after a long freeze.
+- **[Fedora](@/fedora.md):** They release at the same pace, but Alpine supports the packages in its main repository for about twice as long.
+- **[Arch](@/arch.md):** edge is Alpine's answer to Arch, a branch that always rolls. Most Alpine users run a stable branch instead.
 
 ## Personality
 

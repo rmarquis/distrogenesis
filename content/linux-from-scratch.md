@@ -15,7 +15,9 @@ reviewed = 2026-12-19
 
 ## Overview
 
-Linux From Scratch is not a distribution but a book. It explains, step by step, how to compile a complete Linux system from source code, beginning with a temporary toolchain and ending with a system that boots. It has no package manager and no installer: the reader types every command. Gerard Beekmans wrote the first version in 1999, and the book has since taught many readers how a Linux system fits together.
+Linux From Scratch is a book, not a distribution. It takes you through compiling a complete Linux system from source code, from a temporary toolchain to a system that boots. There is no installer and no package manager. You type every command yourself.
+
+Gerard Beekmans wrote the first version in 1999, and many readers have since learned from it how a Linux system fits together.
 
 ## Development model
 
@@ -23,7 +25,9 @@ Linux From Scratch is not a distribution but a book. It explains, step by step, 
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-The editors update the **development book** continuously as upstream projects release new versions. Since version 13.0, it covers systemd only; the variant with SysV init remains at 12.4. Twice a year, they freeze the book, build it end to end, and release it as a numbered version. A companion book, **Beyond LFS**, adds desktops, servers, and applications. There are no updates to install: when you want newer software, you rebuild it yourself.
+The editors keep the **development book** up to date as upstream projects release new versions. Twice a year, they freeze it, build it end to end, and release it as a numbered version. Since version 13.0, it covers systemd only; the variant with SysV init remains at 12.4.
+
+A companion book, **Beyond LFS**, adds desktops, servers, and applications. Your finished system gets no updates. When you want newer software, you rebuild it.
 
 ## Governance
 
@@ -31,7 +35,7 @@ A small group of editors, led by Bruce Dubbs, maintains the books. Discussion an
 
 ## Quality assurance
 
-Before each release, the editors build the whole book from start to finish, largely automating the work with the ALFS tool jhalfs. They check that each package version compiles and passes its own test suite.
+Before each release, the editors build the whole book from start to finish, with most of the work automated by jhalfs, the ALFS tool. They check that every package compiles and passes its own test suite.
 
 ## History
 
@@ -52,9 +56,9 @@ Gerard Beekmans found existing distributions hard to understand, so he built his
 
 ## Compared with
 
-- **[Gentoo](@/gentoo.md):** both compile everything, but Gentoo automates the work with Portage; LFS has you do it by hand.
-- **[Arch](@/arch.md):** Arch's minimal install teaches you the system; LFS goes further and has you build the system itself.
-- **[Slackware](@/slackware.md):** both are simple and traditional, but Slackware gives you binaries and security updates.
+- **[Gentoo](@/gentoo.md):** Gentoo compiles software too, but Portage does the work. Here you do it by hand, at least once.
+- **[Arch](@/arch.md):** Installing Arch teaches you how to put a system together from packages. LFS makes you build what is inside them.
+- **[Slackware](@/slackware.md):** Slackware is the one to run if you like simple, traditional systems but also want binaries and security updates.
 
 ## Personality
 

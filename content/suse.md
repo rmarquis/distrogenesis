@@ -1,6 +1,6 @@
 +++
 title = "SUSE Linux Enterprise"
-description = "SUSE's commercial Linux distribution, built from openSUSE Factory, tested, and supported for the long term."
+description = "SUSE's commercial distribution, built from openSUSE Factory and supported for a decade or more."
 [extra]
 logo = "suse.svg"
 logo_alt = "SUSE Linux Enterprise logo"
@@ -15,7 +15,9 @@ reviewed = 2026-12-19
 
 ## Overview
 
-SUSE Linux Enterprise (SLE) is SUSE's commercial distribution; its main product is SUSE Linux Enterprise Server (SLES). It is strong in Europe, on mainframes (IBM Z), and as a platform for SAP. Unlike most enterprise distributions, SLE shares its base openly: openSUSE Leap is built from the same binary packages.
+SUSE Linux Enterprise (SLE) is what SUSE sells, mainly as SUSE Linux Enterprise Server (SLES). It is strong in Europe, on mainframes (IBM Z), and as a platform for SAP.
+
+Most enterprise distributions keep their base to themselves. SLE shares it: openSUSE Leap is built from the same binary packages.
 
 ## Development model
 
@@ -23,15 +25,17 @@ SUSE Linux Enterprise (SLE) is SUSE's commercial distribution; its main product 
 {{ <model m={model} focus="sle" /> }}
 {{ <model_legend m={model} /> }}
 
-A new major version starts from a snapshot of **openSUSE Factory**, the same development tree that feeds Tumbleweed. SUSE stabilizes the snapshot into the **SLE core**, which then receives one feature update a year. SLE 15 called these updates service packs (SP1 to SP7); SLES 16, released in 2025, calls them minor releases (16.0, 16.1…). SUSE supports each major version for a decade or more, and paid long-term support (LTSS, called LTS since SLES 16) keeps an older update level alive. **openSUSE Leap** is built from the same core binaries, so a fix in SLE reaches Leap too.
+A new major version starts from a snapshot of **openSUSE Factory**, the tree that also feeds Tumbleweed. SUSE stabilizes it into the **SLE core**, which then gets one feature update a year. In SLE 15, these updates were called service packs (SP1 to SP7). Since SLES 16, released in 2025, they are minor releases (16.0, 16.1…).
+
+SUSE supports each major version for a decade or more. Customers who need to stay on an older update level can pay for long-term support (LTSS, called LTS since SLES 16). **openSUSE Leap** uses the same core binaries, so a fix in SLE reaches Leap too.
 
 ## Governance
 
-SLE is a product: SUSE's product managers and engineers decide what goes in. The investment firm EQT has owned SUSE since 2019. The community influences SLE through openSUSE Factory and through upstream projects.
+SLE is a product, and SUSE's product managers and engineers decide what goes in. SUSE itself has belonged to the investment firm EQT since 2019. The community has its say earlier, in openSUSE Factory and in the upstream projects.
 
 ## Quality assurance
 
-openQA, which SUSE created, tests every build, and maintenance updates go through the same automated testing before release. Releases are certified for SAP workloads, for major vendors' hardware, and against security standards such as Common Criteria and FIPS 140.
+SUSE created openQA and uses it to test every build. Maintenance updates go through the same automated tests before they are released. Releases are also certified for SAP workloads, for major vendors' hardware, and against security standards such as Common Criteria and FIPS 140.
 
 ## History
 
@@ -53,9 +57,9 @@ SUSE started in Nuremberg in 1992. It sold its first enterprise server product i
 
 ## Compared with
 
-- **[RHEL](@/rhel.md):** both follow the same enterprise model, but RHEL's free rebuilds come from outside companies; SLE's free counterpart, Leap, comes from its own community.
-- **[openSUSE Leap](@/opensuse.md):** both use the same base binaries, but Leap is free and supported by its community.
-- **[Ubuntu LTS](@/ubuntu.md):** both offer support for about ten years, but Ubuntu is built from Debian and releases on a fixed calendar.
+- **[RHEL](@/rhel.md):** The business model is the same. If you want the system without paying, RHEL's free rebuilds come from outside companies, while SLE's counterpart, Leap, comes from its own community.
+- **[openSUSE Leap](@/opensuse.md):** The base binaries are identical. With SLE you pay for SUSE's support; with Leap you rely on the community.
+- **[Ubuntu LTS](@/ubuntu.md):** Ubuntu can also be supported for ten years or more. It is built from Debian, though, and you know the date of the next LTS in advance.
 
 ## Personality
 

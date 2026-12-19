@@ -1,6 +1,6 @@
 +++
 title = "Red Hat Enterprise Linux (RHEL)"
-description = "Red Hat's commercial Linux distribution, stabilized from Fedora, certified with hardware and software vendors, and supported for ten years."
+description = "Red Hat's commercial distribution: Fedora, stabilized, certified, and supported for ten years."
 [extra]
 logo = "redhat.svg"
 logo_alt = "Red Hat Enterprise Linux logo"
@@ -15,7 +15,7 @@ reviewed = 2026-12-19
 
 ## Overview
 
-RHEL is Red Hat's commercial distribution, sold as a subscription that includes support, certifications, and a decade of updates. Red Hat builds it from Fedora, freezes and hardens it, and keeps it compatible for its entire life: software certified on RHEL 9.0 still runs on RHEL 9.10. That predictability made RHEL a reference platform for enterprise software vendors.
+RHEL is Red Hat's commercial distribution. The subscription pays for support, certifications, and a decade of updates. Red Hat starts from Fedora, freezes and hardens it, and then keeps it compatible for its entire life, so software certified on RHEL 9.0 still runs on RHEL 9.10. That is why so many enterprise software vendors use RHEL as a reference platform.
 
 ## Development model
 
@@ -23,19 +23,21 @@ RHEL is Red Hat's commercial distribution, sold as a subscription that includes 
 {{ <model m={model} focus="rhel" /> }}
 {{ <model_legend m={model} /> }}
 
-Every three years or so, Red Hat forks a Fedora release into a new major version of **CentOS Stream**: RHEL 10 came from Fedora 40. CentOS Stream is a continuously updated preview of the next **RHEL** minor release, and it is where Red Hat engineers and outside contributors land their changes. Every six months, Red Hat cuts a new minor release (N.1, N.2…) from it. Each major version gets five years of full support and five of maintenance; the optional Extended Life Cycle Premium lets customers stay on some minor releases longer.
+Every three years or so, Red Hat forks a Fedora release into a new major version of **CentOS Stream**. RHEL 10, for example, came from Fedora 40. CentOS Stream is where Red Hat engineers and outside contributors land their changes, and it works as a running preview of the next **RHEL** minor release. Red Hat cuts one of those (N.1, N.2…) every six months.
+
+Each major version gets five years of full support and five of maintenance. Customers who want to stay on certain minor releases for longer can add the Extended Life Cycle Premium.
 
 ## Governance
 
-RHEL is a product, not a community project: Red Hat, owned by IBM since 2019, decides what goes in. Outsiders influence it through Fedora, where the community governs, and through contributions to CentOS Stream.
+Red Hat, owned by IBM since 2019, decides what goes into RHEL. It is a product, not a community project. Outsiders can still influence it, either through Fedora, where the community governs, or by contributing to CentOS Stream.
 
 ## Quality assurance
 
-Automated tests gate every change to CentOS Stream before it lands. Red Hat certifies each release with hardware and software vendors and against security standards such as FIPS 140 and Common Criteria. Within a major version, the kernel ABI and core libraries stay stable.
+No change lands in CentOS Stream until it passes automated tests. Red Hat certifies each release with hardware and software vendors, and against security standards such as FIPS 140 and Common Criteria. The kernel ABI and core libraries stay stable for the whole of a major version.
 
 ## History
 
-Red Hat started selling boxed Linux in 1994. In 2003, it split its free distribution into the community-run Fedora and the paid RHEL, a model that other enterprise vendors also use.
+Red Hat started selling boxed Linux in 1994. In 2003, it split its free distribution into the community-run Fedora and the paid RHEL. Other enterprise vendors use the same model today.
 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">1995</span> Red Hat Linux introduces the RPM package format.</div>
@@ -53,9 +55,9 @@ Red Hat started selling boxed Linux in 1994. In 2003, it split its free distribu
 
 ## Compared with
 
-- **[Fedora](@/fedora.md):** Fedora is the same code years earlier, released every six months and supported for about a year.
-- **[SUSE Linux Enterprise](@/suse.md):** both follow the same enterprise model, but SLE's community sibling, openSUSE Leap, ships the same binaries as SLE.
-- **[Debian](@/debian.md):** both promise stability, but Debian delivers it through volunteers, without a subscription.
+- **[Fedora](@/fedora.md):** Fedora shows you what RHEL may look like in a few years. It moves every six months, and each release lasts about a year.
+- **[SUSE Linux Enterprise](@/suse.md):** This is RHEL's closest counterpart. SUSE's community distribution, openSUSE Leap, ships the same binaries as the paid product; Fedora does not.
+- **[Debian](@/debian.md):** Debian is just as serious about stability, but volunteers do the work and there is no subscription.
 
 ## Personality
 

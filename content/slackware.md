@@ -1,6 +1,6 @@
 +++
 title = "Slackware"
-description = "The oldest Linux distribution still maintained, true to Unix philosophy in its simplicity and stability."
+description = "The oldest Linux distribution still maintained, run by its founder and close to traditional Unix."
 [extra]
 logo = "slackware.svg"
 logo_alt = "Slackware logo"
@@ -15,7 +15,7 @@ reviewed = 2026-12-19
 
 ## Overview
 
-Slackware, which Patrick Volkerding first released in 1993, is the oldest Linux distribution still maintained. It stays close to traditional Unix: plain-text configuration, BSD-style init scripts, and packages that are simple tarballs, with no automatic dependency resolution. Slackware expects users to know what they install. In return, it changes little from one release to the next.
+Patrick Volkerding released Slackware in 1993, and no Linux distribution still maintained is older. It has stayed close to traditional Unix: plain-text configuration, BSD-style init scripts, and packages that are simple tarballs. Nothing resolves dependencies for you, so you are expected to know what you install. In return, little changes from one release to the next.
 
 ## Development model
 
@@ -23,19 +23,21 @@ Slackware, which Patrick Volkerding first released in 1993, is the oldest Linux 
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-Development happens in **-current**, a public tree that Volkerding updates continuously and documents in a single changelog. It follows no schedule: when -current feels finished, it is released. Almost six years passed between Slackware 14.2 (2016) and 15.0 (2022). Each release then receives security updates for many years, so several old releases are often patched at the same time.
+Development happens in **-current**, a public tree that Volkerding updates continuously and documents in a single changelog. There is no schedule. When -current feels finished, it becomes the next release, and that can take a while: almost six years passed between Slackware 14.2 (2016) and 15.0 (2022).
+
+Releases get security updates for many years, so several old ones are often being patched at the same time.
 
 ## Governance
 
-Patrick Volkerding is the project's benevolent dictator for life and makes every final decision, with help from a small team of trusted contributors. Donations and media sales, rather than a company, fund the project.
+Patrick Volkerding is the project's benevolent dictator for life. A small team of trusted contributors helps, but every final decision is Volkerding's. There is no company behind the project, which lives on donations and media sales.
 
 ## Quality assurance
 
-Slackware has no formal test infrastructure. Its quality comes from conservative choices, a small package set, and the users who run -current and report problems.
+There is no formal test infrastructure. Slackware relies on conservative choices, a small package set, and the people who run -current and report what breaks.
 
 ## History
 
-Volkerding began Slackware to fix bugs in the Softlanding Linux System, one of the first Linux distributions, and released his version publicly in July 1993.
+The Softlanding Linux System was one of the first Linux distributions, and it had bugs. Volkerding started fixing them and released the result publicly in July 1993.
 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">1993</span> Slackware 1.0 released.</div>
@@ -53,9 +55,9 @@ Volkerding began Slackware to fix bugs in the Softlanding Linux System, one of t
 
 ## Compared with
 
-- **[Debian](@/debian.md):** both release "when it's ready", but Debian relies on a release team and rules, Slackware on one person's judgment.
-- **[Arch](@/arch.md):** both value simplicity, but Arch ships updates daily; Slackware freezes for years.
-- **[Gentoo](@/gentoo.md):** both expect users to understand their system, but Gentoo resolves dependencies automatically; Slackware leaves them to you.
+- **[Debian](@/debian.md):** Neither will name a release date. In Debian, a release team applying written rules decides when it's ready. In Slackware, Volkerding does.
+- **[Arch](@/arch.md):** Arch shares the taste for simplicity, but its packages change every day. A Slackware release can stay current for years.
+- **[Gentoo](@/gentoo.md):** You need to understand your system on either one. Gentoo at least works out the dependencies for you.
 
 ## Personality
 
