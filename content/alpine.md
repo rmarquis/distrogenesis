@@ -1,6 +1,6 @@
 +++
 title = "Alpine Linux"
-description = "A minimalist, security-first Linux distribution that became the de facto standard base for container images."
+description = "A minimalist, security-first Linux distribution widely used as a base for container images."
 [extra]
 logo = "alpine.svg"
 logo_alt = "Alpine Linux logo"
@@ -14,7 +14,7 @@ support = "2 years for main packages"
 
 ## Overview
 
-Alpine is a small, security-minded distribution. It is built on musl libc and BusyBox instead of the usual glibc and GNU tools, manages packages with its own apk, and runs OpenRC instead of systemd. Natanael Copa started it in 2005 for routers and firewalls. Its base container image is only a few megabytes, which later made it the default base for Docker images.
+Alpine is a small, security-minded distribution. It is built on musl libc and BusyBox instead of the usual glibc and GNU tools, manages packages with its own apk, and runs OpenRC instead of systemd. Natanael Copa started it in 2005 for routers and firewalls. Its base container image is only a few megabytes, which later made it a popular base for Docker images.
 
 ## Development model
 
@@ -34,7 +34,7 @@ CI builds and tests every merge request to aports on all supported architectures
 
 ## History
 
-Alpine began as a fork of LEAF, a router distribution, and grew from embedded devices into the default base of the container world.
+Alpine began as a fork of LEAF, a router distribution, and grew from embedded devices into a common base for containers.
 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">2005</span> Natanael Copa starts Alpine as a fork of LEAF.</div>
@@ -48,7 +48,7 @@ Alpine began as a fork of LEAF, a router distribution, and grew from embedded de
 ## Lineage
 
 - **Comes from:** LEAF, a distribution for routers and firewalls.
-- **Led to:** postmarketOS (phones) and countless container images.
+- **Led to:** postmarketOS (phones) and many container images.
 
 ## Compared with
 

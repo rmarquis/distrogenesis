@@ -14,7 +14,7 @@ support = "~13 months per release"
 
 ## Overview
 
-Fedora is the community distribution sponsored by Red Hat, and the place where new Linux technologies reach users first: systemd, Wayland by default, PipeWire, Btrfs by default on desktops. It ships only free software, tracks upstream closely, and builds several editions (Workstation, Server, CoreOS, Atomic desktops) from the same packages. Every few years, a Fedora release becomes the seed of the next RHEL.
+Fedora is the community distribution sponsored by Red Hat, and often where new Linux technologies first reach users: systemd, Wayland by default, PipeWire, Btrfs by default on desktops. It ships free software, apart from some firmware, tracks upstream closely, and builds several editions (Workstation, Server, CoreOS, Atomic desktops) from the same packages. Every few years, a Fedora release becomes the seed of the next RHEL.
 
 ## Development model
 
@@ -39,7 +39,7 @@ Fedora replaced the free Red Hat Linux in 2003, when Red Hat split its offering 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">2003</span> Fedora Core 1 released.</div>
   <div class="timeline-item"><span class="timeline-year">2007</span> Fedora 7 merges Core and Extras into one community repository.</div>
-  <div class="timeline-item"><span class="timeline-year">2011</span> Fedora 15 is the first major distribution to ship systemd.</div>
+  <div class="timeline-item"><span class="timeline-year">2011</span> Fedora 15 is among the first distributions to use systemd by default.</div>
   <div class="timeline-item"><span class="timeline-year">2014</span> Fedora 21 introduces Workstation, Server and Cloud editions.</div>
   <div class="timeline-item"><span class="timeline-year">2016</span> Fedora 25 makes Wayland the default session.</div>
   <div class="timeline-item"><span class="timeline-year">2024</span> Fedora 40 becomes the basis of CentOS Stream 10 and RHEL 10.</div>

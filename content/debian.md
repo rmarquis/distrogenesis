@@ -1,6 +1,6 @@
 +++
 title = "Debian"
-description = "The model of community-driven Linux development, built on democratic governance and free software principles since 1993."
+description = "A model of community-driven Linux development, built on democratic governance and free software principles since 1993."
 [extra]
 logo = "debian.svg"
 logo_alt = "Debian logo"
@@ -14,7 +14,7 @@ support = "~3 years, 5 with LTS"
 
 ## Overview
 
-Debian is a volunteer-run distribution that Ian Murdock founded in 1993. Two documents bind it: its Social Contract and the Debian Free Software Guidelines. The project created the .deb format and APT, supports more hardware architectures than almost any other distribution, and underlies a large share of the Linux world. Its stable release is conservative by design: once published, it changes as little as possible.
+Debian is a volunteer-run distribution that Ian Murdock founded in 1993. Two documents bind it: its Social Contract and the Debian Free Software Guidelines. The project created the .deb format and APT, supports many hardware architectures, and underlies a large share of the Linux world. Its stable release is conservative by design: once published, it changes as little as possible.
 
 ## Development model
 
@@ -34,7 +34,7 @@ The release team's rule is simple: no release-critical bugs in testing. Automate
 
 ## History
 
-Ian Murdock announced Debian as a distribution to be built "openly, in the spirit of Linux and GNU". The project has outlived its founder and every commercial sponsor that has used it.
+Ian Murdock announced Debian as a distribution to be built "openly, in the spirit of Linux and GNU". The project has outlived its founder.
 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">1993</span> Ian Murdock announces Debian.</div>

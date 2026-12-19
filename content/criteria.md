@@ -7,7 +7,7 @@ Most distributions adapt an existing one: they change the desktop, the defaults,
 
 <div class="alert">
   
-  We include a distribution if it meets the four core criteria, or if it is a major hard fork with independent infrastructure and massive downstream influence. We also include the enterprise branches of two foundations, and one honorable mention.
+  We include a distribution if it meets the four core criteria, or if it is a major hard fork with independent infrastructure and wide downstream influence. We also include the enterprise branches of two foundations, and one honorable mention.
 </div>
 
 | Criterion | Description |
@@ -16,8 +16,8 @@ Most distributions adapt an existing one: they change the desktop, the defaults,
 | **Unique Ecosystem** | It built its own integrated tools for managing a system, above all a recognizable package manager and build system, and its community identifies with them. |
 | **Systemic Influence** | Others adopted its technology, philosophy, or development model, and the wider Linux ecosystem changed as a result. A large, active downstream tree is strong evidence. |
 | **Sustainable Governance** | A viable community, company, or foundation has actively developed it as a complete, general-purpose operating system for a decade or more. |
-| **Major Hard Fork Exception** | It began as a derivative but established its own infrastructure, governance, and downstream empire. Its influence and governance must be comparable to those of the independent foundations. |
-| **Honorable Mention** | It is not a traditional general-purpose distribution, but it made an exceptional contribution through specialization, education, or a new paradigm. |
+| **Major Hard Fork Exception** | It began as a derivative but established its own infrastructure, governance, and large downstream tree. Its influence and governance must be comparable to those of the independent foundations. |
+| **Honorable Mention** | It is not a traditional general-purpose distribution, but it made a distinctive contribution through specialization, education, or a new paradigm. |
 
 ## Categories
 
@@ -51,7 +51,7 @@ They are the commercial, stabilized products of community upstreams, openSUSE an
 {{ <distro_link slug="ubuntu" name="Ubuntu" /> }}
 </div>
 
-It began as a derivative, but now has its own infrastructure, governance, and a massive downstream tree. Its LTS releases serve enterprises too, but they are Ubuntu itself, not a separate product. We include it deliberately: without it, the map would feel wrong to anyone who uses Linux.
+It began as a derivative, but now has its own infrastructure, governance, and a large downstream tree. Its LTS releases serve enterprises too, but they are Ubuntu itself, not a separate product. We include it deliberately: without it, the map would feel incomplete.
 
 ### Honorable Mentions
 
@@ -59,7 +59,7 @@ It began as a derivative, but now has its own infrastructure, governance, and a 
 {{ <distro_link slug="linux-from-scratch" name="Linux From Scratch" /> }}
 </div>
 
-It is not a traditional general-purpose distribution, but it made an exceptional contribution to the ecosystem.
+It is not a traditional general-purpose distribution, but it made a distinctive contribution to the ecosystem.
 
 ## Near Misses
 Distributions that came close but did not make the cut, and why.
