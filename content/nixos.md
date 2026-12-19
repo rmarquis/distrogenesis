@@ -48,7 +48,7 @@ Nix began as research into reliable software deployment. NixOS followed as a stu
 ## Lineage
 
 - **Comes from:** no other distribution; it grew out of the Nix package manager.
-- **Led to:** ideas more than derivatives. Guix System applies the same model with its own language, Scheme, and its build daemon is a fork of Nix's. Nix itself also runs on other distributions and on macOS.
+- **Led to:** Guix System, which borrowed its ideas rather than its packages.
 
 ## Compared with
 

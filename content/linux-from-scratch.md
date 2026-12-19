@@ -46,7 +46,7 @@ Gerard Beekmans found existing distributions hard to understand, so he built his
 ## Lineage
 
 - **Comes from:** no distribution; Gerard Beekmans wrote down how he built his own system.
-- **Led to:** companion books rather than derivatives: Beyond Linux From Scratch (BLFS), which adds desktops and servers, and Automated Linux From Scratch (ALFS), which scripts the build.
+- **Led to:** companion books rather than distributions: Beyond LFS (desktops and servers) and Automated LFS (scripted builds).
 
 ## Compared with
 

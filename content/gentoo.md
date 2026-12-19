@@ -48,7 +48,7 @@ Daniel Robbins began the project in 1999 as Enoch Linux, renamed it after the ge
 ## Lineage
 
 - **Comes from:** Enoch Linux, its own earlier name.
-- **Led to:** ChromeOS, which Google builds with Portage; Flatcar Container Linux, a server system descended from ChromeOS through CoreOS; and Calculate Linux, which offers ready-made desktops and servers.
+- **Led to:** ChromeOS, Flatcar Container Linux (container servers), Calculate Linux.
 
 ## Compared with
 

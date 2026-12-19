@@ -48,7 +48,7 @@ In 2004, Shuttleworth gathered a team of Debian developers to ship a desktop Lin
 ## Lineage
 
 - **Comes from:** Debian, whose unstable branch still supplies most of its packages.
-- **Led to:** Linux Mint, which keeps a traditional desktop; Pop!_OS, made by the computer maker System76; elementary OS, built around its own desktop; and official flavors such as Kubuntu and Xubuntu.
+- **Led to:** Linux Mint, Pop!_OS, elementary OS, and official flavors such as Kubuntu.
 
 ## Compared with
 

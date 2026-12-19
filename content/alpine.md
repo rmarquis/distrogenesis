@@ -48,7 +48,7 @@ Alpine began as a fork of LEAF, a router distribution, and grew from embedded de
 ## Lineage
 
 - **Comes from:** LEAF, a distribution for routers and firewalls.
-- **Led to:** postmarketOS, which brings Linux to phones; and a vast number of container images that use Alpine as their base.
+- **Led to:** postmarketOS (phones) and countless container images.
 
 ## Compared with
 

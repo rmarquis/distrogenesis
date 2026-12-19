@@ -48,7 +48,7 @@ Red Hat started selling boxed Linux in 1994. In 2003, it split its free distribu
 ## Lineage
 
 - **Comes from:** Fedora, through CentOS Stream. The first versions were built from Red Hat Linux.
-- **Led to:** free rebuilds rather than new distributions: CentOS Linux, until Red Hat replaced it with CentOS Stream, then Rocky Linux and AlmaLinux. Rocky aims to match RHEL exactly; AlmaLinux aims only to run the same applications. Oracle Linux is a rebuild from another vendor.
+- **Led to:** free rebuilds: formerly CentOS Linux, now Rocky Linux and AlmaLinux; also Oracle Linux.
 
 ## Compared with
 

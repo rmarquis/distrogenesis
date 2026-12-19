@@ -48,7 +48,7 @@ Volkerding began Slackware to fix bugs in the Softlanding Linux System, one of t
 ## Lineage
 
 - **Comes from:** the Softlanding Linux System (SLS), which Slackware set out to fix.
-- **Led to:** the first S.u.S.E. Linux releases; Salix, which stays compatible with Slackware packages; Slax and Porteus, portable systems that run from a USB drive; and Unraid, a system for home servers.
+- **Led to:** the first S.u.S.E. Linux, Salix, Slax and Porteus (run from USB), Unraid (home servers).
 
 ## Compared with
 
