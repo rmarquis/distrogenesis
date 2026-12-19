@@ -58,20 +58,7 @@ Alpine began as a fork of LEAF, a router distribution, and grew from embedded de
 
 ## Personality
 
-<div class="character-card">
-  <div class="character-portrait">
-    <img src="../pics/alpine.png" alt="River &quot;Compact&quot; Singh">
-  </div>
-  <div class="character-description">
-
-### River "Compact" Singh
-
-<p class="trait">Disciplined, minimal and by the rules: one nod, then on to the next thing.</p>
-
-A 27-year-old security engineer who lives in a 180-square-foot tiny house in the mountains and climbs on weekends. She owns nothing she doesn't use, answers with a single nod, and checks every exit when she walks into a room. For River, everything you add is something else to defend.
-
-  </div>
-</div>
+{{ <character slug="alpine" /> }}
 
 <details class="prompt"><summary>Image prompt</summary>
 

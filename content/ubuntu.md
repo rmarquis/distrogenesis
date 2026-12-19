@@ -58,20 +58,7 @@ In 2004, Shuttleworth gathered a team of Debian developers to ship a desktop Lin
 
 ## Personality
 
-<div class="character-card">
-  <div class="character-portrait">
-    <img src="../pics/ubuntu.png" alt="Olivia &quot;Liv&quot; Henderson">
-  </div>
-  <div class="character-description">
-
-### Olivia "Liv" Henderson
-
-<p class="trait">Makes everyone welcome and keeps everyone on schedule.</p>
-
-A 28-year-old community outreach coordinator with an easy laugh and a calendar that is always full. She explains things with open hands and never makes anyone feel slow for asking. Liv's rule is that a good thing nobody can use isn't good yet, and she keeps her promises on schedule.
-
-  </div>
-</div>
+{{ <character slug="ubuntu" /> }}
 
 <details class="prompt"><summary>Image prompt</summary>
 

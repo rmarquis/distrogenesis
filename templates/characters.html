@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>{{ page.title }}</h1>
+{{ page.content | safe }}
+{%- set d = load_data(path="data/characters.toml") %}
+<div class="cast">
+{%- for c in d.characters -%}
+{%- set p = get_page(path=c.slug ~ ".md") %}
+<a class="cast-card" href="{{ p.permalink }}#personality">
+{{ <portrait file={c.portrait} name={c.name} /> }}
+<span class="cast-distro">{{ <brand_logo file={p.extra.logo} /> }}{{ p.title }}</span>
+<strong>{{ c.name }}</strong>
+<span class="cast-trait">{{ c.trait }}</span>
+<q>{{ p.extra.motto }}</q>
+</a>
+{%- endfor %}
+</div>
+{% endblock %}

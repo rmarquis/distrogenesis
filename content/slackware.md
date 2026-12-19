@@ -58,20 +58,7 @@ Volkerding began Slackware to fix bugs in the Softlanding Linux System, one of t
 
 ## Personality
 
-<div class="character-card">
-  <div class="character-portrait">
-    <img src="../pics/slackware.png" alt='Walter "Steady" Thompson'>
-  </div>
-  <div class="character-description">
-
-### Walter "Steady" Thompson
-
-<p class="trait">Loyal to what works, protective of it, and patient with change.</p>
-
-A 52-year-old veteran systems administrator with weathered hands and a slow, thoughtful frown. He still runs the server he set up twenty years ago, and it has never failed him. Walter distrusts anything new until he understands it, and he would rather wait a year than ship something half done.
-
-  </div>
-</div>
+{{ <character slug="slackware" /> }}
 
 <details class="prompt"><summary>Image prompt</summary>
 

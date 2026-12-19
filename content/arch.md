@@ -58,20 +58,7 @@ Judd Vinet wanted a distribution as simple as CRUX but with a real binary packag
 
 ## Personality
 
-<div class="character-card">
-  <div class="character-portrait">
-    <img src="../pics/arch.png" alt="Marcus 'Zero' Chen">
-  </div>
-  <div class="character-description">
-
-### Marcus "Zero" Chen
-
-<p class="trait">Wants the whole model of the system, not the ceremony around it.</p>
-
-A 26-year-old security researcher who wears only black and lives in a spare industrial loft. He reads the Arch Wiki the way other people read novels, and rebuilds his setup whenever he finds a cleaner idea. Zero would rather understand a system completely than have it just work, and most of his questions start with "but why".
-
-  </div>
-</div>
+{{ <character slug="arch" /> }}
 
 <details class="prompt"><summary>Image prompt</summary>
 

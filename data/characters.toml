@@ -1,0 +1,87 @@
+# The character who embodies each distribution, in the site's order. Used by the
+# Characters page and by the Personality section of each distribution page.
+# `slug` is the distribution's page; `portrait` is a file in static/pics.
+
+[[characters]]
+slug = "slackware"
+name = "Walter \"Steady\" Thompson"
+portrait = "slackware.png"
+trait = "Loyal to what works, protective of it, and patient with change."
+bio = "A 52-year-old veteran systems administrator with weathered hands and a slow, thoughtful frown. He still runs the server he set up twenty years ago, and it has never failed him. Walter distrusts anything new until he understands it, and he would rather wait a year than ship something half done."
+
+[[characters]]
+slug = "debian"
+name = "Eleanor \"Ellie\" Martinez"
+portrait = "debian.png"
+trait = "Principle first: the Social Contract is a conviction, not a policy."
+bio = "A 42-year-old systems librarian and digital archivist who works from a Victorian house office full of oak shelves and catalogue cards. She is patient, precise, and allergic to shortcuts. She reads every proposal to the end, votes in every election, and believes something built carefully by many hands will outlast anything built quickly by one."
+
+[[characters]]
+slug = "ubuntu"
+name = "Olivia \"Liv\" Henderson"
+portrait = "ubuntu.png"
+trait = "Makes everyone welcome and keeps everyone on schedule."
+bio = "A 28-year-old community outreach coordinator with an easy laugh and a calendar that is always full. She explains things with open hands and never makes anyone feel slow for asking. Liv's rule is that a good thing nobody can use isn't good yet, and she keeps her promises on schedule."
+
+[[characters]]
+slug = "opensuse"
+name = "Klaus \"Gecko\" Weber"
+portrait = "opensuse.png"
+trait = "An easygoing craftsman who cares how a tool feels in the hand."
+bio = "A 31-year-old automation engineer from Bavaria who spends weekends in the Alps and weekdays making machines test other machines. He is friendly, unhurried, and hums folk tunes while he works. Klaus would rather automate a check than do it twice, and he shares every tool he builds."
+
+[[characters]]
+slug = "suse"
+name = "Ingrid Hoffmann"
+portrait = "suse.png"
+trait = "Trusts procedure: nothing ships untested, everything is certified."
+bio = "A 45-year-old engineering director from Germany: composed, exact, and never in a hurry. She raises one finger when she makes a point, and the room goes quiet. Ingrid signs off on nothing she hasn't seen tested, and once she signs, it stays supported for longer than most companies last."
+
+[[characters]]
+slug = "fedora"
+name = "Alex Rivera"
+portrait = "fedora.png"
+trait = "Prototypes every wild idea to see which ones survive."
+bio = "A 25-year-old prototyper who can't sit still: pacing on calls, spinning in their chair, sprinting to the whiteboard when an idea lands. Their desk is covered in half-built experiments. Most fail, a few change everything, and Alex is fine with those odds. Whatever they build today, someone else will polish for a decade."
+
+[[characters]]
+slug = "rhel"
+name = "Victoria \"Vic\" Thompson"
+portrait = "redhat.png"
+trait = "Decides which ideas are ready, then stands behind them for ten years."
+bio = "A 38-year-old executive who walks into boardrooms as if she owns them, because some of them she does. She is polished, unhurried, and impossible to bluff. Vic doesn't invent things; she decides which inventions are ready, signs her name under them, and guarantees them for ten years."
+
+[[characters]]
+slug = "gentoo"
+name = "Dmitri \"Engine\" Volkov"
+portrait = "gentoo.png"
+trait = "Learns a machine by tuning it by hand, one flag at a time."
+bio = "A 29-year-old performance specialist who notices thermal throttling before the monitoring software does. He tunes everything he owns, from compiler flags to his bicycle, and keeps notes on every change. Dmitri doesn't trust what he hasn't built himself, and he is happy to wait for the compiler if it means knowing exactly what runs."
+
+[[characters]]
+slug = "arch"
+name = "Marcus \"Zero\" Chen"
+portrait = "arch.png"
+trait = "Wants the whole model of the system, not the ceremony around it."
+bio = "A 26-year-old security researcher who wears only black and lives in a spare industrial loft. He reads the Arch Wiki the way other people read novels, and rebuilds his setup whenever he finds a cleaner idea. Zero would rather understand a system completely than have it just work, and most of his questions start with \"but why\"."
+
+[[characters]]
+slug = "nixos"
+name = "Dr. Adelaide \"Proof\" Chen"
+portrait = "nixos.png"
+trait = "Designs the whole system up front and wants it provably correct."
+bio = "A 34-year-old mathematician turned infrastructure engineer whose whiteboards are covered in dependency graphs. She paces in exact three-step lines when she thinks. Adelaide doesn't believe a system works until she can prove it, and she wants to rebuild it from scratch and get the same result every time."
+
+[[characters]]
+slug = "alpine"
+name = "River \"Compact\" Singh"
+portrait = "alpine.png"
+trait = "Disciplined, minimal and by the rules: one nod, then on to the next thing."
+bio = "A 27-year-old security engineer who lives in a 180-square-foot tiny house in the mountains and climbs on weekends. She owns nothing she doesn't use, answers with a single nod, and checks every exit when she walks into a room. For River, everything you add is something else to defend."
+
+[[characters]]
+slug = "linux-from-scratch"
+name = "Professor Marcus \"Builder\" Okafor"
+portrait = "lfs.png"
+trait = "A born teacher who answers a question with a better question."
+bio = "A 48-year-old professor whose home office is a workshop full of half-assembled computers. He laughs easily, explains with open palms, and never gives the answer when a question will do. Marcus believes nobody really understands a machine until they have built one, and he has all the time in the world to show you how."

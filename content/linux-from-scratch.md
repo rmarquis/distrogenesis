@@ -56,20 +56,7 @@ Gerard Beekmans found existing distributions hard to understand, so he built his
 
 ## Personality
 
-<div class="character-card">
-  <div class="character-portrait">
-    <img src="../pics/lfs.png" alt='Professor Marcus "Builder" Okafor'>
-  </div>
-  <div class="character-description">
-
-### Professor Marcus "Builder" Okafor
-
-<p class="trait">A born teacher who answers a question with a better question.</p>
-
-A 48-year-old professor whose home office is a workshop full of half-assembled computers. He laughs easily, explains with open palms, and never gives the answer when a question will do. Marcus believes nobody really understands a machine until they have built one, and he has all the time in the world to show you how.
-
-  </div>
-</div>
+{{ <character slug="linux-from-scratch" /> }}
 
 <details class="prompt"><summary>Image prompt</summary>
 
