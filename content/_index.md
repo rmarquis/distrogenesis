@@ -2,7 +2,7 @@
 description = "A guide to the Linux distributions that shaped the ecosystem, and how they are built, governed, and tested."
 +++
 
-Some Linux distributions are *foundational*: whole lineages, philosophies, and communities grew from them. This guide compares twelve of them.
+Hundreds of Linux distributions exist, but nearly all of them build on a few *foundational* ones. This guide covers those few: twelve projects that shaped the rest.
 
 {{ <nav_cards /> }}
 
