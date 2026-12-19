@@ -9,7 +9,7 @@ motto = "Technology should serve everyone, not just the experts."
 first_release = "2004; built from Debian"
 model = "Time-based release, with LTS"
 cadence = "Every 6 months; LTS every 2 years"
-support = "Interim 9 months; LTS 5 years, up to 12 with Pro"
+support = "Interim 9 months; LTS 5 years, up to 15 with Pro"
 +++
 
 ## Overview
@@ -22,7 +22,7 @@ Mark Shuttleworth's company, Canonical, created Ubuntu in 2004 to make Debian ea
 {{ <model m={model} /> }}
 {{ <model_legend m={model} /> }}
 
-Each cycle begins by importing packages from **Debian unstable**. Ubuntu developers add their own changes and stop importing at the Debian Import Freeze; feature, interface, and kernel freezes follow. The release ships in April or October, whether or not every feature made it. As in Debian, automated tests act as a gate: a package moves from the "proposed" pocket to the release only after it passes them. The April release of every even year is an **LTS**, with five years of standard support that Ubuntu Pro extends to ten or twelve. Interim releases last nine months.
+Each cycle begins by importing packages from **Debian unstable**. Ubuntu developers add their own changes and stop importing at the Debian Import Freeze; feature, interface, and kernel freezes follow. The release ships in April or October, whether or not every feature made it. As in Debian, automated tests act as a gate: a package moves from the "proposed" pocket to the release only after it passes them. The April release of every even year is an **LTS**, with five years of standard support. Ubuntu Pro extends it to ten, and a paid add-on to fifteen. Interim releases last nine months.
 
 ## Governance
 
