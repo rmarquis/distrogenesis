@@ -57,15 +57,6 @@ SUSE started in Nuremberg in 1992. It sold its first enterprise server product i
 - **openSUSE Leap:** both use the same base binaries, but Leap is free and supported by its community.
 - **Ubuntu LTS:** both offer support for about ten years, but Ubuntu is built from Debian and releases on a fixed calendar.
 
-## Sources
-
-Official documentation:
-
-- [SLES 16.0 release notes](https://documentation.suse.com/releasenotes/sles/html/releasenotes_sles_16.0/index.html)
-- [Product lifecycle](https://www.suse.com/lifecycle/)
-- [Support policy](https://www.suse.com/support/policy-products/)
-- [Security certifications](https://www.suse.com/support/security/certifications/)
-
 ## Personality
 
 {{ <character slug="suse" /> }}
@@ -77,3 +68,12 @@ A 45-year-old German woman with fair cool-toned skin and faint experience lines 
 ```
 
 </details>
+
+## Sources
+
+Official documentation:
+
+- [SLES 16.0 release notes](https://documentation.suse.com/releasenotes/sles/html/releasenotes_sles_16.0/index.html)
+- [Product lifecycle](https://www.suse.com/lifecycle/)
+- [Support policy](https://www.suse.com/support/policy-products/)
+- [Security certifications](https://www.suse.com/support/security/certifications/)

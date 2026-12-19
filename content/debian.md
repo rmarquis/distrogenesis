@@ -57,17 +57,6 @@ Ian Murdock announced Debian as a distribution to be built "openly, in the spiri
 - **Fedora:** Fedora releases every six months and supports each release for about a year; Debian supports each release for years.
 - **Arch:** sid rolls as Arch does, but it is a development branch, not a release that Debian supports.
 
-## Sources
-
-Official documentation:
-
-- [Releases](https://www.debian.org/releases/)
-- [Long Term Support](https://wiki.debian.org/LTS/)
-- [The testing distribution](https://www.debian.org/devel/testing)
-- [Constitution](https://www.debian.org/devel/constitution)
-- [Social Contract](https://www.debian.org/social_contract)
-- [A Brief History of Debian](https://www.debian.org/doc/manuals/project-history/)
-
 ## Personality
 
 {{ <character slug="debian" /> }}
@@ -79,3 +68,14 @@ A 42-year-old Latina woman with an oval face and high cheekbones, warm olive ski
 ```
 
 </details>
+
+## Sources
+
+Official documentation:
+
+- [Releases](https://www.debian.org/releases/)
+- [Long Term Support](https://wiki.debian.org/LTS/)
+- [The testing distribution](https://www.debian.org/devel/testing)
+- [Constitution](https://www.debian.org/devel/constitution)
+- [Social Contract](https://www.debian.org/social_contract)
+- [A Brief History of Debian](https://www.debian.org/doc/manuals/project-history/)

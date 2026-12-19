@@ -10,7 +10,7 @@ Hundreds of Linux distributions exist, but most of them build on a few *foundati
 
 ## What sets them apart
 
-Every distribution stands between upstream projects and its users. Three questions set it apart, and each page here answers them in the same order, then ends with a [character](characters/) who embodies the distribution.
+Every distribution stands between upstream projects and its users. Three questions set it apart, and each page here answers them in the same order, then introduces a [character](characters/) who embodies the distribution.
 
 {{ <schematic /> }}
 

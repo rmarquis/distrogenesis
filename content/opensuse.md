@@ -57,17 +57,6 @@ SUSE began in Nuremberg in 1992 and sold a German edition of Slackware before bu
 - **Arch:** both roll, but Tumbleweed is gated by openQA, not by maintainers alone.
 - **Debian:** both offer a stable release, but Leap takes its base from an enterprise product, while Debian freezes its own.
 
-## Sources
-
-Official documentation:
-
-- [Factory development model](https://en.opensuse.org/openSUSE:Factory_development_model)
-- [Lifetime](https://en.opensuse.org/Lifetime)
-- [Testing](https://en.opensuse.org/openSUSE:Testing)
-- [Board](https://en.opensuse.org/openSUSE:Board)
-- [Board election rules](https://en.opensuse.org/openSUSE:Board_election_rules)
-- [Snapper and Btrfs](https://doc.opensuse.org/documentation/tumbleweed/snapper/)
-
 ## Personality
 
 {{ <character slug="opensuse" /> }}
@@ -79,3 +68,14 @@ A 31-year-old German man with fair skin and faint freckles across nose and cheek
 ```
 
 </details>
+
+## Sources
+
+Official documentation:
+
+- [Factory development model](https://en.opensuse.org/openSUSE:Factory_development_model)
+- [Lifetime](https://en.opensuse.org/Lifetime)
+- [Testing](https://en.opensuse.org/openSUSE:Testing)
+- [Board](https://en.opensuse.org/openSUSE:Board)
+- [Board election rules](https://en.opensuse.org/openSUSE:Board_election_rules)
+- [Snapper and Btrfs](https://doc.opensuse.org/documentation/tumbleweed/snapper/)
