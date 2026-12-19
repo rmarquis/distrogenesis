@@ -128,11 +128,6 @@ Distributions that came close but did not make the cut, and why.
 
 <div class="distro-grid near-miss">
   <div class="distro-card">
-    <div class="distro-name">Void Linux</div>
-    <div class="distro-tag">Independent, rolling, built from scratch</div>
-    <span class="distro-category">Little influence beyond itself</span>
-  </div>
-  <div class="distro-card">
     <div class="distro-name">Mageia</div>
     <div class="distro-tag">Mandrake’s heir, run by its community</div>
     <span class="distro-category">Mandrake’s influence, not its own</span>
@@ -141,6 +136,11 @@ Distributions that came close but did not make the cut, and why.
     <div class="distro-name">CRUX</div>
     <div class="distro-tag">Minimal ports tree; Arch’s ancestor</div>
     <span class="distro-category">Its legacy lives on through Arch</span>
+  </div>
+  <div class="distro-card">
+    <div class="distro-name">Void Linux</div>
+    <div class="distro-tag">Independent, rolling, built from scratch</div>
+    <span class="distro-category">Little influence beyond itself</span>
   </div>
   <div class="distro-card">
     <div class="distro-name">Guix System</div>
