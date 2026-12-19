@@ -2,17 +2,19 @@
 description = "A guide to the Linux distributions that shaped the ecosystem, and how they are built, governed, and tested."
 +++
 
-Welcome to **Distrogenesis**, a guide to the Linux distributions that shaped the open-source world. This site does not chase every derivative or flavor of the month. It focuses on the *foundational* distributions: the roots from which whole lineages, philosophies, and communities grew. The [criteria](criteria/) explain how we chose them.
+Some Linux distributions are *foundational*: whole lineages, philosophies, and communities grew from them. This guide compares twelve of them.
 
 {{ <nav_cards /> }}
 
-{{ <schematic /> }}
+## What sets them apart
 
-Every page answers these three questions in the same order, then covers the project's **history** and introduces a character who captures its **personality**.
+Every distribution stands between upstream projects and its users. Three questions set it apart, and each page here answers them in the same order.
+
+{{ <schematic /> }}
 
 ## Distributions
 
-Listed by family, oldest first; Linux From Scratch, an honorable mention, comes last.
+By family, oldest first.
 
 <div class="distro-grid">
   <a class="distro-card" href="slackware/">
