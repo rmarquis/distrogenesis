@@ -56,6 +56,16 @@ Volkerding began Slackware to fix bugs in the Softlanding Linux System, one of t
 - **Arch:** both value simplicity, but Arch ships updates daily, while Slackware freezes for years.
 - **Gentoo:** both expect users to understand their system, but Gentoo resolves dependencies automatically, while Slackware leaves them to you.
 
+## Sources
+
+Official documentation:
+
+- [About Slackware](http://www.slackware.com/about/)
+- [Slackware 1.0 announcement](http://www.slackware.com/announce/1.0.php)
+- [What is Slackware Linux?](https://docs.slackware.com/slackware:slackware)
+- [Slackware-current](https://docs.slackware.com/slackware:current)
+- [FAQ](https://docs.slackware.com/slackware:faq)
+
 ## Personality
 
 {{ <character slug="slackware" /> }}
