@@ -10,6 +10,7 @@ first_release = "2013; prototype: 2006"
 model = "Point release, from rolling unstable"
 cadence = "Every 6 months (YY.05, YY.11)"
 support = "~7 months per release"
+reviewed = 2026-12-19
 +++
 
 ## Overview

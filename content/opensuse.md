@@ -10,6 +10,7 @@ first_release = "2005; S.u.S.E. Linux: 1994"
 model = "Rolling (Tumbleweed) + point release (Leap)"
 cadence = "Daily snapshots; Leap minor yearly"
 support = "Tumbleweed: current only; Leap: ~2 years"
+reviewed = 2026-12-19
 +++
 
 ## Overview

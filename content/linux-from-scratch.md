@@ -10,6 +10,7 @@ first_release = "1999"
 model = "Versioned book, from a rolling development edition"
 cadence = "Twice a year (March, September)"
 support = "None: you maintain what you build"
+reviewed = 2026-12-19
 +++
 
 ## Overview

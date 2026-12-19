@@ -10,6 +10,7 @@ first_release = "2000; built from openSUSE"
 model = "Enterprise major + service packs / minor releases"
 cadence = "Major every several years, update yearly"
 support = "10+ years, extended with LTSS/LTS"
+reviewed = 2026-12-19
 +++
 
 ## Overview

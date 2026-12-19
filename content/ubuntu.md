@@ -10,6 +10,7 @@ first_release = "2004; built from Debian"
 model = "Time-based release, with LTS"
 cadence = "Every 6 months; LTS every 2 years"
 support = "Interim 9 months; LTS 5 years, up to 15 with Pro"
+reviewed = 2026-12-19
 +++
 
 ## Overview

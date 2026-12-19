@@ -546,6 +546,15 @@ $brands: (
     }
 }
 
+// Review date, at the bottom of every page
+
+.reviewed {
+    margin: 2.5rem 0 0;
+    font-family: $sans;
+    font-size: 0.68rem;
+    color: var(--muted);
+}
+
 // Collapsed image prompt
 
 details.prompt {

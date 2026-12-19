@@ -10,6 +10,7 @@ first_release = "2005"
 model = "Point release, from rolling edge"
 cadence = "Every 6 months (May, November)"
 support = "2 years for main packages"
+reviewed = 2026-12-19
 +++
 
 ## Overview

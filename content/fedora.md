@@ -10,6 +10,7 @@ first_release = "2003; Red Hat Linux: 1994"
 model = "Time-based release, from rolling Rawhide"
 cadence = "Every 6 months (April, October)"
 support = "~13 months per release"
+reviewed = 2026-12-19
 +++
 
 ## Overview
