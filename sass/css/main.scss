@@ -1359,6 +1359,35 @@ figure.values {
     }
 }
 
+// Home page row of logos: one line, or two rows of six on a phone
+.logo-row {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    margin-block: 1rem;
+
+    a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 2.75rem;
+
+        &:hover {
+            background-color: var(--card);
+        }
+    }
+
+    .brand {
+        width: 2rem;
+        height: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .logo-row {
+        grid-template-columns: repeat(6, 1fr);
+    }
+}
+
 // Home page buttons to the overview pages
 .page-icon {
     flex-shrink: 0;

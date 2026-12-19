@@ -284,6 +284,19 @@
 {% endcomponent logo_mark %}
 
 {#
+  Home page row of logos, one link per distribution, in the order of
+  data/lineage.toml.
+#}
+{% component logo_row() %}
+{%- set d = load_data(path="data/lineage.toml") -%}
+<nav class="logo-row" aria-label="Distributions">
+{%- for l in d.lanes -%}
+<a href="{{ get_url(path = l.slug ~ '/', trailing_slash = true) }}" title="{{ l.name }}" aria-label="{{ l.name }}"><svg class="brand brand-{{ l.logo | replace(from=".svg", to="") }}" viewBox="0 0 24 24" aria-hidden="true"><use href="{{ get_url(path = 'logos/' ~ l.logo) }}#logo"/></svg></a>
+{%- endfor -%}
+</nav>
+{% endcomponent logo_row %}
+
+{#
   Icon of an overview page, used on its home page button and next to its title.
 #}
 {% component page_icon(name) %}
