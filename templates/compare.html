@@ -25,9 +25,9 @@
   {%- set p = get_page(path=path) -%}
   <tr>
     <td><span class="cmp-name">{{ <brand_logo file={p.extra.logo} /> }}<a href="{{ p.permalink }}">{{ p.title }}</a></span></td>
-    <td>{{ p.extra.model }}</td>
-    <td>{{ p.extra.cadence }}</td>
-    <td>{{ p.extra.support }}</td>
+    <td data-label="Model">{{ p.extra.model }}</td>
+    <td data-label="Cadence">{{ p.extra.cadence }}</td>
+    <td data-label="Support">{{ p.extra.support }}</td>
   </tr>
   {%- endif -%}
   {%- endfor -%}
