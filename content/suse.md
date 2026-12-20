@@ -1,5 +1,5 @@
 +++
-title = "SUSE Linux Enterprise"
+title = "SUSE Linux Enterprise (SLE)"
 description = "SUSE's commercial distribution, built from openSUSE Factory and supported for a decade or more."
 [extra]
 logo = "suse.svg"
@@ -10,6 +10,7 @@ first_release = "2000; built from openSUSE"
 model = "Enterprise major + service packs / minor releases"
 cadence = "Major every several years, update yearly"
 support = "10+ years, extended with LTSS/LTS"
+security = "SUSE, for subscribers"
 reviewed = 2026-12-19
 +++
 
@@ -36,6 +37,12 @@ SLE is a product, and SUSE's product managers and engineers decide what goes in.
 ## Quality assurance
 
 SUSE created openQA and uses it to test every build. Maintenance updates go through the same [automated tests](@/glossary.md#automated-gate) before they are released. Releases are also certified for SAP workloads, for major vendors' hardware, and against security standards such as Common Criteria and FIPS 140.
+
+## Security maintenance
+
+SUSE's own security team handles vulnerabilities, and the fixes come with the subscription. They are mostly [backported](@/glossary.md#backport), so an update rarely changes how a program behaves. Each minor release has its own end date, so you have to move to the next one or pay for longer support.
+
+Package Hub, which adds community packages, is separate from the product. Check what support applies before you depend on it.
 
 ## History
 
@@ -81,3 +88,4 @@ Official documentation:
 - [Product lifecycle](https://www.suse.com/lifecycle/)
 - [Support policy](https://www.suse.com/support/policy-products/)
 - [Security certifications](https://www.suse.com/support/security/certifications/)
+- [Product security](https://www.suse.com/support/security/)

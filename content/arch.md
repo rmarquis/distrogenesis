@@ -10,6 +10,7 @@ first_release = "2002"
 model = "Rolling release"
 cadence = "Continuous; monthly install image"
 support = "Current packages only"
+security = "Package maintainers, mostly as new versions; AUR not included"
 reviewed = 2026-12-19
 +++
 
@@ -36,6 +37,12 @@ The staff elect a Project Leader to coordinate the project. Levente Polyak has h
 ## Quality assurance
 
 A core package leaves the testing repositories only after other maintainers or volunteer testers sign off on it. Beyond that, Arch counts on fixing bugs quickly once they are reported, and on you reading the news before you upgrade.
+
+## Security maintenance
+
+Most fixes arrive as new upstream versions, packaged by the maintainers. A volunteer security team tracks known vulnerabilities and publishes advisories for the official repositories. Only the current packages are maintained, so a system you don't update gets no fixes.
+
+The AUR is outside all this. Its build scripts come from users, and it is up to you to read them before you install or update anything.
 
 ## History
 
@@ -83,3 +90,5 @@ Official documentation:
 - [Project Leader](https://wiki.archlinux.org/title/DeveloperWiki:Project_Leader)
 - [2026 leader election](https://archlinux.org/news/arch-linux-2026-leader-election-results/)
 - [RFC process](https://rfc.archlinux.page/)
+- [Security team](https://wiki.archlinux.org/title/Arch_Security_Team)
+- [Security tracker](https://security.archlinux.org/)

@@ -10,6 +10,7 @@ first_release = "1999 as Enoch; Gentoo since 2002"
 model = "Rolling release, source-based"
 cadence = "Continuous; weekly install tarballs"
 support = "Current packages only"
+security = "Security team and package maintainers, for stable packages"
 reviewed = 2026-12-19
 +++
 
@@ -36,6 +37,12 @@ The developers elect a seven-member Council every year, and it makes the technic
 ## Quality assurance
 
 A QA team enforces the packaging policy, helped by automated tools that scan the tree (pkgcheck, CI on pull requests). Before a package is marked stable, arch testers build it and try it out.
+
+## Security maintenance
+
+The security team tracks vulnerabilities, and package maintainers commit the fixes, usually as a new version. The team sets itself deadlines by severity, from 3 days for the most critical to 40 for trivial ones, and then publishes an advisory (GLSA).
+
+Advisories cover stable packages on the main architectures. They don't cover the kernel, or packages that exist only in the testing branch. You also have to install the update, which often means compiling it.
 
 ## History
 
@@ -84,3 +91,4 @@ Official documentation:
 - [Quality Assurance project](https://wiki.gentoo.org/wiki/Project:Quality_Assurance)
 - [Gentoo and SPI](https://www.gentoo.org/news/2024/04/10/SPI-associated-project.html)
 - [Binary packages](https://www.gentoo.org/news/2023/12/29/Gentoo-binary.html)
+- [Vulnerability treatment policy](https://www.gentoo.org/support/security/vulnerability-treatment-policy.html)

@@ -10,6 +10,7 @@ first_release = "1993"
 model = "Point release, from rolling -current"
 cadence = "\"When it's ready\": years apart"
 support = "Security fixes for many years"
+security = "Slackware team, for the packages it ships"
 reviewed = 2026-12-19
 +++
 
@@ -34,6 +35,10 @@ Patrick Volkerding is the project's benevolent dictator for life. A small team o
 ## Quality assurance
 
 There is no formal test infrastructure. Slackware relies on conservative choices, a small package set, and the people who run -current and report what breaks.
+
+## Security maintenance
+
+The Slackware team publishes updated packages for the releases it still supports and announces each one on the slackware-security mailing list. This covers what ships with Slackware. Anything you add from elsewhere, such as SlackBuilds.org, is yours to keep up to date. No end date is fixed in advance, so watch for the announcement that support for your release is ending.
 
 ## History
 
@@ -80,3 +85,4 @@ Official documentation:
 - [What is Slackware Linux?](https://docs.slackware.com/slackware:slackware)
 - [Slackware-current](https://docs.slackware.com/slackware:current)
 - [FAQ](https://docs.slackware.com/slackware:faq)
+- [Security advisories](http://www.slackware.com/security/)

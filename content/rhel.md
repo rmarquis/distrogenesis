@@ -10,6 +10,7 @@ first_release = "2002, from Red Hat Linux; built from Fedora since 2005"
 model = "Enterprise major + minor releases"
 cadence = "Major every ~3 years, minor every 6 months"
 support = "10 years per major, more with add-ons"
+security = "Red Hat, for subscribers; EPEL not included"
 reviewed = 2026-12-19
 +++
 
@@ -34,6 +35,12 @@ Red Hat, owned by IBM since 2019, decides what goes into RHEL. It is a product, 
 ## Quality assurance
 
 No change lands in CentOS Stream until it passes [automated tests](@/glossary.md#automated-gate). Red Hat certifies each release with hardware and software vendors, and against security standards such as FIPS 140 and Common Criteria. The kernel ABI and core libraries stay stable for the whole of a major version.
+
+## Security maintenance
+
+Red Hat prepares the fixes and normally [backports](@/glossary.md#backport) them, so a package with an old version number may well be patched. During the ten years, its policy covers critical and important vulnerabilities, and moderate ones with a severity score (CVSS) of 7 or more. The others may stay unfixed.
+
+Some Application Streams, the newer versions of languages and databases, are supported for less than ten years. EPEL, the popular repository of extra packages, is run by Fedora volunteers and is not covered by Red Hat support.
 
 ## History
 
@@ -81,3 +88,5 @@ Official documentation:
 - [Security certifications](https://access.redhat.com/articles/2918071)
 - [About CentOS Stream](https://docs.centos.org/centos-stream-docs/)
 - [CentOS Stream contributor's guide](https://docs.centos.org/centos-stream-docs/contributors-guide/)
+- [Backporting security fixes](https://access.redhat.com/security/updates/backporting)
+- [EPEL FAQ](https://docs.fedoraproject.org/en-US/epel/epel-faq/)

@@ -17,7 +17,7 @@
 {{ page.content | safe }}
 
 <table class="cmp-table">
-  <thead><tr><th>Distribution</th><th>Model</th><th>Cadence</th><th>Support</th></tr></thead>
+  <thead><tr><th>Distribution</th><th>Model</th><th>Cadence</th><th>Support</th><th>Security maintenance</th></tr></thead>
   <tbody>
   {%- for r in rows -%}
   {%- for path in [r.file, r.also or ""] -%}
@@ -28,6 +28,7 @@
     <td data-label="Model">{{ p.extra.model }}</td>
     <td data-label="Cadence">{{ p.extra.cadence }}</td>
     <td data-label="Support">{{ p.extra.support }}</td>
+    <td data-label="Security maintenance">{{ p.extra.security }}</td>
   </tr>
   {%- endif -%}
   {%- endfor -%}
@@ -35,8 +36,10 @@
   </tbody>
 </table>
 
+<p>Support length doesn't tell you who makes the security fixes, or for which packages. Long-lived releases need people to <a href="{{ get_url(path='glossary/', trailing_slash=true) }}#backport">backport</a> fixes; fast-moving distributions get them in new versions, along with any new bugs. The last column shows each project's policy, not how well it works in practice.</p>
+
 <h2>Side by side</h2>
-<p>Every diagram uses the same six-year scale, so you can compare the lengths of lines and bars directly.</p>
+<p>All diagrams share a six-year scale, so you can compare lines and bars directly.</p>
 {{ <model_legend /> }}
 
 {%- for r in rows -%}

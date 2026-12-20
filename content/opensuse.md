@@ -10,6 +10,7 @@ first_release = "1994 as S.u.S.E. Linux; openSUSE since 2005"
 model = "Rolling (Tumbleweed) + point release (Leap)"
 cadence = "Daily snapshots; Leap minor yearly"
 support = "Tumbleweed: current only; Leap: ~2 years"
+security = "Leap: SUSE for the core, community for the rest; Tumbleweed: new versions"
 reviewed = 2026-12-19
 +++
 
@@ -36,6 +37,12 @@ Project members elect the openSUSE Board, except for its chair, whom SUSE appoin
 ## Quality assurance
 
 openQA installs every Tumbleweed snapshot in virtual machines and clicks through the screens as a user would. A snapshot that fails is not published. If a bad update gets through anyway, you can roll back to an earlier Btrfs snapshot from the boot menu.
+
+## Security maintenance
+
+In Leap, the core comes from SUSE Linux Enterprise, and SUSE's engineers maintain it. The community looks after the other packages. Each minor release gets updates for 24 months.
+
+Tumbleweed has no old versions to maintain. Fixes arrive with the next snapshots, usually as new upstream versions, so you are only covered if you keep updating.
 
 ## History
 
@@ -83,3 +90,4 @@ Official documentation:
 - [Board](https://en.opensuse.org/openSUSE:Board)
 - [Board election rules](https://en.opensuse.org/openSUSE:Board_election_rules)
 - [Snapper and Btrfs](https://doc.opensuse.org/documentation/tumbleweed/snapper/)
+- [Leap](https://en.opensuse.org/Portal:Leap)

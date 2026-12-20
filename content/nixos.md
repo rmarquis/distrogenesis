@@ -10,6 +10,7 @@ first_release = "2006 as a prototype; stable since 2013"
 model = "Point release, from rolling unstable"
 cadence = "Every 6 months (YY.05, YY.11)"
 support = "~7 months per release"
+security = "Package maintainers, with a small security team; ~7 months"
 reviewed = 2026-12-19
 +++
 
@@ -36,6 +37,12 @@ An elected Steering Committee has led the project since 2024, under a community 
 ## Quality assurance
 
 Hydra runs NixOS integration tests in virtual machines, and a channel cannot advance if they fail. Builds are cut off from the network and the rest of the system. As a result, many of them are [bit-for-bit reproducible](@/glossary.md#reproducible-build).
+
+## Security maintenance
+
+Maintainers fix a package in unstable first, then [backport](@/glossary.md#backport) the change to the stable branch, either as a patch or as a minor new version. A small security team handles reports and coordinates. A package with known, unfixed vulnerabilities can be marked insecure, and Nix then refuses to install it unless you explicitly allow it.
+
+Updates reach you through a channel, which only advances once its builds and tests pass. The fixes stop about a month after the next release.
 
 ## History
 
@@ -85,3 +92,5 @@ Official documentation:
 - [Reproducible builds](https://reproducible.nixos.org/)
 - [Research](https://nixos.org/research/)
 - [NixOS 13.10 announcement](https://nixos.org/blog/announcements/2013/nixos-1310/)
+- [Security team](https://nixos.org/community/teams/security/)
+- [Contributing and backports](https://github.com/NixOS/nixpkgs/blob/master/CONTRIBUTING.md)

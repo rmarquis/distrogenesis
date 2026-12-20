@@ -10,6 +10,7 @@ first_release = "1993"
 model = "Point release, fed by rolling branches"
 cadence = "About every 2 years, \"when it's ready\""
 support = "~3 years, 5 with LTS"
+security = "Security team, then a separate LTS team; main only"
 reviewed = 2026-12-19
 +++
 
@@ -36,6 +37,12 @@ Debian has had a Constitution since 1998. Members elect a Project Leader every y
 ## Quality assurance
 
 Testing must have no release-critical bugs: that is the release team's one rule. Several tools help to enforce it, including automated package tests (autopkgtest) and install and upgrade checks (piuparts). The [reproducible-builds](@/glossary.md#reproducible-build) effort adds another check.
+
+## Security maintenance
+
+The Debian Security Team supports each stable release for three years, and usually [backports](@/glossary.md#backport) fixes instead of shipping new versions. A separate group of volunteers and companies, the LTS team, then takes it to five years on the most common architectures. How many packages get proper support in that phase depends on the help the team receives.
+
+Only the `main` archive is covered: `contrib` and `non-free` are not. In unstable, fixes come from each package's maintainer, and testing can get them later.
 
 ## History
 
@@ -83,3 +90,4 @@ Official documentation:
 - [Constitution](https://www.debian.org/devel/constitution)
 - [Social Contract](https://www.debian.org/social_contract)
 - [A Brief History of Debian](https://www.debian.org/doc/manuals/project-history/)
+- [Security FAQ](https://www.debian.org/security/faq)

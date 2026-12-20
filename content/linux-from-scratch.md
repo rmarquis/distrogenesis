@@ -10,6 +10,7 @@ first_release = "1999"
 model = "Versioned book, from a rolling development edition"
 cadence = "Twice a year (March, September)"
 support = "None: you maintain what you build"
+security = "You, guided by published advisories"
 reviewed = 2026-12-19
 +++
 
@@ -36,6 +37,10 @@ A small group of editors, led by Bruce Dubbs, maintains the books. Discussion an
 ## Quality assurance
 
 Before each release, the editors build the whole book from start to finish, with most of the work automated by jhalfs, the ALFS tool. They check that every package compiles and passes its own test suite.
+
+## Security maintenance
+
+You are the security team. The project publishes advisories for the packages in its books, but nothing updates itself: you read them, then rebuild whatever is affected. That includes everything you added on your own, for which there may be no advisory at all.
 
 ## History
 
@@ -82,3 +87,4 @@ Official documentation:
 - [Release news](https://www.linuxfromscratch.org/news.html)
 - [Beyond LFS](https://www.linuxfromscratch.org/blfs/)
 - [Automated LFS and jhalfs](https://www.linuxfromscratch.org/alfs/)
+- [Security advisories](https://www.linuxfromscratch.org/advisories/)

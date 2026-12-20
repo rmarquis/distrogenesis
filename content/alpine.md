@@ -10,6 +10,7 @@ first_release = "2005"
 model = "Point release, from rolling edge"
 cadence = "Every 6 months (May, November)"
 support = "2 years for main packages"
+security = "Package maintainers; main 2 years, community until the next release"
 reviewed = 2026-12-19
 +++
 
@@ -36,6 +37,12 @@ The project set up two bodies in 2021. The Alpine Council is the highest authori
 ## Quality assurance
 
 CI builds and tests every merge request to aports on all supported architectures. For security, packages are compiled with hardening flags, and the small default install leaves less to attack.
+
+## Security maintenance
+
+Support depends on the repository. Packages in `main` get fixes for about two years. Those in `community`, the larger one, get them only until the next stable release, about six months later. If you use `community`, plan to upgrade every time.
+
+After that, a fix may still be made on request if a patch exists. A public tracker lists the known vulnerabilities in each branch.
 
 ## History
 
@@ -83,3 +90,4 @@ Official documentation:
 - [Alpine Council](https://docs.alpinelinux.org/governance/0.1b/Teams/council.html)
 - [Technical Steering Committee](https://docs.alpinelinux.org/governance/0.1b/Teams/tsc.html)
 - [Alpine 3.0 announcement](https://alpinelinux.org/posts/alpine-3.0.0-released/)
+- [Security tracker](https://security.alpinelinux.org/)

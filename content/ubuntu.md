@@ -10,6 +10,7 @@ first_release = "2004; built from Debian"
 model = "Time-based release, with LTS"
 cadence = "Every 6 months; LTS every 2 years"
 support = "Interim 9 months; LTS 5 years, up to 15 with Pro"
+security = "Canonical for main; community for universe, or Canonical with Pro"
 reviewed = 2026-12-19
 +++
 
@@ -37,6 +38,12 @@ Canonical employs most of the core developers and has the final say. Historicall
 
 Once a version is out, fixes follow the Stable Release Update process: each one needs a test case, and someone must verify it before it is published. Even then, it reaches only some users at first. The share grows over time, so a bad update can be stopped before everyone has it.
 
+## Security maintenance
+
+What you get depends on where a package comes from. Canonical's security team maintains `main`, the smaller set at the core of the system, free for the five years of an LTS. The much larger `universe` is left to the community, unless you use Ubuntu Pro, which extends Canonical's work to it. Pro is free for personal use on up to five machines.
+
+Most fixes are [backported](@/glossary.md#backport). A few packages, such as Firefox and PostgreSQL, get new versions instead.
+
 ## History
 
 In 2004, Shuttleworth gathered a team of Debian developers to ship a desktop Linux that "just works", on time and for free.
@@ -59,7 +66,7 @@ In 2004, Shuttleworth gathered a team of Debian developers to ship a desktop Lin
 
 - **[Debian](@/debian.md):** The packages and tools will look familiar. What changes is the calendar: Ubuntu's release dates are fixed, and Debian's are not.
 - **[Fedora](@/fedora.md):** Fedora also releases every six months, but it has nothing like an LTS. Ubuntu lets you stay on one release for five years.
-- **[RHEL](@/rhel.md):** With either one, you can keep the same release for about ten years. RHEL sells that as a subscription; Ubuntu LTS gives everyone the first five years free.
+- **[RHEL](@/rhel.md):** With either one, you can keep the same release for about ten years. RHEL sells that as a subscription; Ubuntu LTS gives everyone the first five years free, for the packages in `main`.
 
 ## Personality
 
@@ -82,3 +89,5 @@ Official documentation:
 - [Proposed migration](https://ubuntu.com/project/docs/how-ubuntu-is-made/processes/proposed-migration/)
 - [Stable Release Updates](https://ubuntu.com/project/docs/SRU/stable-release-updates/)
 - [Governance](https://ubuntu.com/community/docs/governance)
+- [Security team FAQ](https://wiki.ubuntu.com/SecurityTeam/FAQ)
+- [Expanded Security Maintenance](https://ubuntu.com/security/esm)

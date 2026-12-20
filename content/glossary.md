@@ -27,6 +27,10 @@ A period before a release when new features are no longer accepted, so that deve
 
 A separate line of development. A project can keep adding new software on one branch while another gets only fixes and becomes a release.
 
+### Backport
+
+A fix taken from a newer version of a program and applied to the older one a release ships. You get the fix without the other changes, but someone has to do that work for as long as the release is supported.
+
 ## How projects relate
 
 ### Upstream and downstream

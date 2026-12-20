@@ -10,6 +10,7 @@ first_release = "1994 as Red Hat Linux; Fedora since 2003"
 model = "Time-based release, from rolling Rawhide"
 cadence = "Every 6 months (April, October)"
 support = "~13 months per release"
+security = "Package maintainers, for ~13 months"
 reviewed = 2026-12-19
 +++
 
@@ -38,6 +39,12 @@ The Fedora Council sets the direction. The Fedora Project Leader, who heads it, 
 ## Quality assurance
 
 Updates go through a system called Bodhi before they reach users. Testers try them and vote with "karma", while openQA and other [automated tests](@/glossary.md#automated-gate) check them too. For a whole release, the project works through a written list of criteria and then holds a public go/no-go meeting. If the answer is no-go, the release slips.
+
+## Security maintenance
+
+Each package's maintainer prepares its fixes, either as a [backport](@/glossary.md#backport) or as a new upstream version. Security updates go through Bodhi like any other. Because releases are short-lived, most of the software is still maintained upstream, which leaves Fedora less to patch by itself.
+
+The fixes stop when the release does, after about 13 months. Upgrading on time is part of staying secure.
 
 ## History
 
