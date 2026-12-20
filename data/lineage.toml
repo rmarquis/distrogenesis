@@ -6,7 +6,7 @@
 
 start = 1992
 end = 2027
-caption = "Where each distribution came from. A dashed line is an earlier name or a predecessor, and a vertical link is a branch, a fork, or a base. S.u.S.E. Linux began as a German edition of Slackware and soon became independent."
+caption = "Where each distribution came from. A dashed line is an earlier name or a predecessor, and a vertical link is a branch, a fork, or a base. S.u.S.E. Linux began as a German edition of Slackware and soon became independent. Red Hat Enterprise Linux branched from Red Hat Linux a year before Fedora replaced it; since 2005, each major version has been built from Fedora."
 
 [[lanes]]
 name = "Slackware"

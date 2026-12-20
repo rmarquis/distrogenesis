@@ -6,7 +6,7 @@ logo = "redhat.svg"
 logo_alt = "Red Hat Enterprise Linux logo"
 website = "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux"
 motto = "Innovation means nothing if it can't ship."
-first_release = "2002; built from Fedora"
+first_release = "2002, from Red Hat Linux; built from Fedora since 2005"
 model = "Enterprise major + minor releases"
 cadence = "Major every ~3 years, minor every 6 months"
 support = "10 years per major, more with add-ons"
@@ -37,7 +37,7 @@ No change lands in CentOS Stream until it passes [automated tests](@/glossary.md
 
 ## History
 
-Red Hat started selling boxed Linux in 1994. In 2003, it split its free distribution into the community-run Fedora and the paid RHEL. Other enterprise vendors use the same model today.
+Red Hat started selling boxed Linux in 1994. In 2002, it derived a paid enterprise edition from it, which became RHEL. A year later, it ended Red Hat Linux itself, and Fedora took over as the free distribution. Since RHEL 4, in 2005, each major version has been built from Fedora. Other enterprise vendors use the same model today.
 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">1995</span> Red Hat Linux introduces the RPM package format.</div>

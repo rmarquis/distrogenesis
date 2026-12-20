@@ -41,7 +41,7 @@ Updates go through a system called Bodhi before they reach users. Testers try th
 
 ## History
 
-In 2003, Red Hat split its free distribution, Red Hat Linux, in two: Fedora for the community, and RHEL for paying customers.
+In 2003, Red Hat ended its free distribution, Red Hat Linux. Fedora took its place for the community, while paying customers were steered to RHEL, which had branched from Red Hat Linux a year earlier.
 
 <div class="timeline">
   <div class="timeline-item"><span class="timeline-year">2003</span> Fedora Core 1 released.</div>
