@@ -50,7 +50,7 @@
 {%- set XL = ["rolling", "1 yr", "2 yr", "3 yr", "4 yr", "5 yr", "6 yr"] -%}
 {%- set c = d.cadence -%}
 
-<h2 id="releases">Release cadence and support</h2>
+<h2 id="releases">Releases and support</h2>
 <figure class="map cadence">
 {%- for narrow in [false, true] -%}
 {%- set L = 44 if narrow else 74 -%}
@@ -138,7 +138,7 @@
 {#- Tera has no logarithm: these are log10(VY / 1000). -#}
 {%- set VYP = [0, 0.301, 0.699, 1, 1.301, 1.699] -%}
 
-<h2 id="coverage">Packages covered, and for how long</h2>
+<h2 id="coverage">Security coverage</h2>
 <figure class="map coverage">
 {%- for narrow in [false, true] -%}
 {%- set L = 44 if narrow else 74 -%}
@@ -198,7 +198,7 @@
 
 {#- ---------- Chart 3: who decides x how much you build ---------- -#}
 {%- set q = d.compass -%}
-<h2 id="who-decides">Who decides, and how much you build</h2>
+<h2 id="who-decides">Who decides</h2>
 <figure class="map compass">
 {%- for narrow in [false, true] -%}
 {%- set CL = 22 if narrow else 40 -%}
@@ -235,7 +235,7 @@
 
 {#- ---------- Grid: what each distribution puts first ---------- -#}
 {%- set v = d.values -%}
-<h2 id="priorities">What each one puts first</h2>
+<h2 id="priorities">Priorities</h2>
 <p>To choose a distribution, find what matters most to you and read down the column. Many derivatives share the priorities of the distribution they build on.</p>
 <figure class="values">
 <table aria-label="What each distribution puts first">
