@@ -845,8 +845,7 @@ figure.model {
     }
 }
 
-// Comparison page
-
+// Links to the sections of a long page (Compare, Map)
 .on-page {
     display: flex;
     flex-wrap: wrap;
@@ -854,6 +853,8 @@ figure.model {
     font-family: $sans;
     font-size: 0.85rem;
 }
+
+// Comparison page
 
 .cmp-table td:first-child {
     white-space: normal;

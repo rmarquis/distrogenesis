@@ -3,21 +3,21 @@
 {#
   Map page: three scatter charts and a grid drawn from data/map.toml.
 
-  The page goes from what matters to a user to the background: our own
-  reading first (the values grid, then chart 1), then the factual views
-  (charts 2 and 3, then the lineage strip from data/lineage.toml).
+  The page puts facts first and opinions last: where the distributions come
+  from (the lineage strip, from data/lineage.toml), how they work (charts 1
+  and 2), then our own reading (chart 3 and the values grid).
 
-  Chart 1 (compass) is editorial: who decides against how much the user
-  builds, both on a 0-10 scale.
-
-  Chart 2 (cadence) is measured: months between releases against years of
+  Chart 1 (cadence) is measured: months between releases against years of
   support. The support axis is logarithmic between its ticks (6 months to
   16 years); values of 0 (current packages only, or none) sit in a band
   below it.
 
-  Chart 3 (coverage) is measured: years of security fixes against the number
+  Chart 2 (coverage) is measured: years of security fixes against the number
   of source packages covered. Both axes are logarithmic; distributions that
   cover current packages only sit in a band on the left.
+
+  Chart 3 (compass) is editorial: who decides against how much the user
+  builds, both on a 0-10 scale.
 
   Each chart is drawn twice, and main.scss shows the one that fits. In
   data/map.toml, a point's `narrow` table replaces its label settings in the
@@ -28,68 +28,21 @@
 {%- set d = load_data(path="data/map.toml") -%}
 <h1 class="icon-title">{{ <page_icon name="map" /> }}{{ page.title }}</h1>
 {{ page.content | safe }}
+<nav class="on-page" aria-label="On this page">
+  <a href="#lineage">Lineage</a>
+  <a href="#releases">Releases</a>
+  <a href="#coverage">Coverage</a>
+  <a href="#who-decides">Who decides</a>
+  <a href="#priorities">Priorities</a>
+</nav>
 
-{#- ---------- Grid: what each distribution puts first ---------- -#}
-{%- set v = d.values -%}
-<h2>What each one puts first</h2>
-<p>If you are looking for a distribution, find what matters most to you and read down the column. Many derivatives share the priorities of the distribution they build on.</p>
-<figure class="values">
-<table aria-label="What each distribution puts first">
-<thead><tr><th scope="col">Distribution</th>{%- for c in v.columns -%}<th scope="col"><span>{{ c }}</span></th>{%- endfor -%}</tr></thead>
-<tbody>
-{%- for r in v.rows -%}
-{%- set pg = get_page(path = r.page) -%}
-<tr>
-<th scope="row"><span class="cmp-name">{{ <brand_logo file={pg.extra.logo} /> }}<a href="{{ pg.permalink }}">{{ r.name }}</a></span></th>
-{%- for c in v.columns -%}
-<td>{%- if c == r.first -%}<span class="dot first" role="img" aria-label="Main priority"></span>{%- elif c in r.also -%}<span class="dot" role="img" aria-label="Secondary priority"></span>{%- endif -%}</td>
-{%- endfor -%}
-</tr>
-{%- endfor -%}
-</tbody>
-</table>
-<p class="values-legend" aria-hidden="true"><span><i class="dot first"></i>Main priority</span><span><i class="dot"></i>Secondary priority</span></p>
-<figcaption>{{ v.caption }}</figcaption>
-</figure>
+{#- ---------- Lineage ---------- -#}
+<h2 id="lineage">Lineage</h2>
+{%- set lin = load_data(path="data/lineage.toml") -%}
+{{ <lineage d={lin} /> }}
+<p>For a far wider family tree, see FabioLolix's <a href="https://github.com/FabioLolix/LinuxTimeline">Linux Timeline project</a>; <a href="https://en.wikipedia.org/wiki/Linux_distribution">Wikipedia's article on Linux distributions</a> displays the chart itself.</p>
 
-{#- ---------- Chart 1: who decides x how much you build ---------- -#}
-{%- set q = d.compass -%}
-<h2>Who decides, and how much you build</h2>
-<figure class="map compass">
-{%- for narrow in [false, true] -%}
-{%- set CL = 22 if narrow else 40 -%}
-{%- set CT = 8 if narrow else 24 -%}
-{%- set CW = 320 if narrow else 560 -%}
-{%- set CH = 440 if narrow else 420 -%}
-{%- set S = 20 if narrow else 22 -%}
-<svg class="{{ 'narrow' if narrow else 'wide' }}" viewBox="0 0 {{ CL + CW + (8 if narrow else 40) }} {{ CT + CH + 44 }}" role="group" aria-label="{{ q.caption }}">
-<g class="grid">
-<rect class="frame" x="{{ CL }}" y="{{ CT }}" width="{{ CW }}" height="{{ CH }}"/>
-<line class="mid" x1="{{ CL + CW / 2 }}" y1="{{ CT }}" x2="{{ CL + CW / 2 }}" y2="{{ CT + CH }}"/>
-<line class="mid" x1="{{ CL }}" y1="{{ CT + CH / 2 }}" x2="{{ CL + CW }}" y2="{{ CT + CH / 2 }}"/>
-</g>
-<text class="axis-title" x="{{ CL }}" y="{{ CT + CH + 20 }}">&#8592; One person or company{{ "" if narrow else " decides" }}</text>
-<text class="axis-title" x="{{ CL + CW }}" y="{{ CT + CH + 20 }}" text-anchor="end">{{ "The community" if narrow else "The community decides" }} &#8594;</text>
-<text class="axis-title" transform="translate({{ CL - (8 if narrow else 12) }} {{ CT + CH }}) rotate(-90)">Turnkey</text>
-<text class="axis-title" transform="translate({{ CL - (8 if narrow else 12) }} {{ CT }}) rotate(-90)" text-anchor="end">Build it yourself &#8594;</text>
-{%- for p in q.points -%}
-{%- set pg = get_page(path = p.page) -%}
-{%- set lab = p.narrow if narrow and p.narrow else p -%}
-{%- set px = CL + p.x * CW / 10 -%}
-{%- set py = CT + (10 - p.y) * CH / 10 -%}
-<a href="{{ pg.permalink }}" class="pt logo">
-<title>{{ p.name }}</title>
-<circle class="plate" cx="{{ px }}" cy="{{ py }}" r="{{ S / 2 + 4 }}"/>
-<use class="brand-{{ p.logo | replace(from=".svg", to="") }}" href="{{ get_url(path = 'logos/' ~ p.logo) }}#logo" transform="translate({{ px - S / 2 }} {{ py - S / 2 }}) scale({{ S / 24 }})"/>
-<text x="{{ px + (lab.ldx or 0) }}" y="{{ py + S / 2 + 12 }}" text-anchor="middle">{{ p.name }}</text>
-</a>
-{%- endfor -%}
-</svg>
-{%- endfor -%}
-<figcaption>{{ q.caption }}</figcaption>
-</figure>
-
-{#- ---------- Chart 2: release cadence x support length ---------- -#}
+{#- ---------- Chart 1: release cadence x support length ---------- -#}
 {%- set XM = 72 -%}
 {%- set SEG = 52 -%}
 {%- set T = [0.5, 1, 2, 4, 8, 16] -%}
@@ -97,7 +50,7 @@
 {%- set XL = ["rolling", "1 yr", "2 yr", "3 yr", "4 yr", "5 yr", "6 yr"] -%}
 {%- set c = d.cadence -%}
 
-<h2>Release cadence and support</h2>
+<h2 id="releases">Release cadence and support</h2>
 <figure class="map cadence">
 {%- for narrow in [false, true] -%}
 {%- set L = 44 if narrow else 74 -%}
@@ -176,7 +129,7 @@
 <figcaption>{{ c.caption }} Points show standard support; extended or paid support is not drawn. Hollow points have no fixed schedule, so their position is approximate.</figcaption>
 </figure>
 
-{#- ---------- Chart 3: years covered x packages covered ---------- -#}
+{#- ---------- Chart 2: years covered x packages covered ---------- -#}
 {%- set v = d.coverage -%}
 {%- set VX = [0.5, 1, 2, 4, 8, 16] -%}
 {%- set VXL = ["6 mo", "1 yr", "2 yr", "4 yr", "8 yr", "16 yr"] -%}
@@ -185,7 +138,7 @@
 {#- Tera has no logarithm: these are log10(VY / 1000). -#}
 {%- set VYP = [0, 0.301, 0.699, 1, 1.301, 1.699] -%}
 
-<h2>Packages covered, and for how long</h2>
+<h2 id="coverage">Packages covered, and for how long</h2>
 <figure class="map coverage">
 {%- for narrow in [false, true] -%}
 {%- set L = 44 if narrow else 74 -%}
@@ -243,8 +196,63 @@
 <figcaption>{{ v.caption }} Hollow circles are estimates; the diamond is best effort. We counted source packages on {{ v.counted | date(format="%-d %B %Y") }}. Linux From Scratch ships no packages.</figcaption>
 </figure>
 
-<h2>Lineage</h2>
-{%- set lin = load_data(path="data/lineage.toml") -%}
-{{ <lineage d={lin} /> }}
-<p>For a far wider family tree, see FabioLolix's <a href="https://github.com/FabioLolix/LinuxTimeline">Linux Timeline project</a>; <a href="https://en.wikipedia.org/wiki/Linux_distribution">Wikipedia's article on Linux distributions</a> displays the chart itself.</p>
+{#- ---------- Chart 3: who decides x how much you build ---------- -#}
+{%- set q = d.compass -%}
+<h2 id="who-decides">Who decides, and how much you build</h2>
+<figure class="map compass">
+{%- for narrow in [false, true] -%}
+{%- set CL = 22 if narrow else 40 -%}
+{%- set CT = 8 if narrow else 24 -%}
+{%- set CW = 320 if narrow else 560 -%}
+{%- set CH = 440 if narrow else 420 -%}
+{%- set S = 20 if narrow else 22 -%}
+<svg class="{{ 'narrow' if narrow else 'wide' }}" viewBox="0 0 {{ CL + CW + (8 if narrow else 40) }} {{ CT + CH + 44 }}" role="group" aria-label="{{ q.caption }}">
+<g class="grid">
+<rect class="frame" x="{{ CL }}" y="{{ CT }}" width="{{ CW }}" height="{{ CH }}"/>
+<line class="mid" x1="{{ CL + CW / 2 }}" y1="{{ CT }}" x2="{{ CL + CW / 2 }}" y2="{{ CT + CH }}"/>
+<line class="mid" x1="{{ CL }}" y1="{{ CT + CH / 2 }}" x2="{{ CL + CW }}" y2="{{ CT + CH / 2 }}"/>
+</g>
+<text class="axis-title" x="{{ CL }}" y="{{ CT + CH + 20 }}">&#8592; One person or company{{ "" if narrow else " decides" }}</text>
+<text class="axis-title" x="{{ CL + CW }}" y="{{ CT + CH + 20 }}" text-anchor="end">{{ "The community" if narrow else "The community decides" }} &#8594;</text>
+<text class="axis-title" transform="translate({{ CL - (8 if narrow else 12) }} {{ CT + CH }}) rotate(-90)">Turnkey</text>
+<text class="axis-title" transform="translate({{ CL - (8 if narrow else 12) }} {{ CT }}) rotate(-90)" text-anchor="end">Build it yourself &#8594;</text>
+{%- for p in q.points -%}
+{%- set pg = get_page(path = p.page) -%}
+{%- set lab = p.narrow if narrow and p.narrow else p -%}
+{%- set px = CL + p.x * CW / 10 -%}
+{%- set py = CT + (10 - p.y) * CH / 10 -%}
+<a href="{{ pg.permalink }}" class="pt logo">
+<title>{{ p.name }}</title>
+<circle class="plate" cx="{{ px }}" cy="{{ py }}" r="{{ S / 2 + 4 }}"/>
+<use class="brand-{{ p.logo | replace(from=".svg", to="") }}" href="{{ get_url(path = 'logos/' ~ p.logo) }}#logo" transform="translate({{ px - S / 2 }} {{ py - S / 2 }}) scale({{ S / 24 }})"/>
+<text x="{{ px + (lab.ldx or 0) }}" y="{{ py + S / 2 + 12 }}" text-anchor="middle">{{ p.name }}</text>
+</a>
+{%- endfor -%}
+</svg>
+{%- endfor -%}
+<figcaption>{{ q.caption }}</figcaption>
+</figure>
+
+{#- ---------- Grid: what each distribution puts first ---------- -#}
+{%- set v = d.values -%}
+<h2 id="priorities">What each one puts first</h2>
+<p>If you are looking for a distribution, find what matters most to you and read down the column. Many derivatives share the priorities of the distribution they build on.</p>
+<figure class="values">
+<table aria-label="What each distribution puts first">
+<thead><tr><th scope="col">Distribution</th>{%- for c in v.columns -%}<th scope="col"><span>{{ c }}</span></th>{%- endfor -%}</tr></thead>
+<tbody>
+{%- for r in v.rows -%}
+{%- set pg = get_page(path = r.page) -%}
+<tr>
+<th scope="row"><span class="cmp-name">{{ <brand_logo file={pg.extra.logo} /> }}<a href="{{ pg.permalink }}">{{ r.name }}</a></span></th>
+{%- for c in v.columns -%}
+<td>{%- if c == r.first -%}<span class="dot first" role="img" aria-label="Main priority"></span>{%- elif c in r.also -%}<span class="dot" role="img" aria-label="Secondary priority"></span>{%- endif -%}</td>
+{%- endfor -%}
+</tr>
+{%- endfor -%}
+</tbody>
+</table>
+<p class="values-legend" aria-hidden="true"><span><i class="dot first"></i>Main priority</span><span><i class="dot"></i>Secondary priority</span></p>
+<figcaption>{{ v.caption }}</figcaption>
+</figure>
 {% endblock %}
