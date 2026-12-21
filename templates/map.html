@@ -40,7 +40,7 @@
 <h2 id="lineage">Lineage</h2>
 {%- set lin = load_data(path="data/lineage.toml") -%}
 {{ <lineage d={lin} /> }}
-<p>For a far wider family tree, see FabioLolix's <a href="https://github.com/FabioLolix/LinuxTimeline">Linux Timeline project</a>; <a href="https://en.wikipedia.org/wiki/Linux_distribution">Wikipedia's article on Linux distributions</a> displays the chart itself.</p>
+<p>FabioLolix's <a href="https://github.com/FabioLolix/LinuxTimeline">Linux Timeline project</a> draws a far larger family tree; <a href="https://en.wikipedia.org/wiki/Linux_distribution">Wikipedia's article on Linux distributions</a> shows it.</p>
 
 {#- ---------- Chart 1: release cadence x support length ---------- -#}
 {%- set XM = 72 -%}
@@ -126,7 +126,7 @@
 {%- endfor -%}
 </svg>
 {%- endfor -%}
-<figcaption>{{ c.caption }} Points show standard support; extended or paid support is not drawn. Hollow points have no fixed schedule, so their position is approximate.</figcaption>
+<figcaption>{{ c.caption }} The chart shows standard support only, not extended or paid support. Hollow points mark distributions with no fixed schedule; their position is approximate.</figcaption>
 </figure>
 
 {#- ---------- Chart 2: years covered x packages covered ---------- -#}
@@ -193,7 +193,7 @@
 {%- endfor -%}
 </svg>
 {%- endfor -%}
-<figcaption>{{ v.caption }} Hollow circles are estimates; the diamond is best effort. We counted source packages on {{ v.counted | date(format="%-d %B %Y") }}. Linux From Scratch ships no packages.</figcaption>
+<figcaption>{{ v.caption }} Hollow circles mark estimates; the diamond marks packages covered on a best-effort basis. We counted source packages on {{ v.counted | date(format="%-d %B %Y") }}. Linux From Scratch ships no packages.</figcaption>
 </figure>
 
 {#- ---------- Chart 3: who decides x how much you build ---------- -#}
@@ -236,7 +236,7 @@
 {#- ---------- Grid: what each distribution puts first ---------- -#}
 {%- set v = d.values -%}
 <h2 id="priorities">What each one puts first</h2>
-<p>If you are looking for a distribution, find what matters most to you and read down the column. Many derivatives share the priorities of the distribution they build on.</p>
+<p>To choose a distribution, find what matters most to you and read down the column. Many derivatives share the priorities of the distribution they build on.</p>
 <figure class="values">
 <table aria-label="What each distribution puts first">
 <thead><tr><th scope="col">Distribution</th>{%- for c in v.columns -%}<th scope="col"><span>{{ c }}</span></th>{%- endfor -%}</tr></thead>

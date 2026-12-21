@@ -16,7 +16,7 @@
 # `narrow` replaces these settings (and, in the cadence chart, the name) on small screens.
 
 [cadence]
-caption = "Frequent releases usually come with short support, and long support with slow releases. RHEL and SLE release slowly but build on a community project that moves fast."
+caption = "Frequent releases usually come with short support, and slow releases with long support. RHEL and SLE release slowly, but each builds on a community project that moves faster."
 
 # Points without support sit in a band with two rows: row 0 (top) and row 1.
 # `also` lists distributions that share the point and its label.
@@ -144,7 +144,7 @@ at = 0.55
 # sources built by SUSE; NixOS 26.11 = top-level attributes (117,000 names with the language sets);
 # Slackware 15.0 = between its 976 build scripts and 1,590 packages.
 [coverage]
-caption = "Covering many packages for many years takes the most work, so most projects limit one or the other. Ubuntu Pro, not drawn, promises both: main and universe for ten years. The chart shows what each project promises, not how well it keeps the promise."
+caption = "Covering many packages for many years takes the most work, so most projects limit one or the other. Ubuntu Pro (not drawn) promises both: main and universe for ten years. The chart shows what each project promises, not how well it keeps its promise."
 counted = 2026-12-21
 
 [[coverage.points]]
@@ -270,7 +270,7 @@ anchor = "end"
 approx = true
 
 [compass]
-caption = "This is our opinion, not a measurement. It shows who has the final say, and how much of the system you are expected to put together."
+caption = "This is our opinion, not a measurement. It shows who has the final say and how much of the system you put together yourself."
 
 [[compass.points]]
 name = "Ubuntu"
@@ -363,7 +363,7 @@ narrow = { ldx = -13 }
 # Values grid: one main priority (`first`) and at most two secondary ones (`also`),
 # each spelled as in `columns`. Rows are in the site's order.
 [values]
-caption = "This is our opinion, not a measurement. Each distribution gets one main priority and at most two others. Simplicity can mean traditional Unix (Slackware), few changes from upstream (Arch), or a small footprint (Alpine). Gentoo gives you control for daily use, and LFS to teach you how a system works."
+caption = "This is our opinion, not a measurement. We give each distribution one main priority and at most two others. Simplicity can mean traditional Unix (Slackware), few changes from upstream (Arch), or a small footprint (Alpine). Control differs too: Gentoo offers it for daily use, LFS to teach you how a system works."
 columns = ["Stability", "New technology", "Simplicity", "Control", "Ease of use", "Free software", "Automation"]
 
 [[values.rows]]
