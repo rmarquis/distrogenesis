@@ -156,12 +156,13 @@ ldx = 8
 ldy = 0
 
 [[coverage.points]]
-name = "Tumbleweed"
+name = "openSUSE Tumbleweed"
 page = "opensuse.md"
 x = 0
 y = 17439
 ldx = 8
 ldy = 11
+narrow = { name = "Tumbleweed", ldx = 8, ldy = 11 }
 
 [[coverage.points]]
 name = "Arch"
