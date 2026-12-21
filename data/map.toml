@@ -1,4 +1,4 @@
-# Data for the Map page. Two charts.
+# Data for the Map page.
 #
 # cadence: measured. x = months between releases (0 = rolling),
 #          y = years each release is supported (0 = current packages only / none).
@@ -6,6 +6,11 @@
 #          approx = no fixed schedule: drawn hollow, position approximate.
 # compass: editorial. x = who decides (0 = one person or company, 10 = elected community),
 #          y = how much the user builds (0 = turnkey, 10 = everything from source).
+#
+# coverage: measured. x = years of security fixes included with a release (0 = current packages only),
+#          y = source packages covered.
+#          approx = estimated count or no fixed end date: drawn hollow.
+#          effort = best effort only: drawn as a hollow diamond.
 #
 # Label placement: ldx/ldy offset in pixels from the point, anchor start|end|middle.
 # `narrow` replaces these settings (and, in the cadence chart, the name) on small screens.
@@ -130,6 +135,139 @@ from = "openSUSE Leap"
 to = "SUSE Linux Enterprise"
 label = "shared codebase"
 at = 0.55
+
+# Unique source packages, counted on 2026-12-21 in each project's repository index:
+# Debian 13 and Ubuntu 26.04: Sources; Fedora 45: source repodata; openSUSE: rpm:sourcerpm in the
+# oss repodata (Leap 16.1, Tumbleweed); Alpine 3.25: APKINDEX origin; Arch: %BASE% in core and extra;
+# Gentoo: packages in the ebuild tree.
+# Estimates: RHEL 10 = BaseOS + AppStream sources of CentOS Stream 10 (no CRB); SLE 16 = Leap 16.1
+# sources built by SUSE; NixOS 26.11 = top-level attributes (117,000 names with the language sets);
+# Slackware 15.0 = between its 976 build scripts and 1,590 packages.
+[coverage]
+caption = "Covering many packages for many years takes the most work, so most projects limit one or the other. Ubuntu Pro, not drawn, promises both: main and universe for ten years. The chart shows what each project promises, not how well it keeps the promise."
+counted = 2026-12-21
+
+[[coverage.points]]
+name = "Gentoo"
+page = "gentoo.md"
+x = 0
+y = 19458
+ldx = 8
+ldy = 0
+
+[[coverage.points]]
+name = "Tumbleweed"
+page = "opensuse.md"
+x = 0
+y = 17439
+ldx = 8
+ldy = 11
+
+[[coverage.points]]
+name = "Arch"
+page = "arch.md"
+x = 0
+y = 12427
+ldx = 8
+ldy = 4
+
+[[coverage.points]]
+name = "NixOS"
+page = "nixos.md"
+x = 0.58
+y = 25000
+ldx = 0
+ldy = -9
+anchor = "middle"
+approx = true
+
+[[coverage.points]]
+name = "Alpine community"
+page = "alpine.md"
+x = 0.5
+y = 7891
+ldx = 8
+ldy = 4
+
+[[coverage.points]]
+name = "Fedora"
+page = "fedora.md"
+x = 1.08
+y = 23237
+ldx = 8
+ldy = 4
+
+[[coverage.points]]
+name = "openSUSE Leap"
+page = "opensuse.md"
+x = 2
+y = 10620
+ldx = 8
+ldy = 4
+
+[[coverage.points]]
+name = "Alpine main"
+page = "alpine.md"
+x = 2
+y = 1674
+ldx = 8
+ldy = 4
+
+[[coverage.points]]
+name = "Debian"
+page = "debian.md"
+x = 3
+y = 37590
+ldx = 0
+ldy = -9
+anchor = "middle"
+
+[[coverage.points]]
+name = "Ubuntu LTS main"
+page = "ubuntu.md"
+x = 5
+y = 2406
+ldx = -8
+ldy = 4
+anchor = "end"
+
+[[coverage.points]]
+name = "Ubuntu LTS universe"
+page = "ubuntu.md"
+x = 5
+y = 37329
+ldx = 9
+ldy = 4
+effort = true
+narrow = { name = "Ubuntu universe", ldx = 0, ldy = 19, anchor = "middle" }
+
+[[coverage.points]]
+name = "SLE"
+page = "suse.md"
+x = 10
+y = 3800
+ldx = 8
+ldy = 4
+approx = true
+
+[[coverage.points]]
+name = "RHEL"
+page = "rhel.md"
+x = 10
+y = 2000
+ldx = 8
+ldy = 4
+approx = true
+
+[[coverage.points]]
+name = "Slackware"
+page = "slackware.md"
+x = 7
+y = 1300
+ldx = -8
+ldy = 4
+anchor = "end"
+approx = true
 
 [compass]
 caption = "This is our opinion, not a measurement. It shows who has the final say, and how much of the system you are expected to put together."

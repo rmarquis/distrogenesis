@@ -1181,7 +1181,8 @@ figure.map {
             fill: var(--accent);
         }
 
-        &.approx circle {
+        &.approx circle,
+        &.approx path {
             fill: var(--bg);
             stroke: var(--accent);
             stroke-width: 1.5;
@@ -1195,11 +1196,13 @@ figure.map {
 
 figure.map.compass .pt text,
 figure.map.cadence .pt text,
+figure.map.coverage .pt text,
 figure.map .link text {
     @include halo;
 }
 
-figure.map.cadence .in-band text {
+figure.map.cadence .in-band text,
+figure.map.coverage .in-band text {
     stroke: var(--card);
 }
 

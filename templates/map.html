@@ -1,11 +1,11 @@
 {% extends "base.html" %}
 
 {#
-  Map page: two scatter charts and a grid drawn from data/map.toml.
+  Map page: three scatter charts and a grid drawn from data/map.toml.
 
   The page goes from what matters to a user to the background: our own
   reading first (the values grid, then chart 1), then the factual views
-  (chart 2, then the lineage strip from data/lineage.toml).
+  (charts 2 and 3, then the lineage strip from data/lineage.toml).
 
   Chart 1 (compass) is editorial: who decides against how much the user
   builds, both on a 0-10 scale.
@@ -14,6 +14,10 @@
   support. The support axis is logarithmic between its ticks (6 months to
   16 years); values of 0 (current packages only, or none) sit in a band
   below it.
+
+  Chart 3 (coverage) is measured: years of security fixes against the number
+  of source packages covered. Both axes are logarithmic; distributions that
+  cover current packages only sit in a band on the left.
 
   Each chart is drawn twice, and main.scss shows the one that fits. In
   data/map.toml, a point's `narrow` table replaces its label settings in the
@@ -170,6 +174,73 @@
 </svg>
 {%- endfor -%}
 <figcaption>{{ c.caption }} Points show standard support; extended or paid support is not drawn. Hollow points have no fixed schedule, so their position is approximate.</figcaption>
+</figure>
+
+{#- ---------- Chart 3: years covered x packages covered ---------- -#}
+{%- set v = d.coverage -%}
+{%- set VX = [0.5, 1, 2, 4, 8, 16] -%}
+{%- set VXL = ["6 mo", "1 yr", "2 yr", "4 yr", "8 yr", "16 yr"] -%}
+{%- set VY = [1000, 2000, 5000, 10000, 20000, 50000] -%}
+{%- set VYL = ["1,000", "2,000", "5,000", "10,000", "20,000", "50,000"] -%}
+{#- Tera has no logarithm: these are log10(VY / 1000). -#}
+{%- set VYP = [0, 0.301, 0.699, 1, 1.301, 1.699] -%}
+
+<h2>Packages covered, and for how long</h2>
+<figure class="map coverage">
+{%- for narrow in [false, true] -%}
+{%- set L = 44 if narrow else 74 -%}
+{%- set BAND = 100 if narrow else 120 -%}
+{%- set PW = 292 if narrow else 560 -%}
+{%- set TOP = 32 if narrow else 20 -%}
+{%- set DEC = 170 -%}
+{%- set YB = TOP + 1.699 * DEC -%}
+{%- set XB = L + BAND + 14 -%}
+{%- set STEP = (PW - BAND - 14) / 5 -%}
+<svg class="{{ 'narrow' if narrow else 'wide' }}" viewBox="0 0 {{ L + PW + (14 if narrow else 24) }} {{ YB + 40 }}" role="group" aria-label="{{ v.caption }}">
+<g class="grid">
+<rect class="band" x="{{ L }}" y="{{ TOP }}" width="{{ BAND }}" height="{{ YB - TOP }}"/>
+{%- for i in range(start = 0, end = 6) -%}
+{%- set gy = YB - VYP[i] * DEC -%}
+{%- set gx = XB + i * STEP -%}
+<line x1="{{ L }}" y1="{{ gy }}" x2="{{ L + PW }}" y2="{{ gy }}"/>
+<text class="tick" x="{{ L - 6 }}" y="{{ gy + 4 }}" text-anchor="end">{{ VYL[i] }}</text>
+<line x1="{{ gx }}" y1="{{ TOP }}" x2="{{ gx }}" y2="{{ YB }}"/>
+<text class="tick" x="{{ gx }}" y="{{ YB + 16 }}" text-anchor="middle">{{ VXL[i] }}</text>
+{%- endfor -%}
+<text class="tick" x="{{ L + BAND / 2 - (6 if narrow else 0) }}" y="{{ YB + 16 }}" text-anchor="middle">current only</text>
+</g>
+<text class="axis-title" x="{{ XB + 2.5 * STEP }}" y="{{ YB + 36 }}" text-anchor="middle">Security fixes per release</text>
+{%- if narrow -%}
+<text class="axis-title" x="0" y="12">Source packages covered</text>
+{%- else -%}
+<text class="axis-title" transform="translate(12 {{ TOP + 0.85 * DEC }}) rotate(-90)" text-anchor="middle">Source packages covered</text>
+{%- endif -%}
+{%- for p in v.points -%}
+{%- set pg = get_page(path = p.page) -%}
+{%- set lab = p.narrow if narrow and p.narrow else p -%}
+{%- set_global px = L + 12 -%}
+{%- set_global py = YB -%}
+{%- for i in range(start = 0, end = 5) -%}
+{%- if p.x >= VX[i] and p.x <= VX[i + 1] -%}
+{%- set_global px = XB + (i + (p.x - VX[i]) / (VX[i + 1] - VX[i])) * STEP -%}
+{%- endif -%}
+{%- if p.y >= VY[i] and p.y <= VY[i + 1] -%}
+{%- set_global py = YB - (VYP[i] + (VYP[i + 1] - VYP[i]) * (p.y - VY[i]) / (VY[i + 1] - VY[i])) * DEC -%}
+{%- endif -%}
+{%- endfor -%}
+<a href="{{ pg.permalink }}" class="pt{{ ' approx' if p.approx or p.effort else '' }}{{ ' in-band' if p.x == 0 else '' }}">
+<title>{{ p.name }}</title>
+{%- if p.effort -%}
+<path d="M{{ px }},{{ py - 6 }} l6,6 l-6,6 l-6,-6 z"/>
+{%- else -%}
+<circle cx="{{ px }}" cy="{{ py }}" r="4.5"/>
+{%- endif -%}
+<text x="{{ px + (lab.ldx or 0) }}" y="{{ py + (lab.ldy or 0) }}" text-anchor="{{ lab.anchor or 'start' }}">{{ lab.name or p.name }}</text>
+</a>
+{%- endfor -%}
+</svg>
+{%- endfor -%}
+<figcaption>{{ v.caption }} Hollow circles are estimates; the diamond is best effort. We counted source packages on {{ v.counted | date(format="%-d %B %Y") }}. Linux From Scratch ships no packages.</figcaption>
 </figure>
 
 <h2>Lineage</h2>
