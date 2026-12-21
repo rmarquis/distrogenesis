@@ -10,8 +10,13 @@ first_release = "2004; built from Debian"
 model = "Time-based release, with LTS"
 cadence = "Every 6 months; LTS every 2 years"
 support = "Interim 9 months; LTS 5 years, up to 15 with Pro"
-security = "Canonical for main; community for universe, or Canonical with Pro"
-covered = "main for the whole support period; universe best effort without Pro"
+security = "Canonical for main; the community for universe, or Canonical with Pro"
+limits = "Pro is free for personal use on up to five machines."
+coverage = [
+  { what = "LTS, main", time = "5 years, 10 with Pro", solid = 5, light = 10, more = true },
+  { what = "LTS, universe", time = "best effort, 10 years with Pro", light = 10 },
+  { what = "Interim, main", time = "9 months", solid = 0.75 },
+]
 tracker = { name = "Tracker", url = "https://ubuntu.com/security/cves" }
 reviewed = 2026-12-21
 +++

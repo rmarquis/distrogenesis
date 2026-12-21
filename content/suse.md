@@ -11,7 +11,10 @@ model = "Enterprise major + service packs / minor releases"
 cadence = "Major every several years, update yearly"
 support = "10+ years, extended with LTSS/LTS"
 security = "SUSE, for subscribers"
-covered = "The product's own packages, until each minor release ends; Package Hub: critical issues only"
+limits = "Move to a newer minor release within two years, or pay for LTS. In Package Hub, SUSE covers only critical issues."
+coverage = [
+  { what = "Major release", time = "10 years, more with LTS", solid = 10, more = true },
+]
 tracker = { name = "CVE database", url = "https://www.suse.com/security/cve/" }
 reviewed = 2026-12-21
 +++

@@ -11,7 +11,10 @@ model = "Rolling release"
 cadence = "Continuous; monthly install image"
 support = "Current packages only"
 security = "Package maintainers, mostly as new versions"
-covered = "Current packages in the official repositories; not the AUR"
+limits = "Excludes the AUR."
+coverage = [
+  { what = "Official repositories", time = "while you update", rolling = true },
+]
 tracker = { name = "Tracker", url = "https://security.archlinux.org/" }
 reviewed = 2026-12-21
 +++

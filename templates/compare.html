@@ -16,8 +16,14 @@
 <h1 class="icon-title">{{ <page_icon name="compare" /> }}{{ page.title }}</h1>
 {{ page.content | safe }}
 
-<table class="cmp-table">
-  <thead><tr><th>Distribution</th><th>Model</th><th>Cadence</th><th>Support</th><th>Who fixes</th><th>What's covered</th></tr></thead>
+<nav class="on-page" aria-label="On this page">
+  <a href="#glance">At a glance</a>
+  <a href="#diagrams">Release diagrams</a>
+  <a href="#security">Security</a>
+</nav>
+
+<table class="cmp-table" id="glance">
+  <thead><tr><th>Distribution</th><th>Model</th><th>Cadence</th><th>Support</th></tr></thead>
   <tbody>
   {%- for r in rows -%}
   {%- for path in [r.file, r.also or ""] -%}
@@ -28,8 +34,6 @@
     <td data-label="Model">{{ p.extra.model }}</td>
     <td data-label="Cadence">{{ p.extra.cadence }}</td>
     <td data-label="Support">{{ p.extra.support }}</td>
-    <td data-label="Who fixes">{{ p.extra.security }}</td>
-    <td data-label="Covered"><span>{{ p.extra.covered }}. <a href="{{ p.extra.tracker.url }}">{{ p.extra.tracker.name }}</a></span></td>
   </tr>
   {%- endif -%}
   {%- endfor -%}
@@ -37,10 +41,7 @@
   </tbody>
 </table>
 
-<p>Support length doesn't tell you who makes the security fixes, or for which packages. Long-lived releases need people to <a href="{{ get_url(path='glossary/', trailing_slash=true) }}#backport">backport</a> fixes; fast-moving distributions get them in new versions, along with any new bugs.</p>
-<p>The last two columns show each project's policy. In scope doesn't mean fixed: every distribution has known vulnerabilities it hasn't patched, and no pending updates doesn't mean no known vulnerabilities. The links lead to what each project publishes, so you can check the packages you use.</p>
-
-<h2>Side by side</h2>
+<h2 id="diagrams">Release diagrams</h2>
 <p>All diagrams share a six-year scale, so you can compare lines and bars directly.</p>
 {{ <model_legend /> }}
 
@@ -60,4 +61,47 @@
   {{ <model m={mm} compact={true} /> }}
 </section>
 {%- endfor -%}
+
+<h2 id="security">Security: what's covered, and for how long</h2>
+<p>Who makes the security fixes, for which packages, and for how long? Long-lived releases need people to <a href="{{ get_url(path='glossary/', trailing_slash=true) }}#backport">backport</a> fixes; fast-moving distributions get them in new versions, along with any new bugs.</p>
+<p><strong>Covered doesn't mean fixed.</strong> The bars show policy: a longer bar is a longer promise, not a safer system. Every distribution leaves some known vulnerabilities open. Follow the links to check the packages you use.</p>
+<div class="model-legend">
+  <span><i class="lg-bar"></i>Covered</span>
+  <span><i class="lg-ext"></i>Best effort, separate team, or paid plan</span>
+  <span><i class="lg-open"></i>No fixed end date</span>
+  <span><i class="lg-roll"></i>Current packages only</span>
+</div>
+
+<table class="cov-table">
+  <thead><tr><th>Distribution</th><th><span class="cov-head"><span>Years since release</span><span class="cov-axis" aria-hidden="true">{%- for y in [0, 2, 4, 6, 8, 10] -%}<span style="left: {{ y * 10 }}%">{{ y }}</span>{%- endfor -%}</span></span></th></tr></thead>
+  <tbody>
+  {%- for r in rows -%}
+  {%- for path in [r.file, r.also or ""] -%}
+  {%- if path -%}
+  {%- set p = get_page(path=path) -%}
+  <tr>
+    <td><span class="cmp-name">{{ <brand_logo file={p.extra.logo} /> }}<a href="{{ p.permalink }}">{{ p.title }}</a></span></td>
+    <td>
+      {%- for c in p.extra.coverage -%}
+      <div class="cov-row">
+        <span class="cov-label"><b>{{ c.what }}</b>: {{ c.time }}</span>
+        {%- if c.solid or c.light or c.open or c.rolling %}
+        <span class="cov-track" aria-hidden="true">
+          {%- if c.light -%}<i class="lt" style="width: {{ c.light * 10 }}%"></i>{%- endif -%}
+          {%- if c.solid -%}<i class="so" style="width: {{ c.solid * 10 }}%"></i>{%- endif -%}
+          {%- if c.open -%}<i class="op"></i>{%- endif -%}
+          {%- if c.rolling -%}<i class="ro"></i>{%- endif -%}
+          {%- if c.more -%}<i class="mo"></i>{%- endif -%}
+        </span>
+        {%- endif %}
+      </div>
+      {%- endfor -%}
+      <p class="cov-note"><b>Fixes:</b> {{ p.extra.security }}. {{ p.extra.limits }} <a href="{{ p.extra.tracker.url }}">{{ p.extra.tracker.name }}</a></p>
+    </td>
+  </tr>
+  {%- endif -%}
+  {%- endfor -%}
+  {%- endfor -%}
+  </tbody>
+</table>
 {% endblock %}

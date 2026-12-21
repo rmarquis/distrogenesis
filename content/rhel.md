@@ -11,7 +11,10 @@ model = "Enterprise major + minor releases"
 cadence = "Major every ~3 years, minor every 6 months"
 support = "10 years per major, more with add-ons"
 security = "Red Hat, for subscribers"
-covered = "Most packages for 10 years, by severity; not CodeReady Builder or EPEL"
+limits = "Move to each new minor release, or pay for an add-on. Lower-severity issues may stay open. Excludes CodeReady Builder and EPEL."
+coverage = [
+  { what = "Most packages", time = "10 years, more with add-ons", solid = 10, more = true },
+]
 tracker = { name = "CVE database", url = "https://access.redhat.com/security/security-updates/cve" }
 reviewed = 2026-12-21
 +++

@@ -10,8 +10,12 @@ first_release = "1994 as S.u.S.E. Linux; openSUSE since 2005"
 model = "Rolling (Tumbleweed) + point release (Leap)"
 cadence = "Daily snapshots; Leap minor yearly"
 support = "Tumbleweed: current only; Leap: ~2 years"
-security = "Leap: SUSE for the core, community for the rest; Tumbleweed: package maintainers"
-covered = "Leap: each minor release for 24 months; Tumbleweed: current packages only"
+security = "SUSE for Leap's core, the community for the rest; package maintainers for Tumbleweed"
+limits = "Move to a newer Leap release within two years."
+coverage = [
+  { what = "Leap", time = "2 years per minor release", solid = 2 },
+  { what = "Tumbleweed", time = "while you update", rolling = true },
+]
 tracker = { name = "CVE database", url = "https://www.suse.com/security/cve/" }
 reviewed = 2026-12-21
 +++

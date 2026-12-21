@@ -6,4 +6,4 @@ template = "compare.html"
 reviewed = 2026-12-21
 +++
 
-How does a change get from a developer to a user, how long is a release supported, who makes the security fixes, and for which packages? The table covers all twelve distributions, by family, oldest first. The [glossary](@/glossary.md) explains the terms.
+How does a change get from a developer to a user, how long is a release supported, who makes the security fixes, and for which packages? The tables cover all twelve distributions, by family, oldest first. The [glossary](@/glossary.md) explains the terms.

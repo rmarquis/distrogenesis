@@ -11,7 +11,10 @@ model = "Point release, fed by rolling branches"
 cadence = "About every 2 years, \"when it's ready\""
 support = "~3 years, 5 with LTS"
 security = "Security team, then a separate LTS team"
-covered = "All of main, with exceptions; minor issues may wait or stay open"
+limits = "Excludes some packages; minor issues may wait or stay open."
+coverage = [
+  { what = "main", time = "3 years, 5 with LTS", solid = 3, light = 5 },
+]
 tracker = { name = "Tracker", url = "https://security-tracker.debian.org/tracker/" }
 reviewed = 2026-12-21
 +++

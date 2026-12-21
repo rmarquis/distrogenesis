@@ -11,7 +11,11 @@ model = "Point release, from rolling edge"
 cadence = "Every 6 months (May, November)"
 support = "2 years for main packages"
 security = "Package maintainers"
-covered = "main for 2 years; community until the next release, ~6 months"
+limits = "With community packages, upgrade every six months."
+coverage = [
+  { what = "main", time = "2 years", solid = 2 },
+  { what = "community", time = "6 months", solid = 0.5 },
+]
 tracker = { name = "Tracker", url = "https://security.alpinelinux.org/" }
 reviewed = 2026-12-21
 +++

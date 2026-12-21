@@ -807,6 +807,7 @@ figure.model {
     .lg-bar { background: var(--accent); }
     .lg-ext { background: color-mix(in srgb, var(--accent) 22%, transparent); border: 1px solid var(--accent); }
     .lg-pre { border: 1px dashed var(--accent); }
+    .lg-open { background: linear-gradient(to right, var(--accent), transparent); }
     .lg-link { width: 0.9rem; height: 0.7rem; border-left: 1px solid var(--muted); border-bottom: 1px solid var(--muted); border-bottom-left-radius: 0.5rem; }
 }
 
@@ -845,6 +846,14 @@ figure.model {
 }
 
 // Comparison page
+
+.on-page {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 1.25rem;
+    font-family: $sans;
+    font-size: 0.85rem;
+}
 
 .cmp-table td:first-child {
     white-space: normal;
@@ -900,6 +909,138 @@ figure.model {
             line-height: 1.9;
             color: var(--muted);
         }
+    }
+}
+
+// Security coverage: one bar per package set, on a ten-year scale
+.cov-table {
+    td {
+        vertical-align: top;
+    }
+
+    td:first-child {
+        width: 10rem;
+        white-space: normal;
+    }
+}
+
+.cov-head,
+.cov-row {
+    display: grid;
+    grid-template-columns: 13.5rem 1fr;
+    column-gap: 0.75rem;
+    align-items: center;
+}
+
+// Room for the arrows past the ten-year mark
+.cov-axis,
+.cov-track {
+    position: relative;
+    margin-right: 0.75rem;
+}
+
+.cov-axis {
+    height: 1.2em;
+
+    span {
+        position: absolute;
+        transform: translateX(-50%);
+    }
+}
+
+.cov-label {
+    font-size: 0.85rem;
+    line-height: 1.35;
+}
+
+.cov-track {
+    height: 1.5rem;
+    background: repeating-linear-gradient(to right, var(--rule) 0 1px, transparent 1px 20%);
+
+    i {
+        position: absolute;
+        top: 0.4rem;
+        left: 0;
+        height: 0.7rem;
+    }
+
+    .so { background: var(--accent); }
+
+    .lt {
+        box-sizing: border-box;
+        background: color-mix(in srgb, var(--accent) 22%, var(--bg));
+        border: 1px solid var(--accent);
+    }
+
+    .op {
+        width: 100%;
+        background: linear-gradient(to right, var(--accent), transparent);
+    }
+
+    .ro {
+        top: 0.7rem;
+        width: 100%;
+        height: 0;
+        border-top: 2px solid var(--fg);
+    }
+
+    .mo,
+    .ro::after {
+        position: absolute;
+        width: 0.5rem;
+        clip-path: polygon(0 0, 100% 50%, 0 100%);
+    }
+
+    .mo {
+        left: 100%;
+        background: var(--accent);
+    }
+
+    .ro::after {
+        content: "";
+        top: -0.3rem;
+        left: 100%;
+        height: 0.5rem;
+        background: var(--fg);
+    }
+}
+
+.cov-note {
+    margin: 0.3rem 0 0;
+    font-size: 0.85rem;
+    line-height: 1.45;
+    color: var(--muted);
+}
+
+@media (max-width: 600px) {
+    .cov-table {
+        &, tbody, tr, td {
+            display: block;
+        }
+
+        thead {
+            display: none;
+        }
+
+        tr {
+            padding-block: 0.8rem;
+            border-bottom: 1px solid var(--rule);
+        }
+
+        td, td:first-child {
+            width: auto;
+            padding: 0;
+            border: 0;
+        }
+
+        td:first-child {
+            padding-bottom: 0.3rem;
+            font-size: 1.05rem;
+        }
+    }
+
+    .cov-row {
+        grid-template-columns: 1fr;
     }
 }
 

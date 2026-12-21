@@ -11,7 +11,10 @@ model = "Rolling release, source-based"
 cadence = "Continuous; weekly install tarballs"
 support = "Current packages only"
 security = "Security team and package maintainers"
-covered = "Current packages; advisories only for stable ones, and not the kernel"
+limits = "Advisories cover only stable packages and omit the kernel."
+coverage = [
+  { what = "Current packages", time = "while you update", rolling = true },
+]
 tracker = { name = "Advisories", url = "https://security.gentoo.org/glsa" }
 reviewed = 2026-12-21
 +++

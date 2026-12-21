@@ -11,7 +11,10 @@ model = "Point release, from rolling -current"
 cadence = "\"When it's ready\": years apart"
 support = "Security fixes for many years"
 security = "Slackware team"
-covered = "What ships with Slackware, with no fixed end date; not SlackBuilds.org"
+limits = "Excludes SlackBuilds.org and other add-ons."
+coverage = [
+  { what = "All packages", time = "no fixed end", open = true },
+]
 tracker = { name = "Advisories", url = "http://www.slackware.com/security/" }
 reviewed = 2026-12-21
 +++

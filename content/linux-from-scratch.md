@@ -11,7 +11,10 @@ model = "Versioned book, from a rolling development edition"
 cadence = "Twice a year (March, September)"
 support = "None: you maintain what you build"
 security = "You, guided by published advisories"
-covered = "Advisories for packages in the books; nothing updates itself"
+limits = "You rebuild whatever is affected."
+coverage = [
+  { what = "Nothing", time = "you maintain what you build" },
+]
 tracker = { name = "Advisories", url = "https://www.linuxfromscratch.org/advisories/" }
 reviewed = 2026-12-21
 +++

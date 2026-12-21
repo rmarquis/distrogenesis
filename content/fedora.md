@@ -11,7 +11,10 @@ model = "Time-based release, from rolling Rawhide"
 cadence = "Every 6 months (April, October)"
 support = "~13 months per release"
 security = "Package maintainers"
-covered = "All packages, for ~13 months"
+limits = "Upgrade at least once a year."
+coverage = [
+  { what = "All packages", time = "13 months", solid = 1.08 },
+]
 tracker = { name = "Security updates", url = "https://bodhi.fedoraproject.org/updates/?type=security" }
 reviewed = 2026-12-21
 +++

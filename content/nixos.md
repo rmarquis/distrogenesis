@@ -11,7 +11,10 @@ model = "Point release, from rolling unstable"
 cadence = "Every 6 months (YY.05, YY.11)"
 support = "~7 months per release"
 security = "Package maintainers, with a small security team"
-covered = "All packages, for ~7 months per release"
+limits = "Upgrade within a month of the next release."
+coverage = [
+  { what = "All packages", time = "7 months", solid = 0.58 },
+]
 tracker = { name = "Tracker", url = "https://tracker.security.nixos.org/" }
 reviewed = 2026-12-21
 +++
