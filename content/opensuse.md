@@ -10,8 +10,10 @@ first_release = "1994 as S.u.S.E. Linux; openSUSE since 2005"
 model = "Rolling (Tumbleweed) + point release (Leap)"
 cadence = "Daily snapshots; Leap minor yearly"
 support = "Tumbleweed: current only; Leap: ~2 years"
-security = "Leap: SUSE for the core, community for the rest; Tumbleweed: new versions"
-reviewed = 2026-12-19
+security = "Leap: SUSE for the core, community for the rest; Tumbleweed: package maintainers"
+covered = "Leap: each minor release for 24 months; Tumbleweed: current packages only"
+tracker = { name = "CVE database", url = "https://www.suse.com/security/cve/" }
+reviewed = 2026-12-21
 +++
 
 ## Overview
@@ -91,3 +93,4 @@ Official documentation:
 - [Board election rules](https://en.opensuse.org/openSUSE:Board_election_rules)
 - [Snapper and Btrfs](https://doc.opensuse.org/documentation/tumbleweed/snapper/)
 - [Leap](https://en.opensuse.org/Portal:Leap)
+- [CVE database](https://www.suse.com/security/cve/)

@@ -11,7 +11,9 @@ model = "Enterprise major + service packs / minor releases"
 cadence = "Major every several years, update yearly"
 support = "10+ years, extended with LTSS/LTS"
 security = "SUSE, for subscribers"
-reviewed = 2026-12-19
+covered = "The product's own packages, until each minor release ends; Package Hub: critical issues only"
+tracker = { name = "CVE database", url = "https://www.suse.com/security/cve/" }
+reviewed = 2026-12-21
 +++
 
 ## Overview
@@ -42,7 +44,7 @@ SUSE created openQA and uses it to test every build. Maintenance updates go thro
 
 SUSE's own security team handles vulnerabilities, and the fixes come with the subscription. They are mostly [backported](@/glossary.md#backport), so an update rarely changes how a program behaves. Each minor release has its own end date, so you have to move to the next one or pay for longer support.
 
-Package Hub, which adds community packages, is separate from the product. Check what support applies before you depend on it.
+Package Hub, which adds community packages, is separate from the product. SUSE undertakes to see that known critical security issues are addressed there, but other updates are up to the community.
 
 ## History
 
@@ -88,4 +90,6 @@ Official documentation:
 - [Product lifecycle](https://www.suse.com/lifecycle/)
 - [Support policy](https://www.suse.com/support/policy-products/)
 - [Security certifications](https://www.suse.com/support/security/certifications/)
+- [Package Hub support](https://packagehub.suse.com/support/)
 - [Product security](https://www.suse.com/support/security/)
+- [CVE database](https://www.suse.com/security/cve/)

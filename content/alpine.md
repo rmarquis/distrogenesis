@@ -10,8 +10,10 @@ first_release = "2005"
 model = "Point release, from rolling edge"
 cadence = "Every 6 months (May, November)"
 support = "2 years for main packages"
-security = "Package maintainers; main 2 years, community until the next release"
-reviewed = 2026-12-19
+security = "Package maintainers"
+covered = "main for 2 years; community until the next release, ~6 months"
+tracker = { name = "Tracker", url = "https://security.alpinelinux.org/" }
+reviewed = 2026-12-21
 +++
 
 ## Overview

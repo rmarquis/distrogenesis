@@ -11,7 +11,9 @@ model = "Time-based release, with LTS"
 cadence = "Every 6 months; LTS every 2 years"
 support = "Interim 9 months; LTS 5 years, up to 15 with Pro"
 security = "Canonical for main; community for universe, or Canonical with Pro"
-reviewed = 2026-12-19
+covered = "main for the whole support period; universe best effort without Pro"
+tracker = { name = "Tracker", url = "https://ubuntu.com/security/cves" }
+reviewed = 2026-12-21
 +++
 
 ## Overview
@@ -91,3 +93,4 @@ Official documentation:
 - [Governance](https://ubuntu.com/community/docs/governance)
 - [Security team FAQ](https://wiki.ubuntu.com/SecurityTeam/FAQ)
 - [Expanded Security Maintenance](https://ubuntu.com/security/esm)
+- [Security tracker](https://ubuntu.com/security/cves)

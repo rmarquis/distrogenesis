@@ -10,8 +10,10 @@ first_release = "1999 as Enoch; Gentoo since 2002"
 model = "Rolling release, source-based"
 cadence = "Continuous; weekly install tarballs"
 support = "Current packages only"
-security = "Security team and package maintainers, for stable packages"
-reviewed = 2026-12-19
+security = "Security team and package maintainers"
+covered = "Current packages; advisories only for stable ones, and not the kernel"
+tracker = { name = "Advisories", url = "https://security.gentoo.org/glsa" }
+reviewed = 2026-12-21
 +++
 
 ## Overview
@@ -92,3 +94,4 @@ Official documentation:
 - [Gentoo and SPI](https://www.gentoo.org/news/2024/04/10/SPI-associated-project.html)
 - [Binary packages](https://www.gentoo.org/news/2023/12/29/Gentoo-binary.html)
 - [Vulnerability treatment policy](https://www.gentoo.org/support/security/vulnerability-treatment-policy.html)
+- [Security advisories](https://security.gentoo.org/glsa)

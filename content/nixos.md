@@ -10,8 +10,10 @@ first_release = "2006 as a prototype; stable since 2013"
 model = "Point release, from rolling unstable"
 cadence = "Every 6 months (YY.05, YY.11)"
 support = "~7 months per release"
-security = "Package maintainers, with a small security team; ~7 months"
-reviewed = 2026-12-19
+security = "Package maintainers, with a small security team"
+covered = "All packages, for ~7 months per release"
+tracker = { name = "Tracker", url = "https://tracker.security.nixos.org/" }
+reviewed = 2026-12-21
 +++
 
 ## Overview
@@ -94,3 +96,4 @@ Official documentation:
 - [NixOS 13.10 announcement](https://nixos.org/blog/announcements/2013/nixos-1310/)
 - [Security team](https://nixos.org/community/teams/security/)
 - [Contributing and backports](https://github.com/NixOS/nixpkgs/blob/master/CONTRIBUTING.md)
+- [Security tracker](https://tracker.security.nixos.org/)

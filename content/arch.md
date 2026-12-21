@@ -10,8 +10,10 @@ first_release = "2002"
 model = "Rolling release"
 cadence = "Continuous; monthly install image"
 support = "Current packages only"
-security = "Package maintainers, mostly as new versions; AUR not included"
-reviewed = 2026-12-19
+security = "Package maintainers, mostly as new versions"
+covered = "Current packages in the official repositories; not the AUR"
+tracker = { name = "Tracker", url = "https://security.archlinux.org/" }
+reviewed = 2026-12-21
 +++
 
 ## Overview

@@ -10,8 +10,10 @@ first_release = "1994 as Red Hat Linux; Fedora since 2003"
 model = "Time-based release, from rolling Rawhide"
 cadence = "Every 6 months (April, October)"
 support = "~13 months per release"
-security = "Package maintainers, for ~13 months"
-reviewed = 2026-12-19
+security = "Package maintainers"
+covered = "All packages, for ~13 months"
+tracker = { name = "Security updates", url = "https://bodhi.fedoraproject.org/updates/?type=security" }
+reviewed = 2026-12-21
 +++
 
 ## Overview
@@ -94,3 +96,4 @@ Official documentation:
 - [Fedora Council](https://docs.fedoraproject.org/en-US/council/)
 - [FESCo](https://docs.fedoraproject.org/en-US/fesco/)
 - [Past release schedules](https://fedoraproject.org/wiki/Releases/HistoricalSchedules)
+- [Security updates](https://bodhi.fedoraproject.org/updates/?type=security)
